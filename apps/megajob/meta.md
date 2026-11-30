@@ -1,7 +1,7 @@
 ---
 slug: megajob
 name: MegaJob
-repo:
+repo: lioilsources/MegaJob
 tagline: Rekonstrukce bez obvolávání — řemeslníci, harmonogram a dozor na dálku na jednom místě
 featured: false
 visuals: {n} návrhů obrazovek a toků. Jsou to wireframy, ne snímky hotové aplikace — MegaJob se teprve staví.
@@ -69,6 +69,8 @@ a placené bude vždy označené.
 
 ### Stav
 
-Připravujeme. Hotový je plán a návrhy obrazovek. První verze bude nástroj pro
-koordinátory: zakázka, šichty, deník a dozor na dálku. Sdílení volných kapacit
-mezi koordinátory, platby na očích a zadání bez koordinátora přijdou potom.
+Ve vývoji. Rozpracovaná je první verze: koordinátor ve webové konzoli založí
+zakázku a nabídne šichty, řemeslník je v appce vezme nebo odmítne. K prvním
+testerům se dostane brzy. Ověření příchodu, deník a dozor na dálku jsou na řadě
+hned potom. Sdílení volných kapacit mezi koordinátory, platby na očích a zadání
+bez koordinátora přijdou později.
