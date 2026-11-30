@@ -63,7 +63,8 @@ and anything paid will always be marked.
 
 ### Status
 
-In preparation. The plan and the draft screens are done. The first version
-will be a tool for coordinators: the job, shifts, the diary and remote
-oversight. Sharing spare capacity between coordinators, payments in plain
-sight and jobs without a coordinator come later.
+In development. The first version is under way: a coordinator sets up a job
+in the web console and offers shifts, and a craftsperson takes or declines
+them in the app. It goes to the first testers soon. Arrival checks, the diary
+and remote oversight are next. Sharing spare capacity between coordinators,
+payments in plain sight and jobs without a coordinator come later.
