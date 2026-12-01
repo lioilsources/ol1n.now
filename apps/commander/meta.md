@@ -1,7 +1,7 @@
 ---
 slug: commander
 name: Commander
-repo:
+repo: lioilsources/Commander
 tagline: Dva modré panely a všechno tahem — správce souborů pro ty, kdo se v souborech ztrácejí
 featured: false
 visuals: {n} návrhů obrazovek. Jsou to návrhy, ne snímky hotové aplikace — Commander se teprve staví.
