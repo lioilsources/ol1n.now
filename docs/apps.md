@@ -216,3 +216,16 @@ Every number on the page (rewards, fares, fines, 36 minigames, 25+ landmarks per
 hand-copied from that repo's `content/tuning.yaml`, `content/minigames/catalog.yaml` and
 `specs/economy.md` / `specs/travel.md` as of 2026-11-24 and drifts with them. Languages: cs, en.
 
+
+**naproti**, **chemomat**, **rymomat** (added 2026-12-01) and **pravdomer** are in TestFlight
+only, so no page says App Store / Google Play until a listing is live. chemomat's repo is
+`lioilsources/Alchymio` (bundle id `com.ol1n.chemomat`). naproti and rymomat ship a public APK on
+GitHub Releases (`artifacts: android`); chemomat releases only an IPA and pravdomer's builds talk
+to a private server, so both keep `artifacts:` empty and `i18n/<lang>.tsv` rewords `dl.empty`.
+All four sets of shots were rendered without a device by golden-style harnesses in **scratch
+copies** (nothing committed to the app repos): chemomat via its own `app/test/store_shots_test.dart`
+(`--dart-define=SHOTS=true`, iphone_69 cs; landscape-only game, so 2868×1320), the other three
+by throwaway `screenshots_test.dart` harnesses at 402×874 @3x. Naproti's shots use the app's
+placeholder art (no art pack released yet) and pravdomer's article and scores are invented
+fixtures. In the test, text without an explicit `fontFamily` (chemomat atoms, naproti dice)
+renders as boxes, so those copies set Roboto by hand.
