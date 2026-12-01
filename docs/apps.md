@@ -140,6 +140,17 @@ the visuals gallery and `pages/features.html` are rendered from `apps/megajob/wi
 addresses in the drafts are made up. `icon.png` is a placeholder (white M on #2f6fed).
 No MegaJob prices on the page — only „základ zdarma, placené doplňky“.
 
+**commander** (Commander, added 2026-12-01) is a product that does not exist yet: a two-panel
+file manager driven by dragging commands (plan `COMMANDER_PLAN.md` in the Commander project's
+`Prompts/`, the source of every text on the page). `repo:` and `artifacts:` are empty until the
+public repo `lioilsources/Commander` exists, so the page shows „Buildy brzy k dispozici“, no store
+badge, and the „Řekni, co ti chybí“ section of `pages/features.html` lists its questions as plain
+text with a `business.html` link instead of prefilled GitHub Discussions links. Everything on the
+page is a draft rendered from `apps/commander/wireframes/` (see `docs/galleries.md`); the
+screenshot sections stay empty on purpose and file names in the drafts are made up.
+`icon.png` is a placeholder (two teal panels on #0000AA). The page avoids the trademarked name
+of the classic DOS commander („klasické commandery“). Once the web demo exists, `play:` is added (plan chapter 10).
+
 **webtoon** (added 2026-10-18) is an unreleased project (Go backend + Flutter app + Python
 prototype in the public repo `lioilsources/Webtoon`, no releases), so `repo:` is empty and
 `desktop: Web` only produces the badge; `i18n/cs.tsv` rewords downloads and the empty desktop
