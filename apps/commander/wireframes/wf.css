@@ -1,0 +1,194 @@
+/* Commander draft kit. Unlike MegaJob's rough wireframes these look like a finished window,
+   but every board still carries the DRAFT stamp. One board = 1600x1000 (44 px stamp included).
+   No JavaScript. Elements are placed with inline left/top so drag paths can point at them.
+   Rendered by scripts/render-wireframes.sh. Smallest text is 16 px. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #ffffff; color: #000;
+  font: 16px/1.25 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+body.board { width: 1600px; height: 1000px; overflow: hidden; position: relative; }
+.abs { position: absolute; }
+b, strong { font-weight: 700; }
+
+/* ---------- stamp (skeleton shared with MegaJob) ---------- */
+.wf-stamp { position: absolute; left: 0; right: 0; bottom: 0; height: 44px; background: #e4e4e7; color: #55555a;
+  display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 700;
+  letter-spacing: .08em; z-index: 50; }
+.wf-stamp::before { content: "NÁVRH · Commander · olin.now"; }
+
+/* ---------- desktop backdrop ---------- */
+.cm-desktop { position: absolute; left: 0; top: 0; right: 0; bottom: 44px; background: #3a3a3a; }
+body.plain { background: #d9d9de; }
+
+/* ---------- main window ---------- */
+.cm-window { position: absolute; background: #00aaaa; border-radius: 10px; overflow: hidden;
+  box-shadow: 0 14px 40px rgba(0,0,0,.35), 0 0 0 1px rgba(0,0,0,.35); }
+.cm-titlebar { position: absolute; left: 0; right: 0; top: 0; height: 28px; background: #d6d6d6; color: #333;
+  display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 600; }
+.cm-titlebar::before { content: ""; position: absolute; left: 12px; top: 8px; width: 12px; height: 12px; border-radius: 50%;
+  background: #ff5f57; box-shadow: 20px 0 0 #febc2e, 40px 0 0 #28c840; }
+
+/* ---------- places column ---------- */
+.cm-places { position: absolute; background: #00aaaa; padding: 10px 8px; display: flex; flex-direction: column; gap: 2px;
+  border-right: 2px solid #008888; }
+.cm-places.right { border-right: 0; border-left: 2px solid #008888; }
+.cm-places h4 { font-size: 16px; font-weight: 800; letter-spacing: .04em; margin: 10px 0 3px 4px; }
+.cm-places h4:first-child { margin-top: 0; }
+.cm-place { height: 32px; display: flex; align-items: center; gap: 7px; padding: 0 8px; border-radius: 6px; white-space: nowrap; }
+.cm-place.active { background: #0000aa; color: #fff; font-weight: 700; }
+.cm-place.add { border: 2px dashed #005f5f; height: 30px; margin-top: 3px; color: #003c3c; }
+.cm-place.target { outline: 3px solid #ffff55; }
+.cm-pathbox { background: #aaaaaa; border-radius: 6px; padding: 6px; margin-top: 4px; display: flex; flex-direction: column; gap: 6px; }
+.cm-pathbox .lbl { font-weight: 700; }
+.cm-pathbox .field { background: #fff; border: 1px solid #555; padding: 3px 5px; word-break: break-all; }
+.cm-pathbox .btns { display: flex; gap: 6px; }
+
+/* ---------- panel ---------- */
+.cm-panel { position: absolute; background: #0000aa; overflow: hidden; }
+.cm-panel.target { outline: 3px solid #ffff55; outline-offset: -3px; z-index: 2; }
+.cm-tabs { position: absolute; left: 0; right: 0; top: 0; height: 36px; background: #00aaaa; display: flex; align-items: flex-end;
+  gap: 4px; padding: 0 6px; }
+.cm-tab { height: 30px; padding: 0 14px; display: flex; align-items: center; gap: 8px; background: #33bbbb; border-radius: 6px 6px 0 0;
+  white-space: nowrap; }
+.cm-tab.active { background: #0000aa; color: #fff; font-weight: 700; }
+.cm-tab.plus { padding: 0 11px; background: transparent; font-weight: 700; }
+.cm-tab.target { outline: 3px solid #ffff55; }
+.cm-tab .x { opacity: .75; }
+.cm-loc { position: absolute; left: 0; right: 0; top: 36px; height: 40px; background: #0000aa; color: #fff; display: flex; align-items: center;
+  gap: 10px; padding: 0 10px; border-bottom: 1px solid #3333bb; }
+.cm-star { font-size: 22px; color: #ffff55; width: 24px; text-align: center; }
+.cm-star.empty { color: #aaaaaa; }
+.cm-loc .path { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cm-back { width: 34px; height: 30px; border-radius: 6px; background: #00aaaa; color: #000; display: flex; align-items: center;
+  justify-content: center; font-size: 22px; font-weight: 700; }
+.cm-back.off { background: #2a2ab4; color: #6f6fd0; }
+.cm-back.hover { outline: 3px solid #ffff55; }
+.cm-chiprow { position: absolute; left: 0; right: 0; top: 76px; height: 40px; background: #0000aa; color: #fff; display: flex;
+  align-items: center; gap: 6px; padding: 0 8px; white-space: nowrap; overflow: hidden;
+  transform: scaleX(.9); transform-origin: left center; width: 111%; }
+.cm-chip { background: #00aaaa; color: #000; border-radius: 14px; padding: 3px 10px; font-weight: 600; }
+.cm-chip::after { content: " ×"; }
+.cm-count { color: #ffff55; margin-left: auto; }
+.cm-count .x { color: #fff; }
+.cm-only { color: #fff; display: flex; align-items: center; gap: 5px; }
+.cm-only i { display: inline-block; width: 30px; height: 18px; border-radius: 9px; background: #555588; position: relative; }
+.cm-only i::after { content: ""; position: absolute; left: 2px; top: 2px; width: 14px; height: 14px; border-radius: 50%; background: #ccc; }
+.cm-colhead { position: absolute; left: 0; right: 0; top: 116px; height: 30px; background: #00aaaa; color: #000; display: flex;
+  align-items: center; font-weight: 700; }
+.cm-list { position: absolute; left: 0; right: 0; top: 146px; bottom: 0; }
+
+/* list rows: check | name | size | date */
+.cm-row { height: 34px; display: flex; align-items: center; color: #55ffff; white-space: nowrap; position: relative; }
+.cm-row.two { height: 50px; }
+.cm-colhead > span, .cm-row > span { padding: 0 8px; overflow: hidden; text-overflow: ellipsis; }
+.c-chk { width: 36px; flex: none; display: flex; justify-content: center; }
+.c-name { flex: 1; min-width: 0; }
+.c-size { width: 92px; flex: none; text-align: right; font-variant-numeric: tabular-nums; }
+.c-date { width: 106px; flex: none; text-align: right; font-variant-numeric: tabular-nums; }
+.compact .c-date { display: none; }
+.cm-check { width: 18px; height: 18px; border: 2px solid currentColor; border-radius: 3px; display: inline-block; position: relative; opacity: .8; }
+.cm-row.dir { color: #fff; font-weight: 700; }
+.cm-row.marked { color: #ffff55; }
+.cm-row.marked .cm-check { opacity: 1; background: #ffff55; border-color: #ffff55; }
+.cm-row.marked .cm-check::after { content: ""; position: absolute; left: 4px; top: 0; width: 5px; height: 10px; border: solid #0000aa;
+  border-width: 0 3px 3px 0; transform: rotate(45deg); }
+.cm-row.target { outline: 3px solid #ffff55; outline-offset: -3px; background: #1a1ab8; }
+.cm-row.gone { color: #8888cc; }
+.cm-sub { display: block; font-size: 16px; font-weight: 400; color: #55ffff; opacity: .85; }
+.cm-row.marked .cm-sub { color: #55ffff; }
+.cm-name2 { display: flex; flex-direction: column; justify-content: center; line-height: 1.15; }
+.cm-icon { display: inline-block; width: 22px; text-align: center; margin-right: 4px; }
+
+/* ---------- actions column ---------- */
+.cm-actions { position: absolute; background: #00aaaa; border-left: 2px solid #008888; border-right: 2px solid #008888; }
+.cm-actions h4 { position: absolute; left: 10px; font-size: 16px; font-weight: 800; letter-spacing: .04em; }
+.cm-action { position: absolute; width: 122px; height: 58px; background: #aaaaaa; color: #000; border-radius: 7px; padding: 5px 7px 4px;
+  box-shadow: 0 2px 0 #6f6f6f; display: flex; flex-direction: column; justify-content: center; line-height: 1.2; }
+.cm-action > span { display: block; white-space: nowrap; transform: scaleX(.88); transform-origin: left center; width: 114%; }
+.cm-action .n { font-weight: 700; }
+.cm-action .n i { font-style: normal; display: inline-block; width: 19px; }
+.cm-action .s ~ .a, .cm-action .a { position: absolute; right: 6px; top: 4px; width: auto; transform: none; }
+.cm-action.plain { justify-content: center; }
+.cm-action.danger { box-shadow: 0 0 0 3px #aa0000; }
+.cm-action.grabbed { background: #ffff55; box-shadow: 0 0 0 3px #000, 0 6px 14px rgba(0,0,0,.35); }
+.cm-action.open { box-shadow: 0 0 0 3px #000; }
+.cm-action.off { opacity: .55; }
+
+/* attached settings form */
+.cm-form { position: absolute; width: 280px; background: #aaaaaa; color: #000; border-radius: 8px; padding: 10px 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.45), 0 0 0 2px #000; z-index: 10; display: flex; flex-direction: column; gap: 5px; }
+.cm-form .t { font-weight: 800; }
+.cm-form .p { display: flex; align-items: center; gap: 8px; }
+.cm-form .p::before { content: ""; width: 14px; height: 14px; border-radius: 50%; border: 2px solid #000; flex: none; }
+.cm-form .p.on::before { background: radial-gradient(#000 0 3px, transparent 4px); }
+.cm-form hr { border: 0; border-top: 2px solid #777; margin: 4px 0; }
+.cm-toggle { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.cm-toggle i { flex: none; width: 38px; height: 22px; border-radius: 11px; background: #666; position: relative; }
+.cm-toggle i::after { content: ""; position: absolute; left: 3px; top: 3px; width: 16px; height: 16px; border-radius: 50%; background: #eee; }
+.cm-toggle.on i { background: #0000aa; }
+.cm-toggle.on i::after { left: 19px; }
+.cm-toggle.warn { color: #aa0000; font-weight: 700; }
+.cm-grid { display: grid; grid-template-columns: 82px repeat(3, 1fr); gap: 3px 4px; align-items: center; }
+.cm-grid b { text-align: center; }
+.cm-grid .bx { width: 20px; height: 20px; border: 2px solid #000; border-radius: 3px; margin: 0 auto; background: #fff; }
+.cm-grid .bx.on { background: #0000aa; }
+.cm-field { background: #fff; border: 1px solid #333; padding: 2px 6px; display: inline-block; min-width: 70px; font-variant-numeric: tabular-nums; }
+
+/* ---------- queue ---------- */
+.cm-queue { position: absolute; left: 0; right: 0; bottom: 0; height: 44px; background: #000; color: #fff; display: flex; align-items: center;
+  gap: 14px; padding: 0 14px; white-space: nowrap; }
+.cm-queue .lbl { color: #55ffff; font-weight: 700; letter-spacing: .04em; }
+.cm-queue .sp { flex: 1; }
+.cm-btn { background: #aaaaaa; color: #000; border-radius: 6px; padding: 4px 14px; font-weight: 700; }
+.cm-btn.hi { background: #ffff55; box-shadow: 0 0 0 3px #fff; }
+.cm-btn.primary { background: #0000aa; color: #fff; }
+.cm-btn.danger { background: #aa0000; color: #fff; }
+
+/* ---------- sheet (dialog) ---------- */
+.cm-dim { position: absolute; inset: 0; background: rgba(0,0,40,.45); z-index: 8; }
+.cm-sheet { position: absolute; background: #aaaaaa; color: #000; border-radius: 10px; padding: 24px 28px; z-index: 9;
+  box-shadow: 0 20px 50px rgba(0,0,0,.5), 0 0 0 2px #000; display: flex; flex-direction: column; gap: 12px; font-size: 18px; }
+.cm-sheet h3 { font-size: 24px; }
+.cm-sheet .row { display: flex; gap: 12px; align-items: center; }
+.cm-sheet .row > .lbl { width: 90px; font-weight: 700; }
+.cm-sheet .field { flex: 1; background: #fff; border: 1px solid #333; padding: 6px 8px; }
+.cm-sheet .btns { display: flex; gap: 12px; justify-content: flex-end; margin-top: 6px; }
+.cm-sheet .btns .cm-btn { font-size: 18px; padding: 7px 20px; }
+.cm-sheet .muted { color: #333; }
+
+/* ---------- drag overlay ---------- */
+.cm-path { position: absolute; left: 0; top: 0; width: 1600px; height: 1000px; pointer-events: none; z-index: 20; }
+.cm-ghost { position: absolute; background: #ffff55; color: #000; font-weight: 700; font-size: 18px; padding: 8px 12px; border-radius: 6px;
+  box-shadow: 0 0 0 2px #000, 0 8px 20px rgba(0,0,0,.4); white-space: nowrap; z-index: 30; }
+.cm-ghost.hint { background: #ffff55; }
+.cm-cursor { position: absolute; width: 30px; height: 30px; z-index: 31; }
+.cm-step { position: absolute; width: 38px; height: 38px; border-radius: 50%; background: #000; color: #ffff55; border: 3px solid #ffff55;
+  display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 20px; z-index: 32; }
+
+/* ---------- shelf window ---------- */
+.cm-shelfwin { position: absolute; background: #00aaaa; border-radius: 10px; overflow: hidden; z-index: 6;
+  box-shadow: 0 14px 40px rgba(0,0,0,.45), 0 0 0 1px rgba(0,0,0,.5); }
+.cm-shelfwin .cm-tabs { top: 28px; }
+.cm-shelfwin .cm-tabs .right { margin-left: auto; display: flex; gap: 6px; align-items: center; height: 32px; }
+.cm-shelfwin .cm-list { top: 64px; bottom: 36px; background: #0000aa; }
+.cm-shelfwin .sum { position: absolute; left: 0; right: 0; bottom: 0; height: 36px; background: #00aaaa; display: flex; align-items: center;
+  padding: 0 12px; font-weight: 700; }
+.cm-shelfwin .cm-row .c-x { width: 36px; flex: none; text-align: center; color: #fff; }
+
+/* ---------- viewers ---------- */
+.cm-viewer { position: absolute; background: #1e1e1e; color: #fff; border-radius: 10px; overflow: hidden; z-index: 6;
+  box-shadow: 0 14px 40px rgba(0,0,0,.5), 0 0 0 1px #000; }
+.cm-viewer.pinned { box-shadow: 0 14px 40px rgba(0,0,0,.5), 0 0 0 3px #ffff55; }
+.cm-viewer .cm-titlebar { background: #2c2c2c; color: #ddd; }
+.cm-viewer .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 44px; display: flex; align-items: center; gap: 10px; padding: 0 10px;
+  background: #262626; white-space: nowrap; }
+.cm-viewer .bar .b { background: #3d3d3d; border-radius: 6px; padding: 3px 10px; }
+.cm-viewer .bar .b.on { background: #ffff55; color: #000; }
+.cm-viewer .tl { flex: 1; height: 6px; border-radius: 3px; background: #555; position: relative; }
+.cm-viewer .tl i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; background: #55ffff; }
+.cm-thumb { position: absolute; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 40px;
+  color: rgba(255,255,255,.85); }
+.cm-thumb .cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 3px 6px; background: rgba(0,0,0,.55); font-size: 16px; color: #fff;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cm-thumb .apart { position: absolute; right: 5px; top: 5px; background: rgba(0,0,0,.65); color: #fff; font-size: 16px; padding: 1px 7px;
+  border-radius: 5px; }
+.cm-thumb.marked { box-shadow: 0 0 0 4px #ffff55; }

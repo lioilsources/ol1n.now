@@ -42,7 +42,7 @@ sfx, music). A category with no manifest rows emits nothing at all — that is h
 ## Visuals gallery
 
 The flat one: categorised artwork, no entities, no audio. `doodlebugs`, `kittens`,
-`mutants`, `memeshorts`, `immunorun`, `handwrittenstickers`, `swypekids`, `webtoon`, `kaceny`, `metropole` and `megajob` have one.
+`mutants`, `memeshorts`, `immunorun`, `handwrittenstickers`, `swypekids`, `webtoon`, `kaceny`, `metropole`, `megajob` and `commander` have one.
 `scripts/import-visuals.sh <slug>` holds one `import_<slug>` function per app — where
 the art lives in that app's checkout, how it is bucketed, the Czech titles — and
 `make build` only copies the result. Gated on `dist/visuals/<slug>/cats.tsv`; emits a
@@ -92,6 +92,9 @@ What deliberately stays out of a gallery, per app:
   WebP q82 into `visuals/<cat>/` and rewrites `assets.tsv`; `cats.tsv` is hand-written. Every
   image carries the „NÁVRH · MegaJob · olin.now“ stamp in its bottom strip. Layout `phone`
   shows whole screens uncropped; boards use `sheet`.
+- **commander** — the same procedure as megajob, boards only (`kind` `board`), with its own
+  `wf.css` in the app's colours (blue panels, `cm-` classes) meant to look like a finished
+  window. Stamp „NÁVRH · Commander · olin.now“.
 
 The default checkout paths are the local folder names, three of which differ from the
 GitHub repo: `KittenCards` (Kittens), `MutantCards` (Mutants), `HandWritenStickers`
