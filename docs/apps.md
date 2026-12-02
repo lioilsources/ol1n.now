@@ -142,14 +142,14 @@ No MegaJob prices on the page — only „základ zdarma, placené doplňky“.
 
 **commander** (Commander, added 2026-12-01) is a product that does not exist yet: a two-panel
 file manager driven by dragging commands (plan `COMMANDER_PLAN.md` in the Commander project's
-`Prompts/`, the source of every text on the page). `repo:` and `artifacts:` are empty until the
-public repo `lioilsources/Commander` exists, so the page shows „Buildy brzy k dispozici“, no store
-badge, and the „Řekni, co ti chybí“ section of `pages/features.html` lists its questions as plain
-text with a `business.html` link instead of prefilled GitHub Discussions links. Everything on the
+`Prompts/`, the source of every text on the page). `repo:` is the public app repo
+(no releases yet, so the page shows „Buildy brzy k dispozici“ and no store badge); the nine
+questions in „Řekni, co ti chybí“ of `pages/features.html` open a new GitHub Discussion in the
+Ideas category with a prefilled title. Everything on the
 page is a draft rendered from `apps/commander/wireframes/` (see `docs/galleries.md`); the
 screenshot sections stay empty on purpose and file names in the drafts are made up.
 `icon.png` is a placeholder (two teal panels on #0000AA). The page avoids the trademarked name
-of the classic DOS commander („klasické commandery“). Once the web demo exists, `play:` is added (plan chapter 10).
+of the classic DOS commander („klasické commandery“). `play:` is the web demo (practice files, wasm) deployed by the app repo's CI to its GitHub Pages.
 
 **webtoon** (added 2026-10-18) is an unreleased project (Go backend + Flutter app + Python
 prototype in the public repo `lioilsources/Webtoon`, no releases), so `repo:` is empty and
