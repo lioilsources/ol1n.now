@@ -84,6 +84,7 @@ also ads, tracking and accounts.
 
 ### Status
 
-In preparation. The plan and these drafts are done. The app will be for Windows, macOS and
-Linux. If something is missing or does not make sense to you, tell me on the “How it
+In preparation. The plan, these drafts and a practice version are done: you can try the
+controls in the browser on practice files (button at the top). The app will be for Windows,
+macOS and Linux. If something is missing or does not make sense to you, tell me on the “How it
 works” page.

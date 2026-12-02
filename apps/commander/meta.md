@@ -12,6 +12,7 @@ artifacts:
 appstore:
 playstore:
 testflight:
+play: https://lioilsources.github.io/Commander/
 ---
 Commander je správce souborů se dvěma panely vedle sebe. Ovládá se tahem myši a nic
 dalšího k němu není potřeba umět: žádné klávesové zkratky, žádný dvojklik, žádné držení
@@ -88,5 +89,6 @@ Hledání, klávesové zkratky, dvojklik, tahání souborů, tlačítko „nahor
 
 ### Stav
 
-Připravujeme. Hotový je plán a tyto návrhy. Aplikace bude pro Windows, macOS a Linux.
+Připravujeme. Hotový je plán, tyto návrhy a cvičná verze: ovládání jde vyzkoušet v prohlížeči
+na cvičných souborech (tlačítko nahoře). Aplikace bude pro Windows, macOS a Linux.
 Co ti v ní chybí nebo nedává smysl, napiš na stránce „Jak se ovládá“.

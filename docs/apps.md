@@ -149,7 +149,7 @@ Ideas category with a prefilled title. Everything on the
 page is a draft rendered from `apps/commander/wireframes/` (see `docs/galleries.md`); the
 screenshot sections stay empty on purpose and file names in the drafts are made up.
 `icon.png` is a placeholder (two teal panels on #0000AA). The page avoids the trademarked name
-of the classic DOS commander („klasické commandery“). Once the web demo exists, `play:` is added (plan chapter 10).
+of the classic DOS commander („klasické commandery“). `play:` is the web demo (practice files, wasm) deployed by the app repo's CI to its GitHub Pages.
 
 **webtoon** (added 2026-10-18) is an unreleased project (Go backend + Flutter app + Python
 prototype in the public repo `lioilsources/Webtoon`, no releases), so `repo:` is empty and
