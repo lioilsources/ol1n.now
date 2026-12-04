@@ -136,3 +136,21 @@ the game's own debug hooks: console commands (`/island volcanic`, `/monster drag
 The game is landscape only, so `resize-screenshots.sh` `fill` now turns the store target
 for a landscape source (Play 1920x1080, App Store 2868x1320 / 2796x1290). The full store
 kit (cs + en, iPad 13" and Play variants, feature graphic) lives outside this repo.
+
+## MangaPrompts (TsumikiMangaBot) builder shots
+
+`apps/mangaprompts/screenshots/raw/mobile/web/` (4 files, 402×874 @3x) are a `flutter build web`
+of a **scratch clone** of MangaPrompts, shot with `shoot.mjs`. The one hand edit, made only in
+that clone: `lib/app.dart` opens `HomeScreen` (the prompt builder) on the web too, instead of
+`WebEntry` (photo animation, which needs Telegram). Builder, Restyle and "Try a haircut" are
+offline screens: blocks, styles and haircut previews are bundled assets, nothing is generated,
+so no ComfyUI is involved. The credits badge reads `⚡ ?` on the sub-screens because the bot
+backend is not there to answer. The haircut previews load lazily and headless Chrome drops
+some of them: scroll in steps (`swipe` 200, 200, 220 with 6 s waits) and take several runs.
+
+## ChemoMat Deník
+
+`apps/chemomat/screenshots/raw/mobile/ios/6-denik.png` is `iphone69_04.png` of the v0.1.4
+store kit (`Distribution/Apple/Alchymio/screenshots/cs/`). The rest of that kit stayed out:
+the older shots here are full-bleed, the new ones are letterboxed and two are near-duplicates.
+The store has no per-language gallery, so the `en` set is not used.
