@@ -41,7 +41,9 @@ bucket_patterns() {
   case "$1" in
     macos)   echo 'macos|mac-os|mac_os|\.dmg' ;;
     windows) echo 'windows|win64|win-x64|win32|\.exe$|\.msi$' ;;
-    linux)   echo '\.appimage$' 'linux|\.tar\.gz$' ;;   # prefer AppImage, else tar.gz
+    # prefer an x86_64 AppImage (most Linux PCs; Commander also ships aarch64), then any
+    # AppImage, else tar.gz
+    linux)   echo '(x86_64|amd64|x64).*\.appimage$' '\.appimage$' 'linux|\.tar\.gz$' ;;
     android) echo '\.apk$' ;;
     mod)     echo '\.zip$' ;;
   esac
