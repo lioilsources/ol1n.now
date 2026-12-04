@@ -10,6 +10,17 @@ This page describes what we are building. The pictures are draft screens, not
 screenshots of a finished app. The file names in them are made up, and the drafts are
 in Czech.
 
+### Test version to download
+
+A test version is available for Windows and Linux. It plays video and sound by itself.
+
+- **Windows:** unzip it and run `Commander.exe`. The build is not signed yet, so Windows may
+  show a SmartScreen warning: choose “More info” and “Run anyway”.
+- **Linux:** make the `.AppImage` file executable (`chmod +x`) and run it.
+
+The macOS version comes once it is signed. Until then you can try the
+[web demo](https://lioilsources.github.io/Commander/).
+
 ### Who it is for
 
 For people who search their computer for where things got saved and who are afraid of

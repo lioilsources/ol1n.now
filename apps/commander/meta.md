@@ -8,7 +8,7 @@ visuals: {n} návrhů obrazovek. Jsou to návrhy, ne snímky hotové aplikace �
 langs: cs,en
 desktop: macos,windows,linux
 mobile:
-artifacts:
+artifacts: windows,linux
 appstore:
 playstore:
 testflight:
@@ -20,6 +20,17 @@ kláves při klikání.
 
 Tahle stránka popisuje, co stavíme. Obrázky jsou návrhy obrazovek, ne snímky hotové
 aplikace. Názvy souborů v nich jsou smyšlené.
+
+### Zkušební verze ke stažení
+
+Pro Windows a Linux je ke stažení zkušební verze. Video a zvuk přehrává sama.
+
+- **Windows:** rozbal zip a spusť `Commander.exe`. Verze zatím není podepsaná, takže Windows
+  může ukázat varování SmartScreen: „Další informace“ a „Přesto spustit“.
+- **Linux:** soubor `.AppImage` označ jako spustitelný (`chmod +x`) a spusť.
+
+Verze pro macOS přijde, až bude podepsaná. Zatím si ji můžeš vyzkoušet jako
+[webové demo](https://lioilsources.github.io/Commander/).
 
 ### Pro koho
 

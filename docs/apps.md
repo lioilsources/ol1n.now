@@ -227,3 +227,10 @@ Every number on the page (rewards, fares, fines, 36 minigames, 25+ landmarks per
 hand-copied from that repo's `content/tuning.yaml`, `content/minigames/catalog.yaml` and
 `specs/economy.md` / `specs/travel.md` as of 2026-11-24 and drifts with them. Languages: cs, en.
 
+
+**commander** sets `artifacts: windows,linux`: its macOS DMG stays off the page until it is
+signed. It ships Linux AppImages for x86_64 and aarch64, so the linux bucket prefers an
+`x86_64`/`amd64`/`x64` AppImage (before that the store served whichever finished uploading
+first, an aarch64 one, 2026-12-04). The repo also carries a `libmpv-lgpl-…` pre-release whose
+archives are named `libmpv-lgpl-{mac,w64,gnu}-<arch>.tar.xz` on purpose, so no bucket ever
+offers them as the app.
