@@ -114,8 +114,11 @@ verrouillage affiche le titre du conte, le passage en cours de lecture et la pau
 
 ### Sans pub, sans compte
 
-Hajánek n'a ni pub, ni inscription, ni statistiques. Les contes et les sons sont sur le
-téléphone et jouent hors ligne. L'appli n'utilise le réseau que pour télécharger de
-nouveaux contes et envoyer ta voix, si tu le souhaites.
+Hajánek n’a ni publicité ni inscription. L’app envoie seulement des statistiques
+d’utilisation anonymes, sans identifiant d’appareil et sans rien sur ton enfant, et
+tu peux les désactiver dans les réglages. Les histoires et les sons sont sur le
+téléphone et fonctionnent hors ligne. L’app n’utilise le réseau que pour télécharger
+de nouvelles histoires, envoyer ta voix si tu le souhaites, et transmettre ces
+statistiques.
 
 L'appli s'adresse aux enfants d'environ trois à huit ans.

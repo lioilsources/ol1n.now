@@ -111,8 +111,10 @@ Màn hình khóa hiển thị tên câu chuyện, đoạn đang được đọc 
 
 ### Không quảng cáo, không tài khoản
 
-Hajánek không có quảng cáo, không cần đăng ký và không có phân tích. Truyện và âm thanh
-nằm trong điện thoại và phát ngoại tuyến. Ứng dụng chỉ dùng mạng để tải truyện mới và để
-tải giọng của bạn lên, nếu bạn muốn.
+Hajánek không có quảng cáo và không cần đăng ký. Ứng dụng chỉ gửi thống kê sử dụng
+ẩn danh, không có mã nhận dạng thiết bị và không có bất cứ điều gì về con bạn, và
+bạn có thể tắt trong phần cài đặt. Truyện và âm thanh nằm trong điện thoại và phát
+ngoại tuyến. Ứng dụng chỉ dùng mạng để tải truyện mới, tải giọng của bạn lên nếu bạn
+muốn, và gửi các thống kê đó.
 
 Ứng dụng dành cho trẻ từ khoảng ba đến tám tuổi.

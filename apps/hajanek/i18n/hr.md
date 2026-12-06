@@ -106,8 +106,10 @@ nekoliko sekundi sam potamni, a jedino što se na njemu miče jest krug koji pol
 
 ### Bez oglasa, bez računa
 
-Hajánek nema oglase, registraciju ni analitiku. Bajke i zvukovi su u telefonu i sviraju
-bez veze. Mrežu aplikacija koristi samo za preuzimanje novih bajki i za slanje tvog
-glasa, ako ga želiš.
+Hajánek nema oglase ni registraciju. Šalje samo anonimnu statistiku korištenja, bez
+identifikatora uređaja i bez ičega o vašem djetetu, a u postavkama je možete
+isključiti. Priče i zvukovi su u telefonu i rade bez interneta. Mrežu aplikacija
+koristi samo za preuzimanje novih priča, za slanje vašeg glasa ako to želite i za
+slanje te statistike.
 
 Aplikacija je za djecu otprilike od tri do osam godina.

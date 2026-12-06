@@ -111,8 +111,10 @@ de bloqueig hi ha el títol del conte, la part que s'està llegint i el botó de
 
 ### Sense anuncis, sense compte
 
-Hajánek no té anuncis, registre ni analítica. Els contes i els sons són al telèfon i
-sonen sense connexió. L'app només fa servir la xarxa per descarregar contes nous i
-per pujar la teva veu, si la vols.
+Hajánek no té anuncis ni registre. Només envia estadístiques d’ús anònimes, sense
+identificador del dispositiu i sense res sobre el teu fill, i les pots desactivar a
+la configuració. Els contes i els sons són al telèfon i funcionen sense connexió.
+L’app només fa servir la xarxa per baixar contes nous, pujar la teva veu si ho vols
+i enviar aquestes estadístiques.
 
 L'app és per a nens d'uns tres a vuit anys.

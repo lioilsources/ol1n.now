@@ -104,8 +104,10 @@ który właśnie jest czytany, i pauza.
 
 ### Bez reklam, bez konta
 
-Hajánek nie ma reklam, rejestracji ani analityki. Bajki i dźwięki są w telefonie i grają
-offline. Aplikacja korzysta z sieci tylko do pobierania nowych bajek i do wysłania
-twojego głosu, jeśli go chcesz.
+Hajánek nie ma reklam ani rejestracji. Wysyła tylko anonimowe statystyki użycia, bez
+identyfikatora urządzenia i bez czegokolwiek o twoim dziecku, a w ustawieniach
+możesz je wyłączyć. Bajki i dźwięki są w telefonie i działają offline. Z sieci
+aplikacja korzysta tylko, by pobrać nowe bajki, wysłać twój głos, jeśli tego chcesz,
+i przesłać te statystyki.
 
 Aplikacja jest dla dzieci mniej więcej od trzech do ośmiu lat.

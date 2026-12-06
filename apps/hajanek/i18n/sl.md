@@ -106,8 +106,10 @@ bere, in premor.
 
 ### Brez oglasov, brez računa
 
-Hajánek nima oglasov, registracije ne analitike. Pravljice in zvoki so v telefonu in
-igrajo brez povezave. Omrežje aplikacija uporablja le za prenos novih pravljic in za
-nalaganje tvojega glasu, če si ga želiš.
+Hajánek nima oglasov in ne zahteva registracije. Pošilja le anonimno statistiko
+uporabe, brez identifikatorja naprave in brez česar koli o vašem otroku, v
+nastavitvah pa jo lahko izklopite. Pravljice in zvoki so v telefonu in delujejo brez
+povezave. Omrežje aplikacija uporablja le za prenos novih pravljic, za nalaganje
+vašega glasu, če to želite, in za pošiljanje te statistike.
 
 Aplikacija je za otroke od približno treh do osmih let.

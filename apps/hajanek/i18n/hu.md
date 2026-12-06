@@ -110,8 +110,10 @@ gomb látható.
 
 ### Reklám nélkül, fiók nélkül
 
-A Hajánekben nincs reklám, regisztráció és analitika. A mesék és a hangok a telefonon
-vannak, és offline szólnak. Az alkalmazás csak új mesék letöltéséhez és a hangod
-feltöltéséhez használja a hálózatot, ha kéred.
+A Hajánekben nincs reklám és nincs regisztráció. Csak névtelen használati
+statisztikát küld, eszközazonosító és a gyerekedre vonatkozó bármilyen adat nélkül,
+és a beállításokban kikapcsolhatod. A mesék és a hangok a telefonon vannak, és
+offline is szólnak. A hálózatot az app csak új mesék letöltésére, a hangod
+feltöltésére, ha szeretnéd, és ennek a statisztikának a küldésére használja.
 
 Az alkalmazás nagyjából háromtól nyolcéves korig ajánlott.
