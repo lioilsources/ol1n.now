@@ -2,38 +2,36 @@
 slug: rymomat
 name: RymoMat
 repo: lioilsources/RymoMat
-icon_src: app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png
-tagline: Editor básní, který při psaní nabízí rýmy — podle výslovnosti, ne podle písmen
+icon_src: app/assets/icon/icon.png
+tagline: Editor básní, který při psaní nabízí rýmy — i ty, které už použili čeští básníci
 featured: false
-langs: cs,en,ar,bn,ca,da,de,el,es,fi,fr,gu,he,hi,hr,hu,id,it,ja,kn,ko,ml,mr,ms,nb,nl,or,pa,pl,pt-BR,pt-PT,ro,ru,sk,sl,sv,ta,te,th,tr,uk,ur,vi,zh-Hans,zh-Hant
+langs: cs
 desktop:
 mobile: android,ios
-artifacts: android
+artifacts: none
 appstore:
 playstore:
 testflight:
 ---
-RymoMat je zápisník na básně a texty písní. Když dopíšeš verš, nabídne rýmy
-na jeho poslední slovo. Hledá je podle **výslovnosti**, ne podle písmen: „led“ se
-čte [let], takže k němu najde i „plet“ a „let“.
+RymoMat je zápisník na básně. Při psaní ukazuje pod textem lištu s rýmy na
+konec verše: klepnutím se slovo doplní, dlouhým podržením se ukáže, kde ten
+rým použili básníci 19. a začátku 20. století. Rýmovník funguje i samostatně:
+napíšete slovo nebo celý verš a dostanete rýmy seřazené od plných po volné.
 
-### Doložené rýmy
+### Jak hledá rýmy
 
-Ke každému návrhu ukáže, jestli ho už někdo použil: dvojice, které zrýmovali
-skuteční čeští básníci, i s ukázkou veršů. Data pocházejí z Korpusu českého
-verše (Ústav pro českou literaturu AV ČR).
+Slova převádí na výslovnost podle pravidel češtiny (spodoba znělosti,
+ď/ť/ň před i a ě, dvojhlásky), takže rýmuje to, co zní stejně, ne to, co se
+stejně píše. Nejvýš staví rýmy **doložené v poezii**: přes 600 tisíc dvojic
+z Korpusu českého verše Ústavu pro českou literaturu AV ČR. Pak následují plné
+rýmy, mužské, volné a na přání i asonance. Slovník má 277 tisíc tvarů.
 
-### Sbírky, editor, rýmovník
+### Sbírky
 
-Básně si ukládáš do sbírek, píšeš v editoru s lištou rýmů a v rýmovníku si
-můžeš rýmy na libovolné slovo dohledat i bez psaní. Návrhy naskočí okamžitě,
-protože všechno běží v telefonu.
-
-Funguje offline, bez účtu a bez sledování. Zatím jen česky.
+Básně se ukládají do sbírek v jednoduchém textovém formátu (YAML), který jde
+vyexportovat a otevřít v aplikaci StreamPoetry. Import umí i obyčejný text.
 
 ### Stav
 
-Ve vývoji: rýmový engine, data a aplikace se sbírkami, editorem a rýmovníkem
-jsou hotové. Testovací verze pro iPhone jde přes TestFlight jen pozvaným
-testerům, pro Android je APK v sekci **Ke stažení**. V App Storu ani na Google
-Play zatím není.
+Ve vývoji, zatím bez veřejného vydání. Celá aplikace funguje offline, bez
+účtu a bez reklam. Data rýmů jsou pod licencí CC BY-SA 4.0, kód pod MIT.

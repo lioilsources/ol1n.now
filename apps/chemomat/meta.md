@@ -2,42 +2,42 @@
 slug: chemomat
 name: ChemoMat
 repo: lioilsources/Alchymio
-icon_src: app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png
-tagline: Chemická fabrika a laboratoř — každá reakce ve hře je skutečná
+icon_src: app/assets/icon/icon.png
+tagline: Hra o chemii pro děti: skutečné pokusy, Lexikon kouzel a vlastní fabrika
+langs: cs,en
 featured: false
-langs: cs,en,ar,bn,ca,da,de,el,es,fi,fr,gu,he,hi,hr,hu,id,it,ja,kn,ko,ml,mr,ms,nb,nl,or,pa,pl,pt-BR,pt-PT,ro,ru,sk,sl,sv,ta,te,th,tr,uk,ur,vi,zh-Hans,zh-Hant
 desktop:
 mobile: android,ios
-artifacts:
 appstore:
 playstore:
 testflight:
 ---
-ChemoMat je chemie, která opravdu funguje. Smícháš jedlou sodu s octem a sopka
-vybuchne, protože vzniká oxid uhličitý. Každá reakce ve hře je skutečná
-a vyčíslená.
+ChemoMat (anglicky Alchymio) je hra o chemii pro děti od 8 let. Je ve vývoji, první verze míří do TestFlightu.
 
-### LAB
+### Laboratorní stůl
 
-Stůl s lahvemi, kádinkami, kahanem a zkumavkami. Přes 70 pokusů od sopky po
-titraci. Před pokusem odhadneš, co se stane, a za správný odhad dostaneš hvězdy.
+Kádinky, baňky, zkumavky, kahan, kapátko a špejle. Dítě míchá látky z kuchyňské police
+a školní skříňky a dívá se, co se stane: šumí to, pění, mění barvu, štěkne. Před pokusem
+odhadne, co se stane, a za správný odhad dostane hvězdu. Maskot Bublík říká, proč se to děje.
 
 ### Lexikon kouzel
 
-Každá objevená reakce je karta s vysvětlením na třech úrovních, od kouzelníka
-po mistra. Periodická tabulka je sbírka a na molekuly si můžeš ťuknout.
+Každá objevená reakce je karta s vysvětlením na třech úrovních. Periodická tabulka jako
+sbírka a molekuly, na které jde ťuknout. Rovnice ve čtyřech úrovních zápisu, od obrázků po vzorce.
 
 ### Fabrika
 
-Postavíš linku, která z mořské vody udělá sůl, ze vzduchu kyslík a z ropy
-plast. Pásy, potrubí a stroje, zakázky od kuchařky, hasičů i nemocnice.
-A nakonec Mars.
+Pásy, potrubí a stroje: z mořské vody sůl, ze vzduchu kyslík. Zakázky od kuchařky,
+hasičů i nemocnice.
 
-- Rovnice ve čtyřech úrovních zápisu, od obrázků po vzorce.
-- Funguje offline. Žádné reklamy, žádné sledování, žádný účet.
+### Pravdivá chemie
 
-### Stav
+Každá reakce ve hře je skutečná a vyčíslená; hra ji před vydáním kontroluje počítáním atomů.
+Nebezpečné kombinace hra zastaví a vysvětlí, proč se doma nikdy nemíchají čisticí prostředky.
 
-Hra je dohraná od první kapitoly po Mars, grafika je zatím zčásti zástupná.
-Testovací verze pro iPhone a iPad jde přes TestFlight jen pozvaným testerům.
-V App Storu ani na Google Play zatím není.
+### Pro děti
+
+Bez reklam, bez sledování, bez účtu. Funguje bez internetu. První tři kapitoly Fabriky
+a většina pokusů jsou zdarma; celou hru odemkne jeden nákup za rodičovskou bránou.
+
+Postaveno ve Flutteru a Flame.

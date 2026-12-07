@@ -140,6 +140,17 @@ the visuals gallery and `pages/features.html` are rendered from `apps/megajob/wi
 addresses in the drafts are made up. `icon.png` is a placeholder (white M on #2f6fed).
 No MegaJob prices on the page — only „základ zdarma, placené doplňky“.
 
+**commander** (Commander, added 2026-12-01) is a product that does not exist yet: a two-panel
+file manager driven by dragging commands (plan `COMMANDER_PLAN.md` in the Commander project's
+`Prompts/`, the source of every text on the page). `repo:` is the public app repo
+(no releases yet, so the page shows „Buildy brzy k dispozici“ and no store badge); the nine
+questions in „Řekni, co ti chybí“ of `pages/features.html` open a new GitHub Discussion in the
+Ideas category with a prefilled title. Everything on the
+page is a draft rendered from `apps/commander/wireframes/` (see `docs/galleries.md`); the
+screenshot sections stay empty on purpose and file names in the drafts are made up.
+`icon.png` is a placeholder (two teal panels on #0000AA). The page avoids the trademarked name
+of the classic DOS commander („klasické commandery“). `play:` is the web demo (practice files, wasm) deployed by the app repo's CI to its GitHub Pages.
+
 **webtoon** (added 2026-10-18) is an unreleased project (Go backend + Flutter app + Python
 prototype in the public repo `lioilsources/Webtoon`, no releases), so `repo:` is empty and
 `desktop: Web` only produces the badge; `i18n/cs.tsv` rewords downloads and the empty desktop
@@ -217,15 +228,20 @@ hand-copied from that repo's `content/tuning.yaml`, `content/minigames/catalog.y
 `specs/economy.md` / `specs/travel.md` as of 2026-11-24 and drifts with them. Languages: cs, en.
 
 
-**naproti**, **chemomat**, **rymomat** (added 2026-12-01) and **pravdomer** are in TestFlight
-only, so no page says App Store / Google Play until a listing is live. chemomat's repo is
-`lioilsources/Alchymio` (bundle id `com.ol1n.chemomat`). naproti and rymomat ship a public APK on
-GitHub Releases (`artifacts: android`); chemomat releases only an IPA and pravdomer's builds talk
-to a private server, so both keep `artifacts:` empty and `i18n/<lang>.tsv` rewords `dl.empty`.
-All four sets of shots were rendered without a device by golden-style harnesses in **scratch
-copies** (nothing committed to the app repos): chemomat via its own `app/test/store_shots_test.dart`
-(`--dart-define=SHOTS=true`, iphone_69 cs; landscape-only game, so 2868×1320), the other three
-by throwaway `screenshots_test.dart` harnesses at 402×874 @3x. Naproti's shots use the app's
-placeholder art (no art pack released yet) and pravdomer's article and scores are invented
-fixtures. In the test, text without an explicit `fontFamily` (chemomat atoms, naproti dice)
-renders as boxes, so those copies set Roboto by hand.
+**commander** sets `artifacts: windows,linux`: its macOS DMG stays off the page until it is
+signed. It ships Linux AppImages for x86_64 and aarch64, so the linux bucket prefers an
+`x86_64`/`amd64`/`x64` AppImage (before that the store served whichever finished uploading
+first, an aarch64 one, 2026-12-04). The repo also carries a `libmpv-lgpl-…` pre-release whose
+archives are named `libmpv-lgpl-{mac,w64,gnu}-<arch>.tar.xz` on purpose, so no bucket ever
+offers them as the app.
+
+**pravdomer** is in TestFlight only, so its page names no store and `i18n/<lang>.tsv` rewords
+`dl.empty`; its builds talk to a private server, so `artifacts:` stays empty. The naproti,
+chemomat and rymomat pages come from their own app sessions; 2026-12-07 added only their
+screenshots. All four sets of shots were rendered without a device by golden-style harnesses in
+**scratch copies** (nothing committed to the app repos): chemomat via its own
+`app/test/store_shots_test.dart` (`--dart-define=SHOTS=true`, iphone_69 cs; landscape-only game,
+so 2868×1320), the other three by throwaway `screenshots_test.dart` harnesses at 402×874 @3x.
+Naproti's shots use the app's placeholder art (no art pack released yet) and pravdomer's article
+and scores are invented fixtures. In the test, text without an explicit `fontFamily` (chemomat
+atoms, naproti dice) renders as boxes, so those copies set Roboto by hand.
