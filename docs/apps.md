@@ -234,3 +234,14 @@ signed. It ships Linux AppImages for x86_64 and aarch64, so the linux bucket pre
 first, an aarch64 one, 2026-12-04). The repo also carries a `libmpv-lgpl-…` pre-release whose
 archives are named `libmpv-lgpl-{mac,w64,gnu}-<arch>.tar.xz` on purpose, so no bucket ever
 offers them as the app.
+
+**pravdomer** is in TestFlight only, so its page names no store and `i18n/<lang>.tsv` rewords
+`dl.empty`; its builds talk to a private server, so `artifacts:` stays empty. The naproti,
+chemomat and rymomat pages come from their own app sessions; 2026-12-07 added only their
+screenshots. All four sets of shots were rendered without a device by golden-style harnesses in
+**scratch copies** (nothing committed to the app repos): chemomat via its own
+`app/test/store_shots_test.dart` (`--dart-define=SHOTS=true`, iphone_69 cs; landscape-only game,
+so 2868×1320), the other three by throwaway `screenshots_test.dart` harnesses at 402×874 @3x.
+Naproti's shots use the app's placeholder art (no art pack released yet) and pravdomer's article
+and scores are invented fixtures. In the test, text without an explicit `fontFamily` (chemomat
+atoms, naproti dice) renders as boxes, so those copies set Roboto by hand.
