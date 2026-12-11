@@ -15,7 +15,7 @@ announcement takes a few seconds.
 
 Prefer no voice? Use **tones**: two short mean speed up, one long slow down, and silence
 means you're on target. Music in another app only gets quieter during an announcement, it
-never stops. The voice speaks 15 languages.
+never stops. The voice speaks 45 languages.
 
 **Ghost** is the second mode. Pick one of your earlier runs that started within 300 m of
 where you're standing and race it: “143 m ahead of the ghost”.
@@ -47,9 +47,11 @@ to stop.
 
 ### Your data is yours
 
-Běhánek has no account, no server, no analytics and no ads. Routes stay on your phone and
-your location is never sent anywhere. The app asks for location only “while using the
-app”, never “always”.
+Běhánek has no account, no ads and no third-party analytics. Routes stay on your
+phone and your location is never sent anywhere. It sends only anonymous usage
+statistics (which screens and features get used, never your location or routes),
+and you can turn them off in Settings. The app asks for location only “while
+using the app”, never “always”.
 
 Every run can be **exported as GPX** and all of them backed up to a ZIP. Export is always
 free.
@@ -61,4 +63,4 @@ reads single GPX files as well as a full Strava bulk export (ZIP), so the pacer 
 form to work with from your very first run. Before you pay, you can preview for free what
 will be imported.
 
-The app and the voice speak 15 languages, distances in km or miles.
+The app and the voice speak 45 languages, distances in km or miles.

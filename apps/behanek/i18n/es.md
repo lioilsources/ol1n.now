@@ -16,7 +16,7 @@ rápido». Un aviso dura unos segundos.
 
 En lugar de la voz pueden sonar solo **tonos**: dos cortos significan acelera, uno largo
 frena y el silencio, que vas en ritmo. La música de otra app solo baja de volumen durante
-el aviso, no se para. La voz habla 15 idiomas.
+el aviso, no se para. La voz habla 45 idiomas.
 
 **Fantasma** es el segundo modo. Eliges una de tus carreras anteriores que empezara a
 menos de 300 m de donde estás y corres contra ella: «143 m por delante del fantasma».
@@ -51,9 +51,11 @@ si se te olvidó parar.
 
 ### Tus datos son tuyos
 
-Běhánek no tiene cuenta, servidor, analíticas ni anuncios. Las rutas se quedan en tu móvil
-y la ubicación no se envía a ningún sitio. La app pide la ubicación solo «mientras se usa
-la app», nunca «siempre».
+Běhánek no tiene cuenta ni anuncios y no usa analíticas de terceros. Las rutas
+se quedan en tu móvil y tu ubicación nunca se envía a ningún sitio. Solo envía
+estadísticas de uso anónimas (qué pantallas y funciones se usan, nunca tu
+ubicación ni tus rutas), que puedes desactivar en Ajustes. La app pide la
+ubicación solo «mientras se usa la app», nunca «siempre».
 
 Cada carrera se puede **exportar como GPX** y todas juntas, guardar en un ZIP. Exportar
 siempre es gratis.
@@ -65,4 +67,4 @@ archivos GPX sueltos y también la exportación completa de Strava (ZIP). Así l
 tiene tu forma desde tu primera carrera. Antes de pagar, puedes ver gratis qué se va a
 importar.
 
-La app y la voz están en 15 idiomas, las distancias en km o millas.
+La app y la voz están en 45 idiomas, las distancias en km o millas.

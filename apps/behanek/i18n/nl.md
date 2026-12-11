@@ -16,7 +16,7 @@ seconden sneller”. Een melding duurt een paar seconden.
 
 In plaats van spraak kun je ook alleen **tonen** laten klinken: twee korte betekenen
 versnellen, één lange vertragen en stilte dat je op schema ligt. Muziek in een andere app
-wordt tijdens een melding alleen zachter, hij stopt niet. De stem spreekt 15 talen.
+wordt tijdens een melding alleen zachter, hij stopt niet. De stem spreekt 45 talen.
 
 **Geest** is de tweede modus. Je kiest een van je eerdere runs die binnen 300 m van waar je
 nu staat begon, en loopt ertegen: „143 m voor op de geest”.
@@ -50,9 +50,12 @@ inkorten als je vergat te stoppen.
 
 ### Jouw data zijn van jou
 
-Běhánek heeft geen account, geen server, geen analytics en geen advertenties. Routes
-blijven op je telefoon en je locatie wordt nergens heen gestuurd. De app vraagt je locatie
-alleen „tijdens gebruik van de app”, nooit „altijd”.
+Běhánek heeft geen account en geen advertenties, en gebruikt geen analytics van
+derden. Routes blijven op je telefoon en je locatie wordt nergens heen gestuurd.
+De app stuurt alleen anonieme gebruiksstatistieken (welke schermen en functies
+gebruikt worden, nooit je locatie of routes), die je in Instellingen kunt
+uitzetten. De app vraagt je locatie alleen „tijdens gebruik van de app”, nooit
+„altijd”.
 
 Elke run kun je **exporteren als GPX** en alles in één keer back-uppen naar een ZIP.
 Exporteren is altijd gratis.
@@ -64,4 +67,4 @@ abonnement. Het leest losse GPX-bestanden én een volledige bulkexport van Strav
 Zo heeft de pacer vanaf je allereerste run een vorm om mee te rekenen. Voordat je betaalt,
 zie je gratis wat er geïmporteerd wordt.
 
-De app en de stem zijn er in 15 talen, afstanden in km of mijlen.
+De app en de stem zijn er in 45 talen, afstanden in km of mijlen.

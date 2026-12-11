@@ -10,7 +10,7 @@ mobile: android,ios
 artifacts: android
 langs: cs,en,ar,bn,ca,da,de,el,es,fi,fr,gu,he,hi,hr,hu,id,it,ja,kn,ko,ml,mr,ms,nb,nl,or,pa,pl,pt-BR,pt-PT,ro,ru,sk,sl,sv,ta,te,th,tr,uk,ur,vi,zh-Hans,zh-Hant
 appstore:
-playstore:
+playstore: https://play.google.com/store/apps/details?id=com.ol1n.behanek
 testflight:
 ---
 Běhánek dělá jen to, co potřebuješ, když máš na nohou boty. Zaznamená běh,
@@ -27,7 +27,7 @@ pět deset, o pět sekund rychleji“. Hlášení trvá pár vteřin.
 
 Místo řeči můžou hrát jen **tóny**: dva krátké znamenají zrychli, jeden dlouhý
 zpomal a ticho, že jsi v plánu. Hudba v jiné appce se při hlášení jen ztiší,
-nezastaví se. Hlas mluví 15 jazyky.
+nezastaví se. Hlas mluví 45 jazyky.
 
 **Duch** je druhý režim. Vybereš si jeden svůj starší běh se startem do 300 m
 od místa, kde zrovna stojíš, a běžíš proti němu: „143 m před duchem“.
@@ -59,8 +59,10 @@ když jsi zapomněl(a) zastavit.
 
 ### Tvoje data jsou tvoje
 
-Běhánek nemá účet, server, analytiku ani reklamy. Trasy zůstávají v telefonu
-a poloha se nikam neposílá. Appka chce polohu jen „při používání“, nikdy „vždy“.
+Běhánek nemá účet ani reklamy a nepoužívá analytiku třetích stran. Trasy
+zůstávají v telefonu a poloha se nikam neposílá. Posílá jen anonymní statistiky
+používání (které obrazovky a funkce se používají, nikdy polohu ani trasy) a v
+nastavení je můžeš vypnout. Appka chce polohu jen „při používání“, nikdy „vždy“.
 
 Každý běh se dá **exportovat jako GPX** a všechny najednou zálohovat do ZIPu.
 Export je vždycky zdarma.
@@ -72,4 +74,4 @@ Načte jednotlivé GPX soubory i celý hromadný export ze Stravy (ZIP). Díky t
 pacer formu z čeho počítat hned od prvního běhu. Před zaplacením si zdarma
 prohlédneš, co se naimportuje.
 
-Appka i hlas jsou v 15 jazycích, vzdálenosti v km nebo mílích.
+Appka i hlas jsou v 45 jazycích, vzdálenosti v km nebo mílích.

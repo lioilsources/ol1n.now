@@ -16,7 +16,7 @@ muutaman sekunnin.
 
 Puheen sijaan voi soida pelkkiä **ääniä**: kaksi lyhyttä tarkoittaa kiristä, yksi pitkä
 hidasta, ja hiljaisuus, että olet suunnitelmassa. Toisen sovelluksen musiikki vain
-hiljenee ilmoituksen ajaksi, se ei pysähdy. Ääni puhuu 15 kieltä.
+hiljenee ilmoituksen ajaksi, se ei pysähdy. Ääni puhuu 45 kieltä.
 
 **Haamu** on toinen tila. Valitset yhden aiemmista lenkeistäsi, joka alkoi enintään
 300 m:n päästä siitä, missä seisot nyt, ja juokset sitä vastaan: ”143 m haamun edellä”.
@@ -50,9 +50,12 @@ unohdit pysäyttää.
 
 ### Tietosi ovat sinun
 
-Běhánekissa ei ole tiliä, palvelinta, analytiikkaa eikä mainoksia. Reitit pysyvät
-puhelimessa, eikä sijaintiasi lähetetä minnekään. Sovellus pyytää sijaintia vain
-”käytön aikana”, ei koskaan ”aina”.
+Běhánekissa ei ole tiliä eikä mainoksia, eikä se käytä kolmansien osapuolten
+analytiikkaa. Reitit pysyvät puhelimessa, eikä sijaintiasi lähetetä minnekään.
+Se lähettää vain nimettömiä käyttötilastoja (mitä näkymiä ja toimintoja
+käytetään, ei koskaan sijaintiasi tai reittejäsi), ja ne voi kytkeä pois
+asetuksista. Appi pyytää sijaintia vain ”kun appia käytetään”, ei koskaan
+”aina”.
 
 Jokaisen lenkin voi **viedä GPX-muodossa** ja kaikki kerralla varmuuskopioida ZIP-tiedostoon.
 Vienti on aina ilmaista.
@@ -64,4 +67,4 @@ yksittäiset GPX-tiedostot ja myös Stravan koko joukkoviennin (ZIP), joten pace
 kuntosi pohjaksi heti ensimmäisestä lenkistä alkaen. Ennen maksamista näet ilmaiseksi,
 mitä tuodaan.
 
-Sovellus ja ääni ovat 15 kielellä, matkat kilometreinä tai maileina.
+Sovellus ja ääni ovat 45 kielellä, matkat kilometreinä tai maileina.

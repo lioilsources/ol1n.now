@@ -15,7 +15,7 @@ hvert femte minutt forteller den hvor langt du har kommet og hvordan det går, f
 
 Vil du heller slippe stemmen, kan du velge **toner**: to korte betyr øk farten, én lang
 senk farten, og stillhet betyr at du er i rute. Musikk i en annen app blir bare skrudd
-ned under meldingen, den stopper aldri. Stemmen snakker 15 språk.
+ned under meldingen, den stopper aldri. Stemmen snakker 45 språk.
 
 **Spøkelse** er den andre modusen. Du velger en av de tidligere turene dine som startet
 innenfor 300 m fra der du står nå, og løper mot den: «143 m foran spøkelset».
@@ -46,9 +46,11 @@ stoppe.
 
 ### Dataene dine er dine
 
-Běhánek har ingen konto, ingen server, ingen analyse og ingen reklame. Rutene blir på
-telefonen, og posisjonen din sendes aldri noe sted. Appen ber bare om posisjon «når
-appen er i bruk», aldri «alltid».
+Běhánek har ingen konto og ingen reklame og bruker ingen analyse fra
+tredjeparter. Rutene blir på telefonen, og posisjonen sendes aldri noe sted. Den
+sender bare anonym bruksstatistikk (hvilke skjermer og funksjoner som brukes,
+aldri posisjonen eller rutene dine), og du kan slå den av i innstillingene.
+Appen ber bare om posisjon «når appen er i bruk», aldri «alltid».
 
 Hver tur kan **eksporteres som GPX**, og alle på én gang kan sikkerhetskopieres til en ZIP.
 Eksport er alltid gratis.
@@ -60,4 +62,4 @@ abonnement. Den leser enkeltstående GPX-filer og også en full masseeksport fra
 (ZIP), så pacern har formen din å regne med fra aller første tur. Før du betaler, kan
 du gratis se hva som blir importert.
 
-Appen og stemmen finnes på 15 språk, distanser i km eller miles.
+Appen og stemmen finnes på 45 språk, distanser i km eller miles.
