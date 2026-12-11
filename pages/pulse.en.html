@@ -1,0 +1,64 @@
+<!-- title: Pulse — what the apps measure, and what not | olin.now -->
+<!-- description: No ads, no tracking, no accounts. Only anonymous usage counts you can switch off. The exact list of what the apps send, where, and for how long. -->
+<div class="rules pulse">
+
+<div class="page-top"><a class="back-link" href="index.html">← olin.now</a>__LANGS__</div>
+
+<h1>Pulse: what the apps measure, and what not</h1>
+<p class="lead">No ads, no tracking, no accounts. Only anonymous usage counts you can switch off.</p>
+<p>Some of my apps send short anonymous records of how they are used: how many people opened the app that day, where beginners hesitate and what went wrong. This page says exactly what is in them, what never is, where they go and how to switch them off. The source of truth is the open code of the measuring library <a href="https://github.com/lioilsources/Ol1nTelemetry">Ol1nTelemetry</a>: whatever does not match the app's dictionary, the library drops, and whatever the protocol does not accept, the server does not store.</p>
+
+<nav class="rules-toc">
+<a href="#appky">Which apps</a>
+<a href="#udalosti">What is sent</a>
+<a href="#vlastnosti">What every record carries</a>
+<a href="#nikdy">What is never sent</a>
+<a href="#kam">Where, and for how long</a>
+<a href="#vypnout">How to switch it off</a>
+</nav>
+
+<h2 id="appky">Which apps</h2>
+<p>Today <a href="hajanek.html">Hajánek</a>, <a href="kirian.html">Kirian</a>, <a href="papanek.html">Papánek</a> and <a href="immunorun.html">ImmunoRun</a> measure. Another app joins only by saying so in its privacy policy and adding a switch to its Settings. Every app keeps a file <code>docs/telemetry.md</code> in its repository with the full list of its events, and a test checks that the code sends exactly what is in it. Kirian runs an older version of the same client of its own, with the same rules and its own list of events.</p>
+<p class="callout">Apps for children (the Kids category on the App Store and Families on Google Play) do not measure at all. A kids profile inside a measured app silences measuring completely: nothing is recorded or sent.</p>
+
+<h2 id="udalosti">What is sent</h2>
+<p>Only events from the app's dictionary. A value is always one of three things: yes/no, a whole number, or a short word from a fixed list. The protocol does not accept free text at all.</p>
+<ul>
+<li><strong><code>app_open</code></strong>: the app opened (a cold start, or a return after more than 30 minutes). It carries the flags <code>day_first</code>, <code>week_first</code> and <code>month_first</code>: is this the first open on this device today, this week, this month? Their sum gives the daily, weekly and monthly number of active devices without any identifier. Also <code>session_band_first</code> and <code>days_band_first</code> (the first session in a new band) and, only on the very first launch, possibly <code>campaign</code>: the code of the campaign the install came from (say a QR code on a poster).</li>
+<li><strong>Bands</strong> instead of numbers: which session on the device (<code>1</code>, <code>2</code>, <code>3-5</code>, <code>6-10</code>, <code>11+</code>) and how many days since the first launch (<code>0</code>, <code>1</code>, <code>2-6</code>, <code>7-29</code>, <code>30+</code>). They are worked out on the phone; only the band leaves it.</li>
+<li><strong><code>screen_view</code>, <code>screen_leave</code>, <code>session_pause</code></strong>: which screen from a fixed list was shown, for how many seconds and how many actions happened on it; going to the background and the length of the session.</li>
+<li><strong><code>activation</code></strong>: the first “it worked” (say the first cooked recipe), once per install, with the seconds since opening.</li>
+<li><strong><code>core_action</code></strong>: the app's main action from a fixed list; <strong><code>feature_use</code></strong> and <strong><code>feature_snapshot</code></strong>: which features have ever been used (yes/no).</li>
+<li><strong><code>purchase_start</code>, <code>purchase_end</code>, <code>paywall_view</code>, <code>locked_tap</code></strong>: a purchase started and how it ended (<code>ok</code>, <code>cancel</code>, <code>error</code>), the offer was shown, a tap on locked content. No payment details; the App Store or Google Play handles the purchase.</li>
+<li><strong><code>review_requested</code>, <code>store_review_link</code></strong>: the app asked for a rating, a tap on “Rate”.</li>
+<li><strong><code>drop_seen</code>, <code>drop_open</code></strong>: a new seasonal offer was seen or opened, and from where (an event or page in the store, a notification, a card in the app, the web).</li>
+<li><strong><code>notif_optin</code>, <code>notif_open</code></strong>: the notification permission (<code>granted</code>/<code>denied</code>) and opening a notification.</li>
+<li><strong><code>error_shown</code></strong>: the app showed an error, only its kind from a fixed list (say <code>network</code>) and the screen.</li>
+</ul>
+<p>An app may also have a few events of its own (Papánek, for one, how many recipe steps cooking mode went through), under the same rules. The app's logic reads none of them; measuring never steers the app.</p>
+
+<h2 id="vlastnosti">What every record carries</h2>
+<div class="rule-cards wide">
+<div class="rule-card"><h3>App</h3><p>The app version, platform (<code>ios</code>, <code>android</code>, <code>macos</code>, <code>windows</code>, <code>linux</code>) and the app language.</p></div>
+<div class="rule-card"><h3>Bands</h3><p>The session and day bands (see above), whether it is the first session and whether it is a test device. Apps with purchases add <code>free</code>, <code>pack</code> or <code>pass</code>.</p></div>
+<div class="rule-card"><h3>Session</h3><p>A random session number that lives only while the app runs, the record's order in the session and the time it happened. Two sessions cannot be linked to each other or to you.</p></div>
+<div class="rule-card"><h3>Country</h3><p>The server adds the country from a header that Cloudflare sets. The IP address is not written anywhere, neither to the database nor to logs.</p></div>
+</div>
+
+<h2 id="nikdy">What is never sent</h2>
+<ul>
+<li>No device, install or user ID, no advertising ID.</li>
+<li>No name, email or account. The apps have no accounts.</li>
+<li>Nothing you type or record: no text, searches, photos or recordings.</li>
+<li>No device model, precise location or IP address in the stored data.</li>
+<li>No third-party SDK for analytics or ads. The statistics are not used for advertising and are not sold or shared with anyone.</li>
+</ul>
+
+<h2 id="kam">Where, and for how long</h2>
+<p>Records travel encrypted (HTTPS) through Cloudflare, like this website, to my own server in the Czech Republic. No third-party analytics service receives them. At most 500 unsent records wait on the phone; when the app is offline for long, it drops the oldest.</p>
+<p>The server keeps raw records for 365 days and then deletes them. What stays are daily totals only (how many times each event happened, by platform, version and country), without the session number.</p>
+
+<h2 id="vypnout">How to switch it off</h2>
+<p>In the app's Settings, switch off <strong>anonymous statistics</strong>. It takes effect at once: records waiting on the phone are deleted and nothing more is sent until you switch it back on. The exact place of the switch and further details are in each app's privacy policy: <a href="https://lioilsources.github.io/Hajanek/privacy.html">Hajánek</a>, <a href="https://lioilsources.github.io/Kiran/privacy.html">Kirian</a>, <a href="https://lioilsources.github.io/Papanek/privacy.html">Papánek</a>, <a href="https://lioilsources.github.io/BioDefenseRogue/privacy.html">ImmunoRun</a>.</p>
+
+</div>

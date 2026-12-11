@@ -1,0 +1,64 @@
+<!-- title: Pulse — co appky měří a co ne | olin.now -->
+<!-- description: Bez reklam, bez sledování, bez účtů. Jen anonymní počty použití, které jdou vypnout. Přesný výpis toho, co appky posílají, kam a na jak dlouho. -->
+<div class="rules pulse">
+
+<div class="page-top"><a class="back-link" href="index.html">← olin.now</a>__LANGS__</div>
+
+<h1>Pulse: co appky měří a co ne</h1>
+<p class="lead">Bez reklam, bez sledování, bez účtů. Jen anonymní počty použití, které jdou vypnout.</p>
+<p>Některé moje appky posílají krátké anonymní záznamy o tom, jak se používají: kolik lidí appku ten den otevřelo, kde začátečníci váhají a co se nepovedlo. Tahle stránka přesně říká, co v nich je, co v nich nikdy není, kam jdou a jak je vypnout. Zdroj pravdy je otevřený kód měřicí knihovny <a href="https://github.com/lioilsources/Ol1nTelemetry">Ol1nTelemetry</a>: co neprojde slovníkem appky, knihovna zahodí, a co nepřijme protokol, server neuloží.</p>
+
+<nav class="rules-toc">
+<a href="#appky">Které appky</a>
+<a href="#udalosti">Co se posílá</a>
+<a href="#vlastnosti">Co je u každého záznamu</a>
+<a href="#nikdy">Co se nikdy neposílá</a>
+<a href="#kam">Kam a na jak dlouho</a>
+<a href="#vypnout">Jak to vypnout</a>
+</nav>
+
+<h2 id="appky">Které appky</h2>
+<p>Dnes měří <a href="hajanek.html">Hajánek</a>, <a href="kirian.html">Kirian</a>, <a href="papanek.html">Papánek</a> a <a href="immunorun.html">ImmunoRun</a>. Další appky přibudou jen tak, že to řeknou ve svých zásadách ochrany soukromí a přidají vypínač do Nastavení. Každá appka má ve svém repozitáři soubor <code>docs/telemetry.md</code> s úplným seznamem svých událostí a test hlídá, že kód posílá přesně to, co je v něm. Kirian má starší vlastní verzi téhož klienta se stejnými pravidly a vlastním seznamem událostí.</p>
+<p class="callout">Appky pro děti (kategorie Kids v App Storu a Families v Google Play) neměří vůbec. Dětský profil v jinak měřené appce měření úplně utlumí: nic se nezaznamená ani neodešle.</p>
+
+<h2 id="udalosti">Co se posílá</h2>
+<p>Jen události ze slovníku appky. Hodnota je vždy jedna ze tří věcí: ano/ne, celé číslo, nebo krátké slovo z pevného seznamu. Volný text protokol vůbec nepřijme.</p>
+<ul>
+<li><strong><code>app_open</code></strong>: appka se otevřela (studený start, nebo návrat po víc než 30 minutách). Nese příznaky <code>day_first</code>, <code>week_first</code> a <code>month_first</code>: je to první otevření na tomhle zařízení dnes, tento týden, tento měsíc? Jejich součet dává denní, týdenní a měsíční počet aktivních zařízení bez jakéhokoli identifikátoru. Dále <code>session_band_first</code> a <code>days_band_first</code> (první relace v novém pásmu) a jen u úplně prvního spuštění případně <code>campaign</code>, kód kampaně, ze které instalace přišla (třeba QR kód na plakátu).</li>
+<li><strong>Pásma</strong> místo čísel: kolikátá relace na zařízení (<code>1</code>, <code>2</code>, <code>3-5</code>, <code>6-10</code>, <code>11+</code>) a kolik dní od prvního spuštění (<code>0</code>, <code>1</code>, <code>2-6</code>, <code>7-29</code>, <code>30+</code>). Počítají se v telefonu, ven jde jen pásmo.</li>
+<li><strong><code>screen_view</code>, <code>screen_leave</code>, <code>session_pause</code></strong>: která obrazovka z pevného seznamu byla vidět, kolik sekund a kolik akcí na ní proběhlo; odchod do pozadí a délka relace.</li>
+<li><strong><code>activation</code></strong>: první „povedlo se“ (třeba první uvařený recept), jednou za instalaci, s počtem sekund od otevření.</li>
+<li><strong><code>core_action</code></strong>: hlavní akce appky z pevného seznamu; <strong><code>feature_use</code></strong> a <strong><code>feature_snapshot</code></strong>: které funkce se kdy použily (ano/ne).</li>
+<li><strong><code>purchase_start</code>, <code>purchase_end</code>, <code>paywall_view</code>, <code>locked_tap</code></strong>: nákup začal a jak skončil (<code>ok</code>, <code>cancel</code>, <code>error</code>), zobrazila se nabídka, klepnutí na zamčený obsah. Žádné platební údaje; nákup řeší App Store nebo Google Play.</li>
+<li><strong><code>review_requested</code>, <code>store_review_link</code></strong>: appka požádala o hodnocení, klepnutí na „Ohodnotit“.</li>
+<li><strong><code>drop_seen</code>, <code>drop_open</code></strong>: nová sezónní nabídka byla vidět nebo otevřená a odkud (událost nebo stránka v obchodě, upozornění, karta v appce, web).</li>
+<li><strong><code>notif_optin</code>, <code>notif_open</code></strong>: povolení upozornění (<code>granted</code>/<code>denied</code>) a otevření upozornění.</li>
+<li><strong><code>error_shown</code></strong>: appka ukázala chybu, jen její druh z pevného seznamu (třeba <code>network</code>) a obrazovka.</li>
+</ul>
+<p>Appka smí mít i pár vlastních událostí (Papánek třeba kolik kroků receptu prošel režim vaření), se stejnými pravidly. Žádnou z nich nečte logika appky; měření appku neřídí.</p>
+
+<h2 id="vlastnosti">Co je u každého záznamu</h2>
+<div class="rule-cards wide">
+<div class="rule-card"><h3>Appka</h3><p>Verze appky, platforma (<code>ios</code>, <code>android</code>, <code>macos</code>, <code>windows</code>, <code>linux</code>) a jazyk appky.</p></div>
+<div class="rule-card"><h3>Pásma</h3><p>Pásmo relací a dnů (viz výše), jestli jde o první relaci a jestli jde o testovací zařízení. U appek s nákupy navíc <code>free</code>, <code>pack</code> nebo <code>pass</code>.</p></div>
+<div class="rule-card"><h3>Relace</h3><p>Náhodné číslo relace, které žije jen za běhu appky, pořadí záznamu v relaci a čas vzniku. Dvě relace nejde spojit ani mezi sebou, ani s tebou.</p></div>
+<div class="rule-card"><h3>Země</h3><p>Zemi doplní server z hlavičky, kterou přidá Cloudflare. IP adresa se nikam nezapisuje, ani do databáze, ani do logů.</p></div>
+</div>
+
+<h2 id="nikdy">Co se nikdy neposílá</h2>
+<ul>
+<li>Žádné ID zařízení, instalace ani uživatele, žádné reklamní ID.</li>
+<li>Žádné jméno, e-mail ani účet. Appky účty nemají.</li>
+<li>Nic, co napíšeš nebo nahraješ: žádný text, hledání, fotky ani nahrávky.</li>
+<li>Žádný model zařízení, přesná poloha ani IP adresa v uložených datech.</li>
+<li>Žádné SDK třetích stran pro analytiku nebo reklamu. Statistiky se nepoužívají k reklamě a nikomu se neprodávají ani nepředávají.</li>
+</ul>
+
+<h2 id="kam">Kam a na jak dlouho</h2>
+<p>Záznamy jdou šifrovaně (HTTPS) přes Cloudflare, stejně jako tenhle web, na můj vlastní server v Česku. Žádná analytická služba třetí strany je nedostane. V telefonu čeká nejvýš 500 neodeslaných záznamů; když appka dlouho nemá síť, nejstarší zahodí.</p>
+<p>Syrové záznamy server drží 365 dní a pak je smaže. Zůstanou z nich jen denní součty (kolikrát se která událost stala, podle platformy, verze a země), bez čísla relace.</p>
+
+<h2 id="vypnout">Jak to vypnout</h2>
+<p>V Nastavení appky vypni přepínač <strong>anonymních statistik</strong>. Platí to hned: záznamy čekající v telefonu se smažou a nic dalšího se nepošle, dokud ho znovu nezapneš. Přesné místo přepínače a další podrobnosti jsou v zásadách ochrany soukromí každé appky: <a href="https://lioilsources.github.io/Hajanek/privacy.html">Hajánek</a>, <a href="https://lioilsources.github.io/Kiran/privacy.html">Kirian</a>, <a href="https://lioilsources.github.io/Papanek/privacy.html">Papánek</a>, <a href="https://lioilsources.github.io/BioDefenseRogue/privacy.html">ImmunoRun</a>.</p>
+
+</div>
