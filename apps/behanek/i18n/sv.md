@@ -15,7 +15,7 @@ kilometer, tempo fem tio, fem sekunder snabbare”. Ett besked tar några sekund
 
 Vill du slippa rösten kan du välja **toner**: två korta betyder öka, en lång sakta ner,
 och tystnad betyder att du ligger enligt plan. Musik i en annan app sänks bara under
-beskedet, den stoppas aldrig. Rösten talar 15 språk.
+beskedet, den stoppas aldrig. Rösten talar 45 språk.
 
 **Spöke** är det andra läget. Du väljer ett av dina tidigare pass som startade inom
 300 m från där du står nu och springer mot det: ”143 m före spöket”.
@@ -46,9 +46,11 @@ glömde att stoppa.
 
 ### Din data är din
 
-Běhánek har inget konto, ingen server, ingen analys och inga annonser. Rutterna stannar
-i telefonen och din plats skickas aldrig någonstans. Appen ber bara om plats ”när appen
-används”, aldrig ”alltid”.
+Běhánek har inget konto och ingen reklam och använder ingen analys från tredje
+part. Rutterna stannar i telefonen och din plats skickas aldrig någonstans. Den
+skickar bara anonym användningsstatistik (vilka skärmar och funktioner som
+används, aldrig din plats eller dina rutter), och du kan stänga av den i
+inställningarna. Appen ber bara om plats ”när appen används”, aldrig ”alltid”.
 
 Varje pass kan **exporteras som GPX** och alla på en gång säkerhetskopieras till en ZIP.
 Export är alltid gratis.
@@ -60,4 +62,4 @@ prenumeration. Den läser enskilda GPX-filer och även en fullständig massexpor
 Strava (ZIP), så att pacern har din form att räkna med redan från första passet. Innan
 du betalar kan du gratis se vad som kommer att importeras.
 
-Appen och rösten finns på 15 språk, distanser i km eller miles.
+Appen och rösten finns på 45 språk, distanser i km eller miles.

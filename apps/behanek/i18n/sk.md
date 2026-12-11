@@ -15,7 +15,7 @@ päť desať, o päť sekúnd rýchlejšie“. Hlásenie trvá pár sekúnd.
 
 Namiesto reči môžu hrať len **tóny**: dva krátke znamenajú zrýchli, jeden dlhý
 spomaľ a ticho, že si v pláne. Hudba v inej appke sa pri hlásení len stíši,
-nezastaví sa. Hlas hovorí 15 jazykmi.
+nezastaví sa. Hlas hovorí 45 jazykmi.
 
 **Duch** je druhý režim. Vyberieš si jeden svoj starší beh so štartom do 300 m
 od miesta, kde práve stojíš, a bežíš proti nemu: „143 m pred duchom“.
@@ -47,8 +47,11 @@ keď si zabudol(a) zastaviť.
 
 ### Tvoje dáta sú tvoje
 
-Běhánek nemá účet, server, analytiku ani reklamy. Trasy zostávajú v telefóne
-a poloha sa nikam neposiela. Appka chce polohu len „počas používania“, nikdy „vždy“.
+Běhánek nemá účet ani reklamy a nepoužíva analytiku tretích strán. Trasy
+zostávajú v telefóne a poloha sa nikam neposiela. Posiela len anonymné
+štatistiky používania (ktoré obrazovky a funkcie sa používajú, nikdy polohu ani
+trasy) a v nastaveniach ich môžeš vypnúť. Appka chce polohu len „pri používaní“,
+nikdy „vždy“.
 
 Každý beh sa dá **exportovať ako GPX** a všetky naraz zálohovať do ZIPu.
 Export je vždy zadarmo.
@@ -60,4 +63,4 @@ Načíta jednotlivé GPX súbory aj celý hromadný export zo Stravy (ZIP). Vďa
 pacer formu z čoho počítať hneď od prvého behu. Pred zaplatením si zadarmo
 prezrieš, čo sa naimportuje.
 
-Appka aj hlas sú v 15 jazykoch, vzdialenosti v km alebo míľach.
+Appka aj hlas sú v 45 jazykoch, vzdialenosti v km alebo míľach.

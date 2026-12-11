@@ -16,7 +16,7 @@ allure cinq dix, cinq secondes plus vite ». Une annonce dure quelques secondes.
 
 À la place de la voix, tu peux n'avoir que des **bips** : deux courts veulent dire
 accélère, un long ralentis, et le silence que tu es dans le rythme. La musique d'une autre
-appli baisse seulement pendant l'annonce, elle ne s'arrête pas. La voix parle 15 langues.
+appli baisse seulement pendant l'annonce, elle ne s'arrête pas. La voix parle 45 langues.
 
 Le **fantôme** est le deuxième mode. Tu choisis une de tes anciennes courses partie à
 moins de 300 m de l'endroit où tu te trouves, et tu cours contre elle : « 143 m devant le
@@ -52,9 +52,12 @@ sentiers) ou satellite. Tu peux couper le début et la fin si tu as oublié d'ar
 
 ### Tes données t'appartiennent
 
-Běhánek n'a ni compte, ni serveur, ni pistage, ni pub. Les parcours restent sur ton
-téléphone et ta position n'est envoyée nulle part. L'appli demande la localisation
-seulement « pendant l'utilisation de l'app », jamais « toujours ».
+Běhánek n'a ni compte ni pub et n'utilise aucune analyse tierce. Les parcours
+restent sur ton téléphone et ta position n'est jamais envoyée nulle part.
+L'appli envoie seulement des statistiques d'utilisation anonymes (quels écrans
+et fonctions sont utilisés, jamais ta position ni tes parcours), que tu peux
+désactiver dans les réglages. L'appli demande la localisation seulement «
+pendant l'utilisation de l'app », jamais « toujours ».
 
 Chaque course peut être **exportée en GPX**, et toutes sauvegardées d'un coup dans un ZIP.
 L'export est toujours gratuit.
@@ -66,4 +69,4 @@ abonnement. Il lit des fichiers GPX séparés comme un export complet Strava (ZI
 ça, le lièvre connaît ta forme dès ta toute première course. Avant de payer, tu peux voir
 gratuitement ce qui sera importé.
 
-L'appli et la voix sont en 15 langues, les distances en km ou en miles.
+L'appli et la voix sont en 45 langues, les distances en km ou en miles.

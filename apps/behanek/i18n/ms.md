@@ -17,7 +17,7 @@ mengambil beberapa saat sahaja.
 
 Selain suara, boleh juga hanya **nada**: dua pendek bermaksud lajukan, satu panjang
 perlahankan, dan senyap bermaksud anda mengikut rancangan. Muzik dalam aplikasi lain
-hanya diperlahankan semasa pengumuman, ia tidak berhenti. Suara itu bercakap 15 bahasa.
+hanya diperlahankan semasa pengumuman, ia tidak berhenti. Suara itu bercakap 45 bahasa.
 
 **Hantu** ialah mod kedua. Anda memilih salah satu larian lama anda yang bermula dalam
 lingkungan 300 m dari tempat anda berdiri sekarang dan berlari menentangnya: "143 m di
@@ -53,9 +53,12 @@ penghujung larian jika terlupa menghentikannya.
 
 ### Data anda milik anda
 
-Běhánek tiada akaun, pelayan, analitik atau iklan. Laluan kekal dalam telefon anda dan
-lokasi anda tidak dihantar ke mana-mana. Aplikasi hanya meminta lokasi "semasa
-digunakan", tidak pernah "sentiasa".
+Běhánek tiada akaun dan tiada iklan, dan tidak menggunakan analitik pihak
+ketiga. Laluan kekal dalam telefon anda dan lokasi tidak pernah dihantar ke
+mana-mana. Ia hanya menghantar statistik penggunaan tanpa nama (skrin dan ciri
+mana yang digunakan, bukan sekali-kali lokasi atau laluan anda), dan anda boleh
+mematikannya dalam tetapan. Apl hanya meminta lokasi “semasa digunakan”, tidak
+pernah “sentiasa”.
 
 Setiap larian boleh **dieksport sebagai GPX** dan kesemuanya sekali gus disandarkan ke ZIP.
 Eksport sentiasa percuma.
@@ -67,4 +70,4 @@ langganan. Ia membaca fail GPX individu dan juga eksport pukal penuh dari Strava
 Dengan itu, pacer ada data prestasi anda sejak larian pertama lagi. Sebelum membayar,
 anda boleh melihat secara percuma apa yang akan diimport.
 
-Aplikasi dan suaranya dalam 15 bahasa, jarak dalam km atau batu.
+Aplikasi dan suaranya dalam 45 bahasa, jarak dalam km atau batu.

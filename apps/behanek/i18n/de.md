@@ -15,7 +15,7 @@ Sekunden schneller“. Eine Ansage dauert ein paar Sekunden.
 
 Statt Sprache können auch nur **Töne** kommen: zwei kurze heißen schneller, ein langer
 langsamer und Stille, dass du im Plan bist. Musik in einer anderen App wird bei der Ansage
-nur leiser, sie stoppt nicht. Die Stimme spricht 15 Sprachen.
+nur leiser, sie stoppt nicht. Die Stimme spricht 45 Sprachen.
 
 **Geist** ist der zweite Modus. Du wählst einen deiner früheren Läufe, der höchstens 300 m
 von deinem Standort entfernt gestartet ist, und läufst gegen ihn: „143 m vor dem Geist“.
@@ -50,9 +50,12 @@ Ende des Laufs kannst du kürzen, falls du das Stoppen vergessen hast.
 
 ### Deine Daten gehören dir
 
-Běhánek hat kein Konto, keinen Server, keine Analyse und keine Werbung. Die Strecken
-bleiben auf deinem Handy und der Standort wird nirgendwohin geschickt. Die App will den
-Standort nur „beim Verwenden der App“, nie „immer“.
+Běhánek hat kein Konto, keine Werbung und keine Analyse von Drittanbietern. Die
+Strecken bleiben auf deinem Handy und dein Standort wird nirgendwohin geschickt.
+Die App sendet nur anonyme Nutzungsstatistiken (welche Bildschirme und
+Funktionen genutzt werden, nie Standort oder Strecken), die du in den
+Einstellungen abschalten kannst. Die App fragt nur „beim Verwenden der App“ nach
+dem Standort, nie „immer“.
 
 Jeden Lauf kannst du **als GPX exportieren** und alle auf einmal in einem ZIP sichern.
 Export ist immer kostenlos.
@@ -64,4 +67,4 @@ Abo. Er liest einzelne GPX-Dateien und auch einen kompletten Strava-Massenexport
 So hat der Pacer schon ab deinem ersten Lauf eine Form, mit der er rechnen kann. Bevor du
 zahlst, siehst du dir kostenlos an, was importiert wird.
 
-App und Stimme gibt es in 15 Sprachen, Distanzen in km oder Meilen.
+App und Stimme gibt es in 45 Sprachen, Distanzen in km oder Meilen.

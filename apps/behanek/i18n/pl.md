@@ -15,7 +15,7 @@ kilka sekund.
 
 Zamiast głosu mogą grać same **sygnały**: dwa krótkie to przyspiesz, jeden długi to zwolnij,
 a cisza oznacza, że jesteś zgodnie z planem. Muzyka w innej aplikacji podczas komunikatu
-tylko cichnie, nie zatrzymuje się. Głos mówi w 15 językach.
+tylko cichnie, nie zatrzymuje się. Głos mówi w 45 językach.
 
 **Duch** to drugi tryb. Wybierasz jeden ze swoich wcześniejszych biegów ze startem do 300 m
 od miejsca, w którym stoisz, i ścigasz się z nim: „143 m przed duchem”.
@@ -48,9 +48,11 @@ jeśli zapomnisz zatrzymać.
 
 ### Twoje dane są twoje
 
-Běhánek nie ma konta, serwera, analityki ani reklam. Trasy zostają w telefonie, a lokalizacja
-nigdzie nie jest wysyłana. Aplikacja prosi o lokalizację tylko „podczas używania aplikacji”,
-nigdy „zawsze”.
+Běhánek nie ma konta ani reklam i nie używa analityki firm trzecich. Trasy
+zostają w telefonie, a lokalizacja nigdzie nie jest wysyłana. Wysyła tylko
+anonimowe statystyki użycia (które ekrany i funkcje są używane, nigdy
+lokalizacja ani trasy), które możesz wyłączyć w ustawieniach. Aplikacja prosi o
+lokalizację tylko „podczas używania aplikacji”, nigdy „zawsze”.
 
 Każdy bieg możesz **wyeksportować jako GPX**, a wszystkie naraz zapisać w kopii ZIP. Eksport
 jest zawsze darmowy.
@@ -62,4 +64,4 @@ pojedyncze pliki GPX i cały zbiorczy eksport ze Stravy (ZIP). Dzięki temu pace
 liczyć twoją formę już od pierwszego biegu. Zanim zapłacisz, za darmo zobaczysz, co zostanie
 zaimportowane.
 
-Aplikacja i głos są w 15 językach, dystanse w km albo milach.
+Aplikacja i głos są w 45 językach, dystanse w km albo milach.

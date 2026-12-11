@@ -15,7 +15,7 @@ pet deset, pet sekund hitreje“. Obvestilo traja nekaj sekund.
 
 Namesto govora lahko igrajo samo **toni**: dva kratka pomenita pospeši, en dolg
 upočasni, tišina pa, da si v načrtu. Glasba v drugi aplikaciji se med obvestilom le utiša,
-ne ustavi se. Glas govori 15 jezikov.
+ne ustavi se. Glas govori 45 jezikov.
 
 **Duh** je drugi način. Izbereš enega svojih starejših tekov s startom do 300 m
 od mesta, kjer ravno stojiš, in tečeš proti njemu: „143 m pred duhom“.
@@ -47,8 +47,11 @@ pohodniški (plastnice, poti) ali satelitski. Začetek in konec teka lahko obre�
 
 ### Tvoji podatki so tvoji
 
-Běhánek nima računa, strežnika, analitike ne oglasov. Poti ostanejo v telefonu
-in lokacija se nikamor ne pošilja. Aplikacija želi lokacijo samo „med uporabo“, nikoli „vedno“.
+Běhánek nima računa ne oglasov in ne uporablja analitike tretjih oseb. Poti
+ostanejo v telefonu, lokacija se nikamor ne pošilja. Pošilja samo anonimno
+statistiko uporabe (kateri zasloni in funkcije se uporabljajo, nikoli lokacije
+ali poti), v nastavitvah pa jo lahko izklopiš. Aplikacija zahteva lokacijo samo
+»med uporabo«, nikoli »vedno«.
 
 Vsak tek lahko **izvoziš kot GPX** in vse naenkrat varnostno kopiraš v ZIP.
 Izvoz je vedno brezplačen.
@@ -60,4 +63,4 @@ Prebere posamezne datoteke GPX in tudi celoten skupni izvoz iz Strave (ZIP). Tak
 pacer formo iz česa računati že od prvega teka. Pred plačilom si brezplačno
 ogledaš, kaj se bo uvozilo.
 
-Aplikacija in glas sta v 15 jezikih, razdalje v km ali miljah.
+Aplikacija in glas sta v 45 jezikih, razdalje v km ali miljah.

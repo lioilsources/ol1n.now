@@ -15,7 +15,7 @@ dieci, cinque secondi più veloce». Un annuncio dura pochi secondi.
 
 Al posto della voce possono suonare solo dei **toni**: due brevi vogliono dire accelera,
 uno lungo rallenta e il silenzio che sei in linea. La musica di un'altra app si abbassa
-solo durante l'annuncio, non si ferma. La voce parla 15 lingue.
+solo durante l'annuncio, non si ferma. La voce parla 45 lingue.
 
 Il **fantasma** è la seconda modalità. Scegli una tua corsa precedente partita entro 300 m
 da dove ti trovi e corri contro di lei: «143 m davanti al fantasma».
@@ -49,9 +49,11 @@ Puoi tagliare l'inizio e la fine se ti sei dimenticato di fermarla.
 
 ### I tuoi dati sono tuoi
 
-Běhánek non ha account, server, tracciamento né pubblicità. I percorsi restano sul
-telefono e la posizione non viene inviata da nessuna parte. L'app chiede la posizione solo
-«mentre usi l'app», mai «sempre».
+Běhánek non ha account né pubblicità e non usa analisi di terze parti. I
+percorsi restano sul telefono e la tua posizione non viene mai inviata da
+nessuna parte. Invia solo statistiche d'uso anonime (quali schermate e funzioni
+vengono usate, mai la posizione o i percorsi), che puoi disattivare nelle
+impostazioni. L'app chiede la posizione solo «mentre usi l'app», mai «sempre».
 
 Ogni corsa si può **esportare in GPX** e tutte insieme si possono salvare in uno ZIP.
 L'esportazione è sempre gratis.
@@ -63,4 +65,4 @@ senza abbonamento. Legge singoli file GPX e anche l'esportazione completa di Str
 Così la lepre ha la tua forma su cui calcolare fin dalla prima corsa. Prima di pagare puoi
 vedere gratis cosa verrà importato.
 
-L'app e la voce sono in 15 lingue, le distanze in km o miglia.
+L'app e la voce sono in 45 lingue, le distanze in km o miglia.
