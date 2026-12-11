@@ -111,8 +111,10 @@ leses akkurat nå, og pause.
 
 ### Uten reklame, uten konto
 
-Hajánek har ingen reklame, ingen registrering og ingen analyse. Eventyrene og lydene
-ligger på telefonen og spiller uten nett. Appen bruker bare nettet til å laste ned nye
-eventyr og til å laste opp stemmen din, hvis du ønsker det.
+Hajánek har ingen reklame og ingen registrering. Appen sender bare anonym
+bruksstatistikk, uten enhets-ID og uten noe om barnet ditt, og du kan slå den av i
+innstillingene. Eventyrene og lydene ligger på telefonen og spilles av uten nett.
+Appen bruker nettet bare til å laste ned nye eventyr, laste opp stemmen din hvis du
+vil, og sende denne statistikken.
 
 Appen er for barn fra omtrent tre til åtte år.

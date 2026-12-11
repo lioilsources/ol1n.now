@@ -113,8 +113,10 @@ nimi, juuri luettava osa ja tauko.
 
 ### Ei mainoksia, ei tiliä
 
-Hajánekissa ei ole mainoksia, rekisteröitymistä eikä analytiikkaa. Sadut ja äänet
-ovat puhelimessa ja soivat offline-tilassa. Sovellus käyttää verkkoa vain uusien
-satujen lataamiseen ja äänesi lähettämiseen, jos haluat sen.
+Hajánekissa ei ole mainoksia eikä rekisteröitymistä. Se lähettää vain nimettömiä
+käyttötilastoja, ilman laitetunnistetta ja ilman mitään lapsestasi, ja voit poistaa
+ne käytöstä asetuksista. Sadut ja äänet ovat puhelimessa ja toimivat ilman verkkoa.
+Sovellus käyttää verkkoa vain uusien satujen lataamiseen, äänesi lähettämiseen, jos
+haluat, ja näiden tilastojen lähettämiseen.
 
 Sovellus on noin kolme–kahdeksanvuotiaille lapsille.

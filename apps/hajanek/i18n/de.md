@@ -114,8 +114,10 @@ gerade gelesen wird, und Pause.
 
 ### Ohne Werbung, ohne Konto
 
-Hajánek hat keine Werbung, keine Registrierung und keine Analytik. Märchen und Klänge
-sind auf dem Handy und spielen offline. Das Netz nutzt die App nur, um neue Märchen
-herunterzuladen und deine Stimme hochzuladen, wenn du das möchtest.
+Hajánek hat keine Werbung und keine Registrierung. Die App sendet nur anonyme
+Nutzungsstatistiken, ohne Gerätekennung und ohne irgendetwas über dein Kind, und du
+kannst sie in den Einstellungen ausschalten. Märchen und Klänge sind auf dem Handy
+und spielen offline. Das Netz nutzt die App nur, um neue Märchen herunterzuladen,
+deine Stimme hochzuladen, wenn du das möchtest, und diese Statistiken zu senden.
 
 Die App ist für Kinder von etwa drei bis acht Jahren.

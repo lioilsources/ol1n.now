@@ -119,8 +119,10 @@ dýchající kruh (i ten jde vypnout). Na zamčené obrazovce je název pohádky
 
 ### Bez reklam, bez účtu
 
-Hajánek nemá reklamy, registraci ani analytiku. Pohádky a zvuky jsou
-v telefonu a hrají offline. Síť appka používá jen ke stažení nových pohádek
-a k nahrání tvého hlasu, pokud o něj stojíš.
+Hajánek nemá reklamy ani registraci. Posílá jen anonymní statistiky používání, bez
+identifikátoru zařízení a bez čehokoli o dítěti, a v nastavení se dají vypnout.
+Pohádky a zvuky jsou v telefonu a hrají offline. Síť appka používá jen ke stažení
+nových pohádek, k nahrání tvého hlasu, pokud o něj stojíš, a k odeslání těch
+statistik.
 
 Appka je pro děti zhruba od tří do osmi let.

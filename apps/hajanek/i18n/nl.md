@@ -114,8 +114,10 @@ de titel van het sprookje, het deel dat nu wordt voorgelezen en pauze.
 
 ### Geen reclame, geen account
 
-Hajánek heeft geen reclame, geen registratie en geen analytics. De sprookjes en geluiden
-staan op je telefoon en spelen offline. De app gebruikt het netwerk alleen om nieuwe
-sprookjes te downloaden en om je stem te uploaden, als je dat wilt.
+Hajánek heeft geen advertenties en geen registratie. De app stuurt alleen anonieme
+gebruiksstatistieken, zonder apparaat-ID en zonder iets over je kind, en je kunt ze
+uitzetten in de instellingen. De verhalen en geluiden staan op je telefoon en spelen
+offline. De app gebruikt het netwerk alleen om nieuwe verhalen te downloaden, je
+stem te uploaden als je dat wilt, en die statistieken te versturen.
 
 De app is voor kinderen van ongeveer drie tot acht jaar.
