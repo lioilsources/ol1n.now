@@ -62,3 +62,12 @@ cards need no markup and the translation checker only sees the `.pass-i18n` labe
 the site root without a page around them. Today only `pass.json`. The catalog lives at
 `olin.now/pass.json` rather than `/pass/apps.json` because a `pass/` directory next to `pass.html`
 would shadow the extensionless `/pass` URL on GitHub Pages.
+
+**`pulse` / `pulse.en`** (added 2026-12-11) is the public description of the apps' anonymous
+usage statistics: which apps measure, the exact events and properties, what is never sent,
+where the data goes, retention and the off switch. It uses the app-subpage prose classes
+(`.rules`, `.rule-cards`, `.rules-toc`) and needs no CSS of its own. The source of truth is
+`lioilsources/Ol1nTelemetry` (README, `docs/protocol.md`, `lib/src/dictionary.dart`) and the
+retention in `lioilsources/StoreMetrics` (README, „Měření“); when the dictionary, the list of
+measuring apps or the retention changes, update this page in the same release. No server
+hostname or address belongs on it.
