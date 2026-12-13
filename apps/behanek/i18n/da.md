@@ -15,7 +15,7 @@ fem ti, fem sekunder hurtigere“. En melding tager et par sekunder.
 
 Vil du hellere undvære stemmen, kan der spilles **toner**: to korte betyder sæt farten op,
 én lang sæt farten ned, og stilhed betyder, at du er på plan. Musik i en anden app bliver
-kun skruet ned under meldingen, den stopper ikke. Stemmen taler 15 sprog.
+kun skruet ned under meldingen, den stopper ikke. Stemmen taler 45 sprog.
 
 **Spøgelse** er den anden tilstand. Du vælger et af dine tidligere løb, der startede
 inden for 300 m af, hvor du står nu, og løber mod det: „143 m foran spøgelset“.
@@ -46,9 +46,12 @@ hvis du glemte at stoppe.
 
 ### Dine data er dine
 
-Běhánek har ingen konto, ingen server, ingen analyse og ingen reklamer. Ruterne bliver
-på din telefon, og din placering sendes aldrig nogen steder hen. Appen beder kun om
-placering „mens appen bruges“, aldrig „altid“.
+Běhánek har ingen konto og ingen reklamer og bruger ingen analyse fra
+tredjeparter. Ruterne bliver på telefonen, og din lokalitet sendes aldrig nogen
+steder hen. Den sender kun anonym brugsstatistik (hvilke skærme og funktioner
+der bliver brugt, aldrig din lokalitet eller dine ruter), og du kan slå den fra
+i indstillingerne. Appen beder kun om lokalitet „når appen bruges“, aldrig
+„altid“.
 
 Hvert løb kan **eksporteres som GPX**, og alle på én gang kan sikkerhedskopieres til en ZIP.
 Eksport er altid gratis.
@@ -60,4 +63,4 @@ abonnement. Den læser enkelte GPX-filer og også en komplet masseeksport fra St
 så paceren har din form at regne med fra allerførste løb. Før du betaler, kan du gratis
 se, hvad der bliver importeret.
 
-Appen og stemmen findes på 15 sprog, distancer i km eller miles.
+Appen og stemmen findes på 45 sprog, distancer i km eller miles.

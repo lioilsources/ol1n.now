@@ -15,7 +15,7 @@ birkaç saniye sürer.
 
 Ses yerine yalnızca **tonlar** da çalabilir: iki kısa hızlan, bir uzun yavaşla demektir,
 sessizlik ise plandasın demek. Başka bir uygulamadaki müzik anons sırasında sadece kısılır,
-durmaz. Ses 15 dil konuşur.
+durmaz. Ses 45 dil konuşur.
 
 **Hayalet** ikinci moddur. Şu an durduğun yerden en fazla 300 m uzakta başlamış eski
 koşularından birini seçer ve ona karşı koşarsın: “Hayaletin 143 m önündesin”.
@@ -46,9 +46,11 @@ unuttuysan koşunun başını ve sonunu kırpabilirsin.
 
 ### Verilerin senindir
 
-Běhánek'in hesabı, sunucusu, analitiği ya da reklamı yoktur. Rotalar telefonunda kalır,
-konumun hiçbir yere gönderilmez. Uygulama konumu yalnızca “uygulama kullanılırken” ister,
-asla “her zaman” değil.
+Běhánek'in hesabı ve reklamı yoktur, üçüncü taraf analitik de kullanmaz. Rotalar
+telefonunda kalır ve konumun hiçbir yere gönderilmez. Yalnızca anonim kullanım
+istatistikleri gönderir (hangi ekranların ve özelliklerin kullanıldığı, asla
+konumun veya rotaların değil) ve bunları ayarlardan kapatabilirsin. Uygulama
+konumu yalnızca “kullanılırken” ister, asla “her zaman” değil.
 
 Her koşu **GPX olarak dışa aktarılabilir** ve hepsi birden bir ZIP'e yedeklenebilir.
 Dışa aktarma her zaman ücretsizdir.
@@ -60,4 +62,4 @@ Tek tek GPX dosyalarını ve Strava'nın tam toplu dışa aktarımını (ZIP) ok
 daha ilk koşundan itibaren formunu hesaplayacak veriye sahip olur. Ödemeden önce neyin
 içe aktarılacağını ücretsiz görebilirsin.
 
-Uygulama ve ses 15 dilde, mesafeler km ya da mil cinsinden.
+Uygulama ve ses 45 dilde, mesafeler km ya da mil cinsinden.

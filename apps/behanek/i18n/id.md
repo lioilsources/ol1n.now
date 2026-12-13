@@ -15,7 +15,7 @@ pace lima sepuluh, lima detik lebih cepat“. Pengumuman hanya beberapa detik.
 
 Sebagai ganti suara, bisa juga hanya **nada**: dua pendek berarti percepat, satu panjang
 perlambat, dan hening berarti kamu sesuai rencana. Musik di aplikasi lain hanya
-mengecil saat pengumuman, tidak berhenti. Suaranya bisa 15 bahasa.
+mengecil saat pengumuman, tidak berhenti. Suaranya bisa 45 bahasa.
 
 **Hantu** adalah mode kedua. Kamu memilih salah satu lari lamamu yang dimulai dalam
 radius 300 m dari tempatmu berdiri sekarang, lalu berlari melawannya: „143 m di depan hantu“.
@@ -49,9 +49,11 @@ kamu lupa berhenti.
 
 ### Datamu milikmu
 
-Běhánek tidak punya akun, server, analitik, maupun iklan. Rute tetap di ponselmu dan
-lokasimu tidak dikirim ke mana pun. Aplikasi hanya meminta lokasi „saat digunakan“,
-tidak pernah „selalu“.
+Běhánek tidak punya akun maupun iklan, dan tidak memakai analitik pihak ketiga.
+Rute tetap di ponselmu dan lokasimu tidak pernah dikirim ke mana pun. Yang
+dikirim hanya statistik penggunaan anonim (layar dan fitur mana yang dipakai,
+tidak pernah lokasi atau rutemu), dan kamu bisa mematikannya di pengaturan.
+Aplikasi hanya meminta lokasi “saat digunakan”, tidak pernah “selalu”.
 
 Setiap lari bisa **diekspor sebagai GPX** dan semuanya sekaligus dicadangkan ke ZIP.
 Ekspor selalu gratis.
@@ -63,4 +65,4 @@ langganan. Ia membaca file GPX satuan maupun ekspor massal lengkap dari Strava (
 Dengan begitu pacer punya data performamu sejak lari pertama. Sebelum membayar, kamu
 bisa melihat gratis apa saja yang akan diimpor.
 
-Aplikasi dan suaranya tersedia dalam 15 bahasa, jarak dalam km atau mil.
+Aplikasi dan suaranya tersedia dalam 45 bahasa, jarak dalam km atau mil.

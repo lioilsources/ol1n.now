@@ -15,7 +15,7 @@ cinci zece, cu cinci secunde mai repede”. Anunțul durează câteva secunde.
 
 În loc de voce pot suna doar **tonuri**: două scurte înseamnă accelerează, unul lung
 încetinește, iar liniștea că ești în plan. Muzica dintr-o altă aplicație doar se aude mai
-încet în timpul anunțului, nu se oprește. Vocea vorbește 15 limbi.
+încet în timpul anunțului, nu se oprește. Vocea vorbește 45 limbi.
 
 **Fantoma** e al doilea mod. Alegi una dintre alergările tale mai vechi care a pornit la
 cel mult 300 m de locul unde stai acum și alergi împotriva ei: „143 m în fața fantomei”.
@@ -50,9 +50,11 @@ altitudinii. Harta e turistică (curbe de nivel, poteci) sau din satelit. Poți 
 
 ### Datele tale sunt ale tale
 
-Běhánek nu are cont, server, analiză sau reclame. Traseele rămân în telefon, iar
-locația nu se trimite nicăieri. Aplicația cere locația doar „în timpul utilizării”,
-niciodată „întotdeauna”.
+Běhánek nu are cont și nici reclame și nu folosește analiză de la terți.
+Traseele rămân în telefon, iar locația nu e trimisă nicăieri. Trimite doar
+statistici de utilizare anonime (ce ecrane și funcții se folosesc, niciodată
+locația sau traseele tale) și le poți dezactiva din setări. Aplicația cere
+locația doar „în timpul utilizării”, niciodată „întotdeauna”.
 
 Fiecare alergare poate fi **exportată ca GPX**, iar toate deodată pot fi salvate într-un ZIP.
 Exportul e mereu gratuit.
@@ -64,4 +66,4 @@ Citește fișiere GPX individuale și chiar întregul export în masă din Strav
 pacerul are din ce să-ți calculeze forma încă de la prima alergare. Înainte să plătești,
 vezi gratuit ce se va importa.
 
-Aplicația și vocea sunt în 15 limbi, distanțele în km sau mile.
+Aplicația și vocea sunt în 45 limbi, distanțele în km sau mile.

@@ -15,7 +15,7 @@ cinco e dez, cinco segundos mais rápido». O aviso dura poucos segundos.
 
 Em vez da voz podem tocar só **tons**: dois curtos significam acelera, um longo
 abranda, e o silêncio quer dizer que estás dentro do plano. A música noutra app só baixa
-de volume durante o aviso, nunca para. A voz fala 15 línguas.
+de volume durante o aviso, nunca para. A voz fala 45 línguas.
 
 **Fantasma** é o segundo modo. Escolhes uma corrida tua anterior que começou a menos de
 300 m do sítio onde estás e corres contra ela: «143 m à frente do fantasma».
@@ -49,9 +49,11 @@ o início e o fim se te esqueceste de parar.
 
 ### Os teus dados são teus
 
-O Běhánek não tem conta, servidor, análises nem anúncios. Os percursos ficam no telemóvel
-e a localização não é enviada para lado nenhum. A app pede a localização só «durante a
-utilização», nunca «sempre».
+O Běhánek não tem conta nem anúncios, e não usa análises de terceiros. Os
+percursos ficam no telemóvel e a localização nunca é enviada para lado nenhum.
+Só envia estatísticas de utilização anónimas (que ecrãs e funcionalidades são
+usados, nunca a localização nem os percursos), e podes desativá-las nas
+definições. A app só pede a localização «durante a utilização», nunca «sempre».
 
 Cada corrida pode ser **exportada em GPX** e todas de uma vez guardadas num ZIP.
 A exportação é sempre gratuita.
@@ -63,4 +65,4 @@ subscrição. Lê ficheiros GPX individuais e também a exportação completa em
 Strava (ZIP). Assim, o pacer tem a tua forma para calcular logo desde a primeira
 corrida. Antes de pagar, vês grátis o que vai ser importado.
 
-A app e a voz estão em 15 línguas, distâncias em km ou milhas.
+A app e a voz estão em 45 línguas, distâncias em km ou milhas.

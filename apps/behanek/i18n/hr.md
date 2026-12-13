@@ -15,7 +15,7 @@ pet deset, pet sekundi brže“. Obavijest traje nekoliko sekundi.
 
 Umjesto govora mogu svirati samo **tonovi**: dva kratka znače ubrzaj, jedan dugi
 uspori, a tišina da si u planu. Glazba u drugoj aplikaciji se tijekom obavijesti samo
-utiša, ne zaustavlja se. Glas govori 15 jezika.
+utiša, ne zaustavlja se. Glas govori 45 jezika.
 
 **Duh** je drugi način rada. Odabereš jedno svoje starije trčanje sa startom do 300 m
 od mjesta na kojem upravo stojiš i trčiš protiv njega: „143 m ispred duha“.
@@ -47,8 +47,11 @@ ako si ga zaboravio zaustaviti.
 
 ### Tvoji podaci su tvoji
 
-Běhánek nema račun, poslužitelj, analitiku ni oglase. Rute ostaju u mobitelu,
-a lokacija se nikamo ne šalje. Aplikacija traži lokaciju samo „tijekom korištenja“, nikad „uvijek“.
+Běhánek nema račun ni oglase i ne koristi analitiku trećih strana. Rute ostaju u
+telefonu, a lokacija se nikamo ne šalje. Šalje samo anonimnu statistiku
+korištenja (koji se zasloni i funkcije koriste, nikad tvoja lokacija ni rute), a
+možeš je isključiti u postavkama. Aplikacija traži lokaciju samo „dok se
+koristi”, nikad „uvijek”.
 
 Svako trčanje možeš **izvesti kao GPX**, a sva odjednom sigurnosno kopirati u ZIP.
 Izvoz je uvijek besplatan.
@@ -60,4 +63,4 @@ Učitava pojedinačne GPX datoteke i cijeli skupni izvoz iz Strave (ZIP). Tako
 pacer ima iz čega računati formu već od prvog trčanja. Prije plaćanja besplatno
 pogledaš što će se uvesti.
 
-Aplikacija i glas su na 15 jezika, udaljenosti u km ili miljama.
+Aplikacija i glas su na 45 jezika, udaljenosti u km ili miljama.

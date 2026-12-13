@@ -16,7 +16,7 @@ năm phút mười, nhanh hơn năm giây”. Mỗi lần thông báo chỉ mấ
 
 Thay cho giọng nói, có thể chỉ phát **âm báo**: hai tiếng ngắn là tăng tốc, một tiếng
 dài là giảm tốc, im lặng là bạn đang đúng mục tiêu. Nhạc trong ứng dụng khác chỉ nhỏ
-đi lúc thông báo, không dừng lại. Giọng nói hỗ trợ 15 ngôn ngữ.
+đi lúc thông báo, không dừng lại. Giọng nói hỗ trợ 45 ngôn ngữ.
 
 **Bóng ma** là chế độ thứ hai. Bạn chọn một buổi chạy cũ xuất phát trong vòng 300 m
 quanh chỗ bạn đang đứng và đua với nó: “trước bóng ma 143 m”.
@@ -49,9 +49,11 @@ nhanh nhất được làm nổi bật), độ cao leo, biểu đồ tốc độ
 
 ### Dữ liệu của bạn là của bạn
 
-Běhánek không có tài khoản, máy chủ, phân tích hay quảng cáo. Lộ trình nằm trên điện
-thoại và vị trí không bao giờ được gửi đi đâu. Ứng dụng chỉ xin vị trí “khi dùng ứng
-dụng”, không bao giờ “luôn luôn”.
+Běhánek không có tài khoản, không quảng cáo và không dùng phân tích của bên thứ
+ba. Lộ trình nằm trên điện thoại và vị trí không bao giờ được gửi đi đâu. Ứng
+dụng chỉ gửi thống kê sử dụng ẩn danh (những màn hình và tính năng nào được
+dùng, không bao giờ có vị trí hay lộ trình), và bạn có thể tắt trong Cài đặt.
+Ứng dụng chỉ xin vị trí “khi dùng ứng dụng”, không bao giờ “luôn luôn”.
 
 Mỗi buổi chạy đều có thể **xuất ra GPX** và sao lưu tất cả cùng lúc vào một file ZIP.
 Xuất dữ liệu luôn miễn phí.
@@ -63,4 +65,4 @@ kỳ. Ứng dụng đọc được từng file GPX lẫn toàn bộ bản xuất
 Nhờ vậy pacer có sẵn phong độ của bạn ngay từ buổi chạy đầu tiên. Trước khi trả tiền,
 bạn có thể xem trước miễn phí những gì sẽ được nhập.
 
-Ứng dụng và giọng nói có 15 ngôn ngữ, khoảng cách tính bằng km hoặc dặm.
+Ứng dụng và giọng nói có 45 ngôn ngữ, khoảng cách tính bằng km hoặc dặm.

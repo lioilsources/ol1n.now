@@ -15,7 +15,7 @@ cinc deu, cinc segons més ràpid». L'avís dura uns segons.
 
 En lloc de veu poden sonar només **tons**: dos de curts volen dir accelera, un de llarg
 afluixa, i el silenci, que vas segons el pla. La música d'una altra app només baixa de volum
-durant l'avís, no s'atura. La veu parla 15 idiomes.
+durant l'avís, no s'atura. La veu parla 45 idiomes.
 
 **Fantasma** és el segon mode. Tries una cursa teva anterior que va començar a menys de 300 m
 d'on ets ara i corres contra ella: «143 m per davant del fantasma».
@@ -47,8 +47,11 @@ si t'has oblidat d'aturar-la.
 
 ### Les teves dades són teves
 
-Běhánek no té compte, servidor, analítiques ni anuncis. Els recorreguts es queden al mòbil
-i la ubicació no s'envia enlloc. L'app demana la ubicació només «mentre s'utilitza», mai «sempre».
+Běhánek no té compte ni anuncis, i no fa servir analítica de tercers. Les rutes
+es queden al telèfon i la ubicació no s'envia mai enlloc. Només envia
+estadístiques d'ús anònimes (quines pantalles i funcions es fan servir, mai la
+ubicació ni les rutes), i les pots desactivar a la configuració. L'app només
+demana la ubicació «mentre s'utilitza», mai «sempre».
 
 Cada cursa es pot **exportar com a GPX** i totes alhora es poden desar en un ZIP.
 L'exportació sempre és gratuïta.
@@ -60,4 +63,4 @@ Llegeix fitxers GPX solts i també l'exportació massiva completa de Strava (ZIP
 pacer té d'on calcular la teva forma des de la primera cursa. Abans de pagar pots
 veure gratis què s'importarà.
 
-L'app i la veu estan en 15 idiomes, distàncies en km o milles.
+L'app i la veu estan en 45 idiomes, distàncies en km o milles.
