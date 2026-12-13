@@ -110,10 +110,10 @@ apar titlul poveștii, partea care se citește acum și pauza.
 
 ### Fără reclame, fără cont
 
-Hajánek nu are reclame, înregistrare sau analize de la terți. Poveștile și sunetele sunt
-în telefon și merg offline. Aplicația folosește rețeaua doar ca să descarce povești noi,
-ca să încarce vocea ta, dacă o vrei, și ca să trimită statistici anonime de utilizare,
-fără identificatori, pe serverul propriu al dezvoltatorului; pe acestea le poți
-dezactiva din Setări.
+Hajánek nu are reclame și nici înregistrare. Trimite doar statistici anonime de
+utilizare, fără identificatorul dispozitivului și fără nimic despre copilul tău, iar
+tu le poți dezactiva din setări. Poveștile și sunetele sunt în telefon și merg
+offline. Aplicația folosește rețeaua doar pentru a descărca povești noi, pentru a
+încărca vocea ta, dacă vrei, și pentru a trimite aceste statistici.
 
 Aplicația e pentru copii cam de la trei la opt ani.

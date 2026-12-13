@@ -109,10 +109,10 @@ conto, a parte que está a ser lida e a pausa.
 
 ### Sem anúncios, sem conta
 
-O Hajánek não tem anúncios, registo nem análises de terceiros. Os contos e os sons estão
-no telemóvel e tocam offline. A app só usa a rede para descarregar contos novos, para
-enviar a tua voz, se a quiseres, e para mandar estatísticas de utilização anónimas, sem
-identificadores, para o servidor próprio do programador; podes desativá-las nas
-Definições.
+O Hajánek não tem anúncios nem registo. Envia apenas estatísticas de utilização
+anónimas, sem identificador do dispositivo e sem nada sobre o seu filho, e pode
+desativá-las nas definições. As histórias e os sons estão no telemóvel e funcionam
+offline. A app só usa a rede para descarregar novas histórias, enviar a sua voz se o
+desejar e enviar essas estatísticas.
 
 A app é para crianças dos três aos oito anos, mais ou menos.

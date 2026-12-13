@@ -14,6 +14,7 @@
 nav.all_apps	← Všechny aplikace
 nav.back_to	← Zpět na %s
 nav.lang	Jazyk
+nav.az	Aplikace podle abecedy
 title.app	%s — olin.now
 title.skins	%s — skiny — olin.now
 badge.featured	★ Doporučeno
@@ -31,6 +32,7 @@ dl.linux	Linux
 dl.android	Android (APK)
 dl.mod	Mod (ZIP)
 dl.empty	Buildy brzy k dispozici.
+dl.play	Hrát v prohlížeči
 # skins gallery (kirian): teaser on the app page + the -skins subpage
 skins.title	Skiny
 # %s = number of skins

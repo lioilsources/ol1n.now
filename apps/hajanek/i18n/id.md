@@ -116,10 +116,10 @@ judul dongeng, bagian yang sedang dibacakan, dan tombol jeda.
 
 ### Tanpa iklan, tanpa akun
 
-Hajánek tidak punya iklan, pendaftaran, maupun analitik pihak ketiga. Dongeng dan suara
-tersimpan di ponsel dan bisa diputar offline. Aplikasi hanya memakai jaringan untuk
-mengunduh dongeng baru, untuk mengunggah suaramu, kalau kamu menginginkannya, dan untuk
-mengirim statistik penggunaan anonim tanpa pengenal ke server milik pengembang sendiri;
-itu bisa kamu matikan di Pengaturan.
+Hajánek tidak punya iklan dan tidak perlu mendaftar. Aplikasi ini hanya mengirim
+statistik penggunaan anonim, tanpa pengenal perangkat dan tanpa apa pun tentang anak
+Anda, dan Anda bisa mematikannya di pengaturan. Dongeng dan suara ada di ponsel dan
+diputar secara offline. Aplikasi hanya memakai jaringan untuk mengunduh dongeng
+baru, mengunggah suara Anda jika Anda mau, dan mengirim statistik tersebut.
 
 Aplikasi ini untuk anak usia sekitar tiga sampai delapan tahun.

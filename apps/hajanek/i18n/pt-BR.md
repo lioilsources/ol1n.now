@@ -108,10 +108,10 @@ que está sendo lida e a pausa.
 
 ### Sem anúncios, sem conta
 
-O Hajánek não tem anúncios, cadastro nem analytics de terceiros. As histórias e os sons
-ficam no celular e tocam offline. O app só usa a internet para baixar histórias novas,
-enviar a sua voz, se você quiser, e mandar estatísticas de uso anônimas, sem
-identificadores, para o servidor próprio do desenvolvedor; você pode desativá-las em
-Ajustes.
+O Hajánek não tem anúncios nem cadastro. Ele envia apenas estatísticas de uso
+anônimas, sem identificador do aparelho e sem nada sobre seu filho, e você pode
+desativá-las nas configurações. As histórias e os sons ficam no celular e tocam
+offline. O app só usa a internet para baixar histórias novas, enviar sua voz se você
+quiser e mandar essas estatísticas.
 
 O app é para crianças de mais ou menos três a oito anos.

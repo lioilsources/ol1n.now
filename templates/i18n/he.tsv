@@ -2,6 +2,7 @@
 nav.all_apps	→ כל האפליקציות
 nav.back_to	→ חזרה אל %s
 nav.lang	שפה
+nav.az	אפליקציות לפי אות
 title.app	%s — olin.now
 title.skins	%s — סקינים — olin.now
 badge.featured	★ מומלץ
@@ -18,6 +19,7 @@ dl.linux	Linux
 dl.android	Android (APK)
 dl.mod	Mod (ZIP)
 dl.empty	גרסאות יהיו זמינות בקרוב.
+dl.play	שחקו בדפדפן
 skins.title	סקינים
 skins.teaser_intro	ערכות עיצוב: %s — לכל אחת ספרייטים, רקע פרלקסה, צלילים ומוזיקה משלה.
 skins.more	לכל הסקינים ←

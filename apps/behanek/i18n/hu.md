@@ -15,7 +15,7 @@ gyorsabb”. Egy bemondás pár másodpercig tart.
 
 Beszéd helyett szólhatnak csak **hangjelek** is: két rövid azt jelenti, gyorsíts, egy hosszú,
 hogy lassíts, a csend pedig, hogy terv szerint haladsz. A másik appban szóló zene a
-bemondás alatt csak halkabb lesz, nem áll le. A hang 15 nyelven beszél.
+bemondás alatt csak halkabb lesz, nem áll le. A hang 45 nyelven beszél.
 
 A **szellem** a második mód. Kiválasztod egy korábbi futásodat, amely 300 m-en belül indult
 attól a helytől, ahol éppen állsz, és ellene futsz: „143 m-rel a szellem előtt”.
@@ -49,11 +49,12 @@ levághatod, ha elfelejtettél megállni.
 
 ### Az adataid a tieid
 
-A Běhánekben nincs fiók, reklám és harmadik féltől származó analitika. Az útvonalak a
-telefonodon maradnak, a helyadataidat sehova nem küldi el. A fejlesztő saját szerverére
-csak névtelen, azonosítók nélküli használati statisztikák mennek, és ezeket a
-Beállításokban kikapcsolhatod. Az app csak „az app használata közben” kér helyadatot,
-sosem „mindig”.
+A Běhánekben nincs fiók és reklám, és nem használ harmadik féltől származó
+analitikát. Az útvonalak a telefonodon maradnak, a helyadataidat sehova nem
+küldi el. Csak névtelen használati statisztikát küld (mely képernyőket és
+funkciókat használod, soha a helyzetedet vagy az útvonalaidat), amit a
+beállításokban kikapcsolhatsz. Az app csak „az app használata közben” kér
+helyadatot, sosem „mindig”.
 
 Minden futás **exportálható GPX-ként**, és az összeset egyszerre elmentheted egy ZIP-be.
 Az export mindig ingyenes.
@@ -65,4 +66,4 @@ nélkül. Beolvas egyes GPX-fájlokat és a teljes Strava tömeges exportot (ZIP
 pacer már az első futásodtól a formádból tud számolni. Fizetés előtt ingyen megnézheted,
 mi kerül importálásra.
 
-Az app és a hang 15 nyelven érhető el, a távolságok km-ben vagy mérföldben.
+Az app és a hang 45 nyelven érhető el, a távolságok km-ben vagy mérföldben.

@@ -2,6 +2,7 @@
 slug: kittens
 name: Kittens
 repo: lioilsources/Kittens
+icon_src: app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png
 tagline: Rychlá karetní hra s koťaty a bombou
 featured: false
 desktop:

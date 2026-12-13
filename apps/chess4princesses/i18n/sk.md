@@ -1,6 +1,6 @@
 ---
 name: Chess Kingdom
-tagline: Šach pre päťročných — rozprávkové lekcie, hlas, ktorý všetko prečíta, a súboje víl s čarodejnicami
+tagline: Šach pre päťročných — rozprávkové lekcie, hlas, ktorý všetko prečíta, súboje štrnástich armád a slávne partie majstrov
 ---
 Chess Kingdom učí šach dieťa, ktoré ešte nevie čítať. Každá figúrka je
 postavička s vlastným menom a povahou: Daisy Tower má kolieska a jazdí len
@@ -12,7 +12,7 @@ partiu. Prechádza mapou ostrovov a na každom sa naučí jednu figúrku.
 
 Ostrovy idú za sebou po kľukatej ceste: **Kráľovstvo** (šachovnica ako mesto
 s ulicami a domami), **Malé družičky** (pešiaci), **Vežička na kolieskach**,
-**Motýlik** (strelec), **Princezná** (dáma), **Koník** a **Kráľ ocko**. Každý
+**Motýlik** (strelec), **Kráľovná** (dáma), **Koník** a **Kráľ ocko**. Každý
 ostrov má tri až šesť lekcií a každá lekcia niekoľko krátkych úloh. Ďalší
 ostrov sa otvorí, keď je predchádzajúci hotový. Hviezdičky za lekcie sa
 sčítavajú na mape, takže dieťa vidí, koľko už zvládlo.
@@ -52,16 +52,51 @@ slov („Tú-túú!“ – „Idem do rybníčka…“) a jedna z nich odíde od
 neumiera, porazená figúrka ide „do depa“ alebo „na lúku“. Súboj trvá necelé
 tri sekundy a dá sa preskočiť ťuknutím.
 
-### Víly a čarodejnice
+### Štrnásť armád
 
-Sú dve armády: **Víly** (King Rainbeard, Princess Sparkle, Daisy Tower,
-jednorožec namiesto koníka) a **Čarodejnice** (King Grumble, ktorý frfle, ale
-má rád koláčiky, Queen Thunder, ktorej kúzla robia bum, ale nikoho nebolia,
-Batty Tower a žabky v klobúkoch namiesto pešiakov). Každá má šesť postavičiek,
-vlastnú arénu a vlastné hlášky.
+Na začiatku boli dve armády: **Víly** (King Rainbeard, Princess Sparkle, Daisy
+Tower, jednorožec namiesto koníka) a **Čarodejnice** (King Grumble, ktorý
+frfle, ale má rád koláčiky, Queen Thunder, ktorej kúzla robia bum, ale nikoho
+nebolia, Batty Tower a žabky v klobúkoch namiesto pešiakov).
+
+Teraz ich je štrnásť. Pribudlo dvanásť armád z vinylových hračiek:
+**Kráľovstvo** (Kráľ Jabĺčko so zlatým jablkom), **Čertíci** (Čertí kráľ
+Bručko s veľkou knihou a ešte väčšími rohmi), **Mačičky**, **Psíkovia**,
+**Včielky**, **Sršne**, **Dinosaury** (Kráľ Rexík, veľký, ale dobrý), **Doba
+ľadová**, **Ovocie**, **Zelenina** a hračkové **Lesné víly** a
+**Čarodejnice**. Každá armáda má šesť postavičiek s menami, vlastnú arénu,
+pozdravy a hlášky do súboja. Kráľ je najvyšší, pešiak najmenší, takže figúrky
+sa dajú na šachovnici rozoznať podľa výšky.
+
 Dieťa si vyberie, za koho hrá a proti komu. Postavičky sú pôvodné, žiadne
-značky ani známe rozprávkové licencie. Vznikli v modeli FLUX.1-schnell
-(licencia Apache 2.0) a potom sa ručne vyberali a čistili.
+značky ani známe rozprávkové licencie. Víly a čarodejnice vznikli v modeli
+FLUX.1-schnell, hračkové armády v Qwen-Image. Všetko sa potom ručne vyberalo a
+čistilo.
+
+### Sieň slávy
+
+Pod pohárom na mape je Sieň slávy a v nej tri police, všetky bez internetu.
+**Zlatá šachovnica** má 64 najslávnejších partií od Nesmrteľnej partie (1851) po
+Gukesha (2024), na každom poli jednu, a dohraná partia nechá na svojom poli
+hviezdu. **Zápasy o korunu** sú všetky zápasy o titul majstra sveta od roku 1886
+so skóre a všetkými partiami vrátane rozdeleného titulu FIDE 1993–2006.
+**Šampiónky** ukazujú majsterky sveta od Very Menčíkovej po Chou I-fan a výber
+ich partií.
+
+Partia sa dá prehrať dvoma spôsobmi. **Rozprávka** je pre dieťa: figúrky jeho
+armády ťahajú samy, pri šachu, rošáde a odvážnej obeti sa objaví bublina a z
+celej partie sa vyberú najviac štyri veľké súboje. Ostatné branie len urobí
+„puf“. Na konci príde mat s pohárom, vzdanie (kráľ sa ukloní) alebo remíza
+(podanie rúk). **Kronika** je pre rodičov: zápis ťahov, krok vpred a späť a
+žiadne súboje.
+
+### Živé turnaje
+
+Kto chce, môže v Sieni slávy zapnúť prepínač „Partie z internetu“. Potom sa
+tam objaví práve prebiehajúci veľký turnaj, ako prvý zápas o majstra sveta
+2026 v Ženeve. Odohrané kolá sa dajú prehrať rovnako ako slávne partie, aj bez
+siete. Prepínač je predvolene vypnutý. Appka sa potom nikam nepripája a partie
+sťahuje len z vlastného malého servera, bez účtu, cookies a sledovania.
 
 ### Hra proti robotíkovi
 
@@ -72,9 +107,11 @@ jednom telefóne ešte len príde.
 
 ### Stav
 
-Appka je rozpracovaná a zatiaľ sa nedá stiahnuť. Na rade sú zvyšné ostrovy,
-rodičovská zóna (nastavenia, vypnutie súbojov, prehľad, čo dieťa vie), turnaje
-na konci ostrovov s diplomom a test so skutočnou päťročnou šachistkou: rozozná
-na malej šachovnici víly od seba?
+Prvá skúšobná verzia (1.0.4) je vonku: APK pre Android sa dá stiahnuť nižšie,
+iPhone a iPad ju dostávajú cez TestFlight. Na rade sú zvyšné ostrovy, rodičovská
+zóna (nastavenia, vypnutie súbojov, prehľad, čo dieťa vie), príbehy a hlas k
+slávnym partiám a test so skutočnou päťročnou šachistkou: rozozná na malej
+šachovnici víly od seba?
 
-Bez reklám, bez účtu a offline. Po česky a po anglicky.
+Bez reklám a bez účtu, funguje offline. Appka je v 45 jazykoch, hlas zatiaľ
+hovorí po česky a po anglicky.

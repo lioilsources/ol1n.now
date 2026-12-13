@@ -1,0 +1,25 @@
+# id	kind	cat	ord	label
+o1-okno	board	okno	1	Celé okno
+o2-oznacovani	board	okno	2	Označování
+o3-naplocho	board	okno	3	Naplocho
+o4-oblibene	board	okno	4	Oblíbené a šipka zpět
+t1-filtr	board	tahy	1	Filtr na panel
+t2-kopie	board	tahy	2	Kopie na druhý panel
+t3-do-slozky	board	tahy	3	Rovnou do složky
+t4-predvolby	board	tahy	4	Nejdřív nastav, pak táhni
+t5-srovnat	board	tahy	5	Srovnat s náhledem
+t6-zabal	board	tahy	6	Zabalit
+t7-rozbal	board	tahy	7	Rozbalit
+t8-kos-zpet	board	tahy	8	Koš a Zpět
+t9-prava	board	tahy	9	Práva
+t10-nelze	board	tahy	10	Soubory se netahají
+p1-otevri	board	prohlizeni	1	Otevři na soubor
+p2-galerie	board	prohlizeni	2	Galerie po deseti
+p3-videa	board	prohlizeni	3	Videa u okna
+k1-odloz	board	odkladiste	1	Odlož na soubor
+k2-odloz-oznacene	board	odkladiste	2	Odlož na označené
+k3-okno-odkladiste	board	odkladiste	3	Okno odkladiště
+k4-kosik-do-panelu	board	odkladiste	4	Košík do panelu
+k5-kosik-v-panelu	board	odkladiste	5	Košík v panelu
+s1-sdilena	board	sit	1	Sdílená složka
+s2-pridat	board	sit	2	Přidání sdílené složky

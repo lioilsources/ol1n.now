@@ -109,9 +109,10 @@ della fiaba, la parte che si sta leggendo e la pausa.
 
 ### Senza pubblicità, senza account
 
-Hajánek non ha pubblicità, registrazione né analytics di terze parti. Fiabe e suoni sono
-nel telefono e funzionano offline. L'app usa la rete solo per scaricare fiabe nuove, per
-caricare la tua voce, se la vuoi, e per inviare al server proprio dello sviluppatore
-statistiche d'uso anonime, senza identificatori; puoi disattivarle nelle Impostazioni.
+Hajánek non ha pubblicità né registrazione. Invia solo statistiche d’uso anonime,
+senza identificativo del dispositivo e senza nulla sul tuo bambino, e puoi
+disattivarle nelle impostazioni. Fiabe e suoni sono nel telefono e funzionano
+offline. L’app usa la rete solo per scaricare nuove fiabe, caricare la tua voce se
+lo desideri e inviare quelle statistiche.
 
 L'app è pensata per bambini più o meno dai tre agli otto anni.

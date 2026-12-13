@@ -121,10 +121,11 @@ skrin kunci terdapat tajuk cerita, bahagian yang sedang dibacakan dan butang jed
 
 ### Tanpa iklan, tanpa akaun
 
-Hajánek tiada iklan, pendaftaran atau analitik pihak ketiga. Cerita dan bunyi disimpan
-dalam telefon dan dimainkan di luar talian. Aplikasi hanya menggunakan rangkaian untuk
-memuat turun cerita baharu, untuk memuat naik suara anda, jika anda mahukannya, dan untuk
-menghantar statistik penggunaan tanpa nama yang tidak mengandungi pengecam ke pelayan
-milik pembangun sendiri; anda boleh mematikannya dalam Tetapan.
+Hajánek tiada iklan dan tidak perlu mendaftar. Aplikasi ini hanya menghantar
+statistik penggunaan tanpa nama, tanpa pengecam peranti dan tanpa apa-apa tentang
+anak anda, dan anda boleh mematikannya dalam tetapan. Cerita dan bunyi ada dalam
+telefon dan dimainkan secara luar talian. Aplikasi hanya menggunakan rangkaian untuk
+memuat turun cerita baharu, memuat naik suara anda jika anda mahu, dan menghantar
+statistik tersebut.
 
 Aplikasi ini untuk kanak-kanak berumur kira-kira tiga hingga lapan tahun.

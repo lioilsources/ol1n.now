@@ -2,6 +2,7 @@
 nav.all_apps	← Alle apps
 nav.back_to	← Terug naar %s
 nav.lang	Taal
+nav.az	Apps per letter
 title.app	%s — olin.now
 title.skins	%s — skins — olin.now
 badge.featured	★ Uitgelicht
@@ -18,6 +19,7 @@ dl.linux	Linux
 dl.android	Android (APK)
 dl.mod	Mod (ZIP)
 dl.empty	Builds volgen binnenkort.
+dl.play	Speel in de browser
 skins.title	Skins
 skins.teaser_intro	%s visuele thema's, elk met eigen sprites, parallax-achtergrond, geluiden en muziek.
 skins.more	Bekijk alle skins →

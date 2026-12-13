@@ -107,9 +107,10 @@ okunan bölüm ve duraklatma düğmesi görünür.
 
 ### Reklamsız, hesapsız
 
-Hajánek'te reklam, kayıt ve üçüncü taraf analitik yok. Masallar ve sesler telefondadır
-ve çevrimdışı çalar. Uygulama ağı yalnızca yeni masalları indirmek, istersen sesini
-yüklemek ve geliştiricinin kendi sunucusuna tanımlayıcı içermeyen anonim kullanım
-istatistikleri göndermek için kullanır; bu istatistikleri Ayarlar'dan kapatabilirsin.
+Hajánek’te reklam ve üyelik yok. Uygulama yalnızca anonim kullanım istatistikleri
+gönderir; cihaz kimliği ve çocuğunuzla ilgili hiçbir bilgi içermez ve ayarlardan
+kapatılabilir. Masallar ve sesler telefonda durur, çevrimdışı çalar. Uygulama ağı
+yalnızca yeni masalları indirmek, isterseniz sesinizi yüklemek ve bu istatistikleri
+göndermek için kullanır.
 
 Uygulama yaklaşık üç ila sekiz yaş arası çocuklar içindir.

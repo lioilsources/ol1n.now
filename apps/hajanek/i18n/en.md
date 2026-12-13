@@ -116,10 +116,10 @@ being read right now, and pause.
 
 ### No ads, no account
 
-Hajánek has no ads, no sign-up and no third-party analytics. The stories and sounds
-live on your phone and play offline. The app only uses the network to download new
-stories, to upload your voice, if you want that, and to send anonymous usage
-statistics with no identifiers to the developer's own server; you can turn those
-off in Settings.
+Hajánek has no ads and no sign-up. It only sends anonymous usage statistics, with no
+device identifier and nothing about your child, and you can turn them off in the
+settings. The stories and sounds live on your phone and play offline. The app only
+uses the network to download new stories, to upload your voice if you want that, and
+to send those statistics.
 
 The app is for children aged roughly three to eight.

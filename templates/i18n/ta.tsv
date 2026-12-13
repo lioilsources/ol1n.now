@@ -2,6 +2,7 @@
 nav.all_apps	← அனைத்து ஆப்ஸ்
 nav.back_to	← %s-க்குத் திரும்பு
 nav.lang	மொழி
+nav.az	எழுத்து வாரியாக செயலிகள்
 title.app	%s — olin.now
 title.skins	%s — ஸ்கின்கள் — olin.now
 badge.featured	★ சிறப்பு
@@ -18,6 +19,7 @@ dl.linux	Linux
 dl.android	Android (APK)
 dl.mod	Mod (ZIP)
 dl.empty	பில்டுகள் விரைவில் கிடைக்கும்.
+dl.play	உலாவியில் விளையாடுங்கள்
 skins.title	ஸ்கின்கள்
 skins.teaser_intro	%s காட்சித் தீம்கள் — ஒவ்வொன்றுக்கும் சொந்த ஸ்ப்ரைட்டுகள், பேரலாக்ஸ் பின்னணி, ஒலிகள், இசை.
 skins.more	அனைத்து ஸ்கின்களையும் பார் →

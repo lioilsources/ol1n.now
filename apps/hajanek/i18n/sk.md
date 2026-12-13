@@ -104,9 +104,10 @@ vypnúť). Na zamknutej obrazovke je názov rozprávky, časť, ktorá sa práve
 
 ### Bez reklám, bez účtu
 
-Hajánek nemá reklamy, registráciu ani analytiku tretích strán. Rozprávky a zvuky sú
-v telefóne a hrajú offline. Sieť appka používa len na stiahnutie nových rozprávok, na
-nahranie tvojho hlasu, ak oň stojíš, a na odoslanie anonymných štatistík používania bez
-identifikátorov na vlastný server vývojára; tie sa dajú vypnúť v Nastaveniach.
+Hajánek nemá reklamy ani registráciu. Posiela iba anonymné štatistiky používania,
+bez identifikátora zariadenia a bez čohokoľvek o dieťati, a v nastaveniach sa dajú
+vypnúť. Rozprávky a zvuky sú v telefóne a hrajú offline. Sieť appka používa len na
+stiahnutie nových rozprávok, na nahranie tvojho hlasu, ak oň stojíš, a na odoslanie
+týchto štatistík.
 
 Appka je pre deti zhruba od troch do ôsmich rokov.

@@ -16,8 +16,9 @@ Repo se jmenuje `ol1n.now`, doména je `olin.now`.
 3. **`make screenshots`** vezme raw screenshoty z `apps/<slug>/screenshots/raw/`
    a resizne je na přesné rozměry vyžadované obchody do `dist/screenshots/<slug>/`.
 4. **`make build`** vygeneruje statický web do `dist/`.
-5. **`make deploy`** publikuje `dist/` na branch `gh-pages` (GitHub Pages slouží
-   `olin.now` na rootu; `CNAME` soubor v buildu drží custom doménu).
+5. **`make deploy`** spustí workflow „Build & Deploy store“, který `make all` postaví na CI
+   z `origin/main` a publikuje přes GitHub Pages (`olin.now` na rootu; `CNAME` soubor v buildu
+   drží custom doménu). Nejdřív commit a push; větev `gh-pages` je mrtvá, nepushuj na ni.
 
 `make all` = fetch + screenshots + build. `make serve` spustí lokální náhled.
 
@@ -42,6 +43,8 @@ Volitelně přidej `apps/<slug>/icon.png` (čtvercová ikona). Hotovo — build 
 | `desktop` | CSV platforem: `macos,windows,linux` |
 | `mobile` | CSV platforem: `android,ios` |
 | `artifacts` | CSV bucketů pro `make fetch`; default `macos,windows,linux,android`. `mod` = platformově neutrální `.zip` (Luanti mod) |
+| `play` | URL hry hratelné v prohlížeči (Babylon.js port pod `/play/`), tlačítko „▶ Hrát v prohlížeči“ přeložené přes `dl.play` (volitelné) |
+| `web` | URL živé webové appky, tlačítko s názvem hostitele (volitelné) |
 | `appstore` / `playstore` / `testflight` / `contentdb` | URL na obchody (volitelné) |
 | `langs` | CSV jazyků aplikace, např. `cs,ja`; default `cs` (viz [Jazyky](#jazyky)) |
 | `icon_src` | cesta k největší čtvercové ikoně v repu aplikace (pro `make store-icons`) |

@@ -110,10 +110,10 @@ läses just nu, och paus.
 
 ### Utan reklam, utan konto
 
-Hajánek har ingen reklam, ingen registrering och ingen tredjepartsanalys. Sagorna och
-ljuden finns i telefonen och spelar offline. Appen använder nätet bara för att ladda ner
-nya sagor, för att ladda upp din röst, om du vill det, och för att skicka anonym
-användningsstatistik utan identifierare till utvecklarens egen server; den kan du
-stänga av i Inställningar.
+Hajánek har inga annonser och ingen registrering. Appen skickar bara anonym
+användningsstatistik, utan enhets-id och utan något om ditt barn, och du kan stänga
+av den i inställningarna. Sagorna och ljuden finns i telefonen och spelas offline.
+Appen använder nätet bara för att hämta nya sagor, ladda upp din röst om du vill
+det, och skicka den statistiken.
 
 Appen är för barn från ungefär tre till åtta år.
