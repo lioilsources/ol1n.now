@@ -12,6 +12,7 @@ icon_src: tyrian_mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1
 appstore: https://apps.apple.com/app/id6774868017
 playstore: https://play.google.com/store/apps/details?id=com.ab.kiran
 testflight:
+play: https://lioilsources.github.io/Kiran/play/
 ---
 Letíš sám nekonečným koridorem nepřátel, po jednom šedesátivteřinovém
 sektoru.
