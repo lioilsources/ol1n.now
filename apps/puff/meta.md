@@ -13,6 +13,7 @@ appstore: https://apps.apple.com/app/id6808586613
 playstore: https://play.google.com/store/apps/details?id=com.ol1n.puff
 testflight:
 play: https://lioilsources.github.io/puff/play/
+play: https://lioilsources.github.io/puff/play/
 ---
 Držíš prst na displeji a pod ním roste tlakový oblak. Táhneš ho, kam
 potřebuješ, a v ten správný okamžik pustíš — tlak se uvolní a rozmetá
