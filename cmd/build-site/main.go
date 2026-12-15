@@ -719,7 +719,7 @@ func (b *builder) build() {
 		b.cat = b.loadCatalog(lang, b.tpl+"/i18n/"+base+".tsv", b.tpl+"/i18n/"+lang+".tsv")
 		var w strings.Builder
 		b.emitHead(&w, "Ananas&Bananas — olin.now", b.alts("index", "", indexLangs))
-		w.WriteString(socialHTML)
+		w.WriteString(b.socialHTML(lang, pageOuts))
 		fmt.Fprintf(&w, "<div class=\"page-top index-top\">%s%s</div>\n", b.azNav(azSeen), b.langSwitch("index", "", indexLangs))
 		w.WriteString("<section class=\"app-grid\">\n")
 		if lang == base {
@@ -806,10 +806,42 @@ func must(err error) {
 	}
 }
 
-const socialHTML = `<div class="social">` +
-	`<a href="https://www.youtube.com/@Ol%C3%ADVo%C5%99echovsk%C3%BD" rel="me noopener"><img src="assets/img/qr-youtube.svg" width="88" height="88" alt=""><span>YouTube</span></a>` +
-	`<a href="https://www.tiktok.com/@lioilsocial" rel="me noopener"><img src="assets/img/qr-tiktok.svg" width="88" height="88" alt=""><span>TikTok</span></a>` +
-	"</div>\n"
+// socialHTML is the row above the A-Z jump: tabs to the site's own pages
+// (business, the book, pulse, Ol1n Pass), then the channels as QR codes. A tab links to
+// the page in the index's language when there is one, else English, else Czech.
+func (b *builder) socialHTML(lang string, pageOuts map[string]bool) string {
+	page := func(name string) string {
+		if lang == base {
+			return name + ".html"
+		}
+		for _, l := range []string{lang, "en"} {
+			if pageOuts[name+"."+l+".html"] {
+				return name + "." + l + ".html"
+			}
+		}
+		return name + ".html"
+	}
+	tab := func(href, icon, label string) string {
+		return fmt.Sprintf(`<a class="tab" href="%s"><span class="tile" aria-hidden="true">%s</span><span>%s</span></a>`, href, icon, esc(label))
+	}
+	return `<div class="social">` +
+		tab(page("business"), iconBusiness, "Business") +
+		tab("kniha/", iconBook, b.cat.t("nav.book")) +
+		tab(page("pulse"), iconPulse, "Pulse") +
+		tab(page("pass"), iconPass, "Ol1n Pass") +
+		`<a href="https://www.youtube.com/@Ol%C3%ADVo%C5%99echovsk%C3%BD" rel="me noopener"><img src="assets/img/qr-youtube.svg" width="88" height="88" alt=""><span>YouTube</span></a>` +
+		`<a href="https://www.tiktok.com/@lioilsocial" rel="me noopener"><img src="assets/img/qr-tiktok.svg" width="88" height="88" alt=""><span>TikTok</span></a>` +
+		"</div>\n"
+}
+
+const tabSVG = `<svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">`
+
+const (
+	iconBusiness = tabSVG + `<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></svg>`
+	iconBook     = tabSVG + `<path d="M4 5a1 1 0 0 1 1-1h5a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 5a1 1 0 0 0-1-1h-5a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg>`
+	iconPulse    = tabSVG + `<path d="M3 12h4l2-5 4 10 2-5h6"/></svg>`
+	iconPass     = tabSVG + `<path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v8a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2z"/><path d="M12 9l.9 1.9 2.1.3-1.5 1.5.4 2.1-1.9-1-1.9 1 .4-2.1-1.5-1.5 2.1-.3z"/></svg>`
+)
 
 // azNav: every letter is shown so the row never shifts; a letter no app
 // starts with is a dimmed, unfocusable span.
