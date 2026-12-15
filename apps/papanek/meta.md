@@ -58,7 +58,9 @@ bude v telefonu a nákup jen odemyká.
 
 Papánek nepotřebuje internet ani registraci a nemá reklamy ani analytiku třetích
 stran. Na vlastní server vývojáře posílá jen anonymní statistiky používání bez
-identifikátorů; vypnout je jde v nastavení.
+identifikátorů; vypnout je jde v nastavení. Statistiky nejdou přes žádné SDK třetích
+stran, IP adresa se neukládá a nedají se spojit s tebou. Syrové záznamy se po 365
+dnech mažou a zůstanou z nich jen denní součty.
 Recepty i obrázky jsou přímo v appce. Appka je česky i anglicky.
 
 Zatím ve vývoji: první testovací verze 0.1 je v TestFlightu pro iPhone
