@@ -16,8 +16,6 @@ Repo se jmenuje `ol1n.now`, doména je `olin.now`.
 3. **`make screenshots`** vezme raw screenshoty z `apps/<slug>/screenshots/raw/`
    a resizne je na přesné rozměry vyžadované obchody do `dist/screenshots/<slug>/`.
 4. **`make build`** vygeneruje statický web do `dist/` (Go program `cmd/build-site`, pár sekund).
-   Původní bashový generátor `scripts/build-site.sh` zůstává jednu verzi jako
-   `make build-legacy` pro porovnání výstupu (běží asi hodinu).
 5. **`make deploy`** spustí workflow „Build & Deploy store“, který `make all` postaví na CI
    z `origin/main` a publikuje přes GitHub Pages (`olin.now` na rootu; `CNAME` soubor v buildu
    drží custom doménu). Nejdřív commit a push; větev `gh-pages` je mrtvá, nepushuj na ni.
@@ -85,7 +83,7 @@ což je přesně to, co vlastní jména (`Falcon X`, `Bouncer`, názvy skinů) c
 Web zná **45 jazyků** (sada App Store bez regionálních variant, kódy BCP 47:
 `nb`, `pt-PT`, `zh-Hans`, `zh-Hant`). Každý má katalog `templates/i18n/<lang>.tsv`
 se všemi klíči z `cs.tsv`, vlaječku `assets/img/flag-<lang>.svg` a vlastní název v
-`lang_name` (`scripts/i18n.sh`). Poznámky k překládání (formáty `%s`, šipky v RTL)
+`langNames` (`cmd/build-site/i18n.go`). Poznámky k překládání (formáty `%s`, šipky v RTL)
 jsou v hlavičce `cs.tsv`; nový klíč patří do `cs.tsv` i do všech ostatních katalogů.
 
 - **RTL:** `ar`, `he`, `ur` dostanou `<html dir="rtl">` (`lang_rtl`); `store.css`
@@ -224,7 +222,7 @@ je potřeba přeložit znovu. `make og` vyrobí náhledové obrázky pro sdílen
 ## Závislosti
 
 - Go (verze podle `go.mod`, jen standardní knihovna) pro `make build`
-- `bash`, `awk`, `sed` (běžné; pomocné skripty a `make build-legacy`)
+- `bash`, `awk`, `sed` (běžné; pomocné skripty)
 - `gh` CLI (pro `make fetch` a `make store-icons`)
 - ImageMagick `magick` (pro `make screenshots`, `make import-skins`, `make import-fleets`) — `brew install imagemagick`
   (pro skiny je potřeba WebP delegát: `magick -list format | grep WEBP`)

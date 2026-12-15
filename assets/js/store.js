@@ -62,7 +62,7 @@
     box.hidden = true; document.documentElement.style.overflow = "";
     if (opener) opener.focus();
   }
-  // labels: data-lb-* on the footer (build-site.sh), Czech when absent
+  // labels: data-lb-* on the footer (cmd/build-site), Czech when absent
   var foot = document.querySelector(".site-footer");
   var T = (foot && foot.dataset) || {};
   function tr(k, cs) { return T[k] || cs; }

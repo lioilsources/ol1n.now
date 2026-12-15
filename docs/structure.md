@@ -38,7 +38,7 @@ pages/<name>.html      # Hand-written standalone pages -> dist/<name>.html (busi
 
 assets/                # Site-wide assets (CSS, fonts, icons)
 cmd/build-site/        # The site generator (Go, standard library only; go.mod at the root)
-scripts/               # Makefile helper scripts (build-site.sh = the old bash generator, make build-legacy)
+scripts/               # Makefile helper scripts
 templates/             # HTML/CSS templates for site generation
   i18n/<lang>.tsv      # Site chrome strings, one catalog per language (cs is the base)
 
@@ -71,7 +71,6 @@ maneuver catalog; without it the committed dump is kept.
 make fetch        # Fetch latest GitHub release artifacts per app → dist/downloads/<slug>.tsv
 make screenshots  # Resize raw screenshots + transcode videos → dist/screenshots/<slug>/
 make build        # Generate static site → dist/ (Go, cmd/build-site; a few seconds)
-make build-legacy # The old bash generator (scripts/build-site.sh), kept one release for comparison (~1 h)
 make test         # go vet + unit tests of the generator
 make deploy       # Trigger the CI deploy workflow (builds from origin/main — push first!)
 make import-skins # (authoring, local only) Re-encode Kiran skin galleries → apps/kirian/skins/

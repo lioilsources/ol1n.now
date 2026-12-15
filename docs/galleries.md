@@ -206,4 +206,4 @@ the eagle an owl, ko the owl a lion, vi the penguin an ostrich; pl/uk are empty 
 it exists for two decks). It sits outside `decks/` because `import-decks.sh` wipes
 that folder; the import warns about any sampled card that has no row in it, so a
 re-import that picks new cards tells you what to translate. A new language is a new
-column plus `assets/img/flag-<lang>.svg` and a `lang_name` entry in `i18n.sh`.
+column plus `assets/img/flag-<lang>.svg` and a `langNames` entry in `cmd/build-site/i18n.go`.

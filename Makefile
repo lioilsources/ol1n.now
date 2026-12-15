@@ -8,7 +8,7 @@ PORT ?= 8099
 
 .DEFAULT_GOAL := help
 
-.PHONY: help build build-legacy test fetch screenshots import-skins import-visuals import-fleets import-decks wireframes og store-icons all deploy serve clean
+.PHONY: help build test fetch screenshots import-skins import-visuals import-fleets import-decks wireframes og store-icons all deploy serve clean
 
 help: ## Show this help
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | \
@@ -16,9 +16,6 @@ help: ## Show this help
 
 build: ## Generate the static site into dist/ (Go, cmd/build-site; a few seconds)
 	@go run ./cmd/build-site
-
-build-legacy: ## Old bash generator, kept one release to compare output with `make build` (~1 h)
-	@$(SCRIPTS)/build-site.sh
 
 test: ## go vet + unit tests of the Go generator
 	@go vet ./... && go test ./...
