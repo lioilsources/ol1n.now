@@ -19,20 +19,32 @@ z auta, bereš zakázky na dispečinku a postupně si nabíráš partu.
 ### Skutečná čtvrť
 
 Město je postavené z mapových dat OpenStreetMap: Hanspaulka, osada Baba
-s funkcionalistickými vilami, Podbaba a břeh Vltavy s přívozem. Ulice,
-domy i parky odpovídají skutečnosti, jen jsou v noci a o něco divočejší.
+s funkcionalistickými vilami, Podbaba, Dejvice a břeh Vltavy s přívozem.
+Ulice, domy i parky odpovídají skutečnosti, místa ve hře a lidé v nich jsou
+smyšlení.
 
 ### Auta, lodě a přívoz
 
 Do zaparkovaného auta nasedneš a jedeš: malé auto, sedan, taxík, dodávka,
-autobus, náklaďáky i tank. Kamera se při rychlé jízdě oddálí a dívá se
-dopředu. Na Vltavě jsou u mol lodě, mezi Podbabou a Podhořím jezdí přívoz
-a z břehu se dá na palubu skočit.
+autobus, náklaďáky i tank. Ulicemi jezdí doprava, po chodnících chodí lidé.
+Na Vltavě jsou u mol lodě a mezi Podbabou a Podhořím jezdí přívoz.
+
+### Zakázky a místa
+
+Na dispečinku si vybereš taxi, rozvoz, ochranu, sabotáž nebo práci na
+objednávku. Vydělané peníze utratíš v bistru, v dílně, na pumpě nebo ve
+zbrojnici a v baru si najmeš partu.
+
+### Boj
+
+Pistole, samopal, granáty, raketomet, plamenomet a miny, z auta kulomet,
+z tanku kanón. Auta se poškozují po zónách až do hořícího vraku. Na některé
+ploché střechy vedou schody a shora je vidět i střílet na ulici.
 
 ### Stav
 
-Alfa verze pro Android ke stažení níže. Hotová je mapa, chůze, auta, lodě
-a přívoz; zakázky, parta a živé město přijdou v dalších krocích. V obchodech
-zatím není. Bez reklam a bez sledování.
+Alfa verze pro Android ke stažení níže, iOS zatím jen pro testery. Hra má
+zvuk a vibrace a ukládá se sama. V obchodech zatím není. Bez reklam, bez
+sledování a bez připojení k internetu.
 
 Mapová data © přispěvatelé OpenStreetMap.
