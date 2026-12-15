@@ -11,6 +11,7 @@ deck.animals-reptiles	Reptile și amfibieni
 deck.animals-sea	Animale marine
 deck.animals-wild	Animale sălbatice
 deck.body-parts	Părțile corpului
+deck.dinosaurs	Dinozauri
 deck.emotions	Emoții
 deck.food-fruits	Fructe
 deck.food-vegetables	Legume
@@ -23,3 +24,5 @@ style.pastel	Pastel
 style.pastel.desc	Pastel uscat pe hârtie tonată
 style.watercolor	Acuarelă
 style.watercolor.desc	Laviuri care se întind, hârtie care se vede prin culoare
+style.linocut	Linogravură
+style.linocut.desc	Forme puternice sculptate și tipărite în câteva culori

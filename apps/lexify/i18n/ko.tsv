@@ -11,6 +11,7 @@ deck.animals-reptiles	파충류와 양서류
 deck.animals-sea	바다 동물
 deck.animals-wild	야생 동물
 deck.body-parts	신체 부위
+deck.dinosaurs	공룡
 deck.emotions	감정
 deck.food-fruits	과일
 deck.food-vegetables	채소
@@ -23,3 +24,5 @@ style.pastel	파스텔
 style.pastel.desc	색지에 그린 건식 파스텔
 style.watercolor	수채화
 style.watercolor.desc	번지는 물감, 비치는 종이
+style.linocut	리노컷
+style.linocut.desc	대담하게 새긴 형태를 몇 가지 색으로 찍어 낸 판화

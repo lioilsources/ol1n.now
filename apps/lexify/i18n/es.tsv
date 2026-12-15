@@ -11,6 +11,7 @@ deck.animals-reptiles	Reptiles y anfibios
 deck.animals-sea	Animales marinos
 deck.animals-wild	Animales salvajes
 deck.body-parts	Partes del cuerpo
+deck.dinosaurs	Dinosaurios
 deck.emotions	Emociones
 deck.food-fruits	Frutas
 deck.food-vegetables	Verduras
@@ -23,3 +24,5 @@ style.pastel	Pastel
 style.pastel.desc	Pastel seco sobre papel tintado
 style.watercolor	Acuarela
 style.watercolor.desc	Aguadas que se expanden, papel que se transparenta
+style.linocut	Linograbado
+style.linocut.desc	Formas rotundas talladas e impresas en pocos colores

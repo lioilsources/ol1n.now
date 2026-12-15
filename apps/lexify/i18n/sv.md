@@ -25,6 +25,13 @@ kortlek låses upp för alla språkpar och stilar, utan prenumeration.
 Varje illustrerad kortlek finns i två bildstilar: foton och en tecknad stil
 (pensel och tusch, pastell eller akvarell). Du kan byta när du vill.
 
+### Nytt: Dinosaurier
+
+Den nya betalda kortleken **Dinosaurier** bjuder på 30 dinosaurier och
+förhistoriska reptiler: T. rex, Triceratops, Stegosaurus och fler. Bilderna finns
+i två stilar, realistiska foton och linoleumsnitt, och korten på 30 språk. Du
+köper den direkt i appen.
+
 ### Offline, utan konto, utan reklam
 
 En kortleks bilder laddas ner en gång, sedan körs allt på enheten. Inget

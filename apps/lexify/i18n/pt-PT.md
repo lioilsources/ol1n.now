@@ -28,6 +28,13 @@ Cada baralho ilustrado tem dois estilos de imagem: fotografia e um estilo
 desenhado (pincel e tinta-da-china, pastel ou aguarela). Podes mudar quando
 quiseres.
 
+### Novidade: Dinossauros
+
+O novo baralho pago **Dinossauros** traz 30 dinossauros e répteis
+pré-históricos: T. rex, tricerátops, estegossauro e outros. As imagens têm dois
+estilos, fotografia realista e linogravura, e os cartões estão em 30 línguas.
+Compras diretamente na app.
+
 ### Offline, sem conta, sem anúncios
 
 As imagens de um baralho são descarregadas uma vez e depois tudo corre no

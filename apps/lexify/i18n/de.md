@@ -30,6 +30,13 @@ Jedes illustrierte Deck gibt es in zwei Bildstilen: Fotos und ein
 gezeichneter Stil (Pinsel und Tusche, Pastell oder Aquarell). Umschalten
 kannst du jederzeit.
 
+### Neu: Dinosaurier
+
+Das neue kostenpflichtige Deck **Dinosaurier** bringt 30 Dinosaurier und
+Urzeitreptilien: T. rex, Triceratops, Stegosaurus und mehr. Die Bilder gibt es
+in zwei Stilen, realistisches Foto und Linolschnitt, die Karten in 30 Sprachen.
+Du kaufst es direkt in der App.
+
 ### Offline, ohne Konto, ohne Werbung
 
 Die Bilder eines Decks werden einmal heruntergeladen, danach läuft alles auf

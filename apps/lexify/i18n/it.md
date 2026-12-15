@@ -27,6 +27,13 @@ per tutte le coppie di lingue e tutti gli stili, senza abbonamento.
 Ogni mazzo illustrato ha due stili di immagine: foto e uno stile disegnato
 (pennello e inchiostro, pastello o acquerello). Puoi cambiarlo quando vuoi.
 
+### Novità: Dinosauri
+
+Il nuovo mazzo a pagamento **Dinosauri** porta 30 dinosauri e rettili
+preistorici: T. rex, triceratopo, stegosauro e altri ancora. Le immagini sono in
+due stili, foto realistica e linoleografia, e le carte in 30 lingue. Lo compri
+direttamente nell'app.
+
 ### Offline, senza account, senza pubblicità
 
 Le immagini di un mazzo si scaricano una volta, poi tutto gira sul

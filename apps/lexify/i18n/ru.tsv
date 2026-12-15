@@ -11,6 +11,7 @@ deck.animals-reptiles	Рептилии и амфибии
 deck.animals-sea	Морские животные
 deck.animals-wild	Дикие животные
 deck.body-parts	Части тела
+deck.dinosaurs	Динозавры
 deck.emotions	Эмоции
 deck.food-fruits	Фрукты
 deck.food-vegetables	Овощи
@@ -23,3 +24,5 @@ style.pastel	Пастель
 style.pastel.desc	Сухая пастель на тонированной бумаге
 style.watercolor	Акварель
 style.watercolor.desc	Растекающиеся лессировки, просвечивающая бумага
+style.linocut	Линогравюра
+style.linocut.desc	Чёткие вырезанные формы, отпечатанные в нескольких цветах

@@ -28,6 +28,12 @@ Każda ilustrowana talia ma dwa style obrazków: zdjęcia i jeden styl
 rysowany (pędzel i tusz, pastel albo akwarela). Przełączyć możesz w każdej
 chwili.
 
+### Nowość: Dinozaury
+
+Nowa płatna talia **Dinozaury** to 30 dinozaurów i prehistorycznych gadów:
+T. rex, triceratops, stegozaur i inne. Obrazki są w dwóch stylach, realistyczne
+zdjęcie i linoryt, a karty w 30 językach. Kupisz ją bezpośrednio w aplikacji.
+
 ### Offline, bez konta, bez reklam
 
 Obrazki talii pobierają się raz, potem wszystko działa na urządzeniu. Bez

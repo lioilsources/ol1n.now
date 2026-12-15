@@ -11,6 +11,7 @@ deck.animals-reptiles	Plazy a obojživelníky
 deck.animals-sea	Morské živočíchy
 deck.animals-wild	Divé zvieratá
 deck.body-parts	Časti tela
+deck.dinosaurs	Dinosaury
 deck.emotions	Emócie
 deck.food-fruits	Ovocie
 deck.food-vegetables	Zelenina
@@ -23,3 +24,5 @@ style.pastel	Pastel
 style.pastel.desc	Suchý pastel na tónovanom papieri
 style.watercolor	Akvarel
 style.watercolor.desc	Rozpité lazúry, presvitajúci papier
+style.linocut	Linoryt
+style.linocut.desc	Výrazné vyrezávané tvary tlačené v niekoľkých farbách

@@ -27,6 +27,13 @@ sloge, brez naročnine.
 Vsak ilustrirani paket ima dva sloga slik: fotografije in en risani slog
 (čopič in tuš, pastel ali akvarel). Preklopiš lahko kadar koli.
 
+### Novo: Dinozavri
+
+Novi plačljivi paket **Dinozavri** prinaša 30 dinozavrov in prazgodovinskih
+plazilcev: T. rex, triceratops, stegozaver in drugi. Slike so v dveh slogih,
+realistična fotografija in linorez, kartice pa v 30 jezikih. Kupiš ga
+neposredno v aplikaciji.
+
 ### Brez povezave, brez računa, brez oglasov
 
 Slike paketa se prenesejo enkrat, nato vse teče v napravi. Brez računa, brez

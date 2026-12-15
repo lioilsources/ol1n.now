@@ -11,6 +11,7 @@ deck.animals-reptiles	ഉരഗങ്ങളും ഉഭയജീവികളു
 deck.animals-sea	കടൽ ജീവികൾ
 deck.animals-wild	വന്യമൃഗങ്ങൾ
 deck.body-parts	ശരീരഭാഗങ്ങൾ
+deck.dinosaurs	ദിനോസറുകൾ
 deck.emotions	വികാരങ്ങൾ
 deck.food-fruits	പഴങ്ങൾ
 deck.food-vegetables	പച്ചക്കറികൾ
@@ -23,3 +24,5 @@ style.pastel	പാസ്റ്റൽ
 style.pastel.desc	നിറമുള്ള കടലാസിൽ ഉണങ്ങിയ പാസ്റ്റൽ
 style.watercolor	ജലച്ചായം
 style.watercolor.desc	പടരുന്ന നിറപ്പാളികൾ, ഉള്ളിലൂടെ കാണുന്ന കടലാസ്
+style.linocut	ലിനോകട്ട്
+style.linocut.desc	കൊത്തിയെടുത്ത കരുത്തുള്ള രൂപങ്ങൾ, ചില നിറങ്ങളിൽ അച്ചടിച്ചത്

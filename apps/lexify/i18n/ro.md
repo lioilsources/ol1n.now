@@ -28,6 +28,13 @@ abonament.
 Fiecare pachet ilustrat are două stiluri de imagine: fotografii și un stil
 desenat (pensulă și tuș, pastel sau acuarelă). Poți schimba oricând.
 
+### Nou: Dinozauri
+
+Noul pachet cu plată **Dinozauri** aduce 30 de dinozauri și reptile
+preistorice: T. rex, triceratops, stegozaur și altele. Imaginile sunt în două
+stiluri, fotografie realistă și linogravură, iar cartonașele în 30 de limbi.
+Îl cumperi direct din aplicație.
+
 ### Offline, fără cont, fără reclame
 
 Imaginile unui pachet se descarcă o singură dată, apoi totul rulează pe

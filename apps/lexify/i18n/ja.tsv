@@ -11,6 +11,7 @@ deck.animals-reptiles	爬虫類と両生類
 deck.animals-sea	海の生き物
 deck.animals-wild	野生動物
 deck.body-parts	体の部位
+deck.dinosaurs	恐竜
 deck.emotions	感情
 deck.food-fruits	果物
 deck.food-vegetables	野菜
@@ -23,3 +24,5 @@ style.pastel	パステル
 style.pastel.desc	色付きの紙に描いたソフトパステル
 style.watercolor	水彩
 style.watercolor.desc	にじむ淡彩、透ける紙
+style.linocut	リノカット
+style.linocut.desc	彫り出した力強い形を数色で刷った版画

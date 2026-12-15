@@ -25,6 +25,13 @@ låses opp for alle språkpar og stiler, uten abonnement.
 Hver illustrert kortstokk finnes i to bildestiler: foto og én tegnet stil
 (pensel og tusj, pastell eller akvarell). Du kan bytte når som helst.
 
+### Nyhet: Dinosaurer
+
+Den nye betalte kortstokken **Dinosaurer** har 30 dinosaurer og forhistoriske
+krypdyr: T. rex, Triceratops, Stegosaurus og flere. Bildene finnes i to stiler,
+realistiske foto og linoleumssnitt, og kortene er på 30 språk. Du kjøper den
+rett i appen.
+
 ### Offline, uten konto, uten reklame
 
 Bildene i en kortstokk lastes ned én gang, deretter kjører alt på enheten.

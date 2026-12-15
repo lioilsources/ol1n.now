@@ -11,6 +11,7 @@ deck.animals-reptiles	Bò sát và lưỡng cư
 deck.animals-sea	Động vật biển
 deck.animals-wild	Động vật hoang dã
 deck.body-parts	Bộ phận cơ thể
+deck.dinosaurs	Khủng long
 deck.emotions	Cảm xúc
 deck.food-fruits	Trái cây
 deck.food-vegetables	Rau củ
@@ -23,3 +24,5 @@ style.pastel	Phấn màu
 style.pastel.desc	Phấn khô trên giấy màu
 style.watercolor	Màu nước
 style.watercolor.desc	Lớp màu loang, giấy ẩn hiện bên dưới
+style.linocut	Tranh khắc lino
+style.linocut.desc	Hình khối khắc đậm nét, in bằng vài màu

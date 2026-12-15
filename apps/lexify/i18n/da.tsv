@@ -11,6 +11,7 @@ deck.animals-reptiles	Krybdyr og padder
 deck.animals-sea	Havdyr
 deck.animals-wild	Vilde dyr
 deck.body-parts	Kropsdele
+deck.dinosaurs	Dinosaurer
 deck.emotions	Følelser
 deck.food-fruits	Frugt
 deck.food-vegetables	Grøntsager
@@ -23,3 +24,5 @@ style.pastel	Pastel
 style.pastel.desc	Tør pastel på tonet papir
 style.watercolor	Akvarel
 style.watercolor.desc	Flydende laseringer, papiret skinner igennem
+style.linocut	Linoleumssnit
+style.linocut.desc	Kraftige udskårne former trykt i få farver

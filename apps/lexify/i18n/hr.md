@@ -27,6 +27,12 @@ stilove, bez pretplate.
 Svaki ilustrirani špil ima dva stila slika: fotografije i jedan crtani stil
 (kist i tuš, pastel ili akvarel). Prebaciti možeš bilo kada.
 
+### Novo: Dinosauri
+
+Novi plaćeni špil **Dinosauri** donosi 30 dinosaura i pretpovijesnih gmazova:
+T. rex, triceratops, stegosaurus i drugi. Slike su u dva stila, realistična
+fotografija i linorez, a kartice na 30 jezika. Kupuješ ga izravno u aplikaciji.
+
 ### Bez interneta, bez računa, bez oglasa
 
 Slike špila preuzimaju se jednom, a zatim sve radi na uređaju. Bez računa,

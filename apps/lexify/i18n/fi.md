@@ -27,6 +27,13 @@ Jokaisessa kuvitetussa pakassa on kaksi kuvatyyliä: valokuvat ja yksi
 piirretty tyyli (sivellin ja tussi, pastelli tai vesiväri). Voit vaihtaa
 milloin tahansa.
 
+### Uutta: Dinosaurukset
+
+Uusi maksullinen pakka **Dinosaurukset** tuo 30 dinosaurusta ja esihistoriallista
+matelijaa: T. rex, Triceratops, Stegosaurus ja muita. Kuvat ovat kahdessa
+tyylissä, realistisina valokuvina ja linoleikkauksina, ja kortit 30 kielellä.
+Ostat sen suoraan sovelluksessa.
+
 ### Offline, ilman tiliä ja mainoksia
 
 Pakan kuvat ladataan kerran, sen jälkeen kaikki toimii laitteessa. Ei tiliä,

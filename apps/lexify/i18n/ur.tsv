@@ -11,6 +11,7 @@ deck.animals-reptiles	رینگنے والے اور جل تھلیے جانور
 deck.animals-sea	سمندری جانور
 deck.animals-wild	جنگلی جانور
 deck.body-parts	جسم کے حصے
+deck.dinosaurs	ڈائنوسار
 deck.emotions	جذبات
 deck.food-fruits	پھل
 deck.food-vegetables	سبزیاں
@@ -23,3 +24,5 @@ style.pastel	پیسٹل
 style.pastel.desc	رنگین کاغذ پر خشک پیسٹل
 style.watercolor	واٹر کلر
 style.watercolor.desc	پھیلتے ہوئے رنگ، جھلکتا ہوا کاغذ
+style.linocut	لینوکٹ
+style.linocut.desc	کندہ کی ہوئی نمایاں شکلیں، چند رنگوں میں چھپی

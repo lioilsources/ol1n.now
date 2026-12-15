@@ -11,6 +11,7 @@ deck.animals-reptiles	Reptielen en amfibieën
 deck.animals-sea	Zeedieren
 deck.animals-wild	Wilde dieren
 deck.body-parts	Lichaamsdelen
+deck.dinosaurs	Dinosaurussen
 deck.emotions	Emoties
 deck.food-fruits	Fruit
 deck.food-vegetables	Groenten
@@ -23,3 +24,5 @@ style.pastel	Pastel
 style.pastel.desc	Droog pastel op getint papier
 style.watercolor	Aquarel
 style.watercolor.desc	Uitvloeiende wassingen, doorschijnend papier
+style.linocut	Linosnede
+style.linocut.desc	Krachtige gesneden vormen, gedrukt in een paar kleuren

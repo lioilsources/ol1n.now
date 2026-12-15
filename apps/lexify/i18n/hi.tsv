@@ -11,6 +11,7 @@ deck.animals-reptiles	सरीसृप और उभयचर
 deck.animals-sea	समुद्री जीव
 deck.animals-wild	जंगली जानवर
 deck.body-parts	शरीर के अंग
+deck.dinosaurs	डायनासोर
 deck.emotions	भावनाएँ
 deck.food-fruits	फल
 deck.food-vegetables	सब्ज़ियाँ
@@ -23,3 +24,5 @@ style.pastel	पेस्टल
 style.pastel.desc	रंगीन कागज़ पर सूखा पेस्टल
 style.watercolor	वॉटरकलर
 style.watercolor.desc	फैलती परतें, झलकता कागज़
+style.linocut	लिनोकट
+style.linocut.desc	उकेरी गई गाढ़ी आकृतियाँ, कुछ रंगों में छपी

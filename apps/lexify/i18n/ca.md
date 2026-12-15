@@ -27,6 +27,13 @@ Cada baralla il·lustrada té dos estils d'imatge: fotografia i un estil
 dibuixat (pinzell i tinta, pastel o aquarel·la). Pots canviar-lo quan
 vulguis.
 
+### Novetat: Dinosaures
+
+La nova baralla de pagament **Dinosaures** porta 30 dinosaures i rèptils
+prehistòrics: T. rex, Triceratops, Stegosaurus i més. Les imatges tenen dos
+estils, fotografia realista i linogravat, i les targetes són en 30 llengües.
+La compres directament a l'app.
+
 ### Sense connexió, sense compte, sense anuncis
 
 Les imatges d'una baralla es baixen una vegada i després tot funciona al

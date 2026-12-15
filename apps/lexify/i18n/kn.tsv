@@ -11,6 +11,7 @@ deck.animals-reptiles	ಸರೀಸೃಪಗಳು ಮತ್ತು ಉಭಯಚ�
 deck.animals-sea	ಸಮುದ್ರ ಜೀವಿಗಳು
 deck.animals-wild	ಕಾಡು ಪ್ರಾಣಿಗಳು
 deck.body-parts	ದೇಹದ ಭಾಗಗಳು
+deck.dinosaurs	ಡೈನೋಸಾರ್‌ಗಳು
 deck.emotions	ಭಾವನೆಗಳು
 deck.food-fruits	ಹಣ್ಣುಗಳು
 deck.food-vegetables	ತರಕಾರಿಗಳು
@@ -23,3 +24,5 @@ style.pastel	ಪ್ಯಾಸ್ಟೆಲ್
 style.pastel.desc	ಬಣ್ಣದ ಕಾಗದದ ಮೇಲೆ ಒಣ ಪ್ಯಾಸ್ಟೆಲ್
 style.watercolor	ಜಲವರ್ಣ
 style.watercolor.desc	ಹರಡುವ ಬಣ್ಣದ ಪದರಗಳು, ಒಳಗಿನಿಂದ ಕಾಣುವ ಕಾಗದ
+style.linocut	ಲಿನೋಕಟ್
+style.linocut.desc	ಕೆತ್ತಿದ ದಿಟ್ಟ ಆಕಾರಗಳು, ಕೆಲವೇ ಬಣ್ಣಗಳಲ್ಲಿ ಮುದ್ರಿತ

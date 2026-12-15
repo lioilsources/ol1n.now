@@ -26,6 +26,13 @@ for alle sprogpar og stilarter, uden abonnement.
 Hver illustreret bunke findes i to billedstilarter: fotos og én tegnet stil
 (pensel og tusch, pastel eller akvarel). Du kan skifte når som helst.
 
+### Nyhed: Dinosaurer
+
+Den nye betalte bunke **Dinosaurer** byder på 30 dinosaurer og forhistoriske
+krybdyr: T. rex, Triceratops, Stegosaurus og flere. Billederne findes i to
+stilarter, realistiske fotos og linoleumssnit, og kortene er på 30 sprog. Du
+køber den direkte i appen.
+
 ### Offline, uden konto, uden reklamer
 
 Billederne i en bunke hentes én gang, derefter kører alt på enheden. Ingen

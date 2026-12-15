@@ -11,6 +11,7 @@ deck.animals-reptiles	Ερπετά και αμφίβια
 deck.animals-sea	Θαλάσσια ζώα
 deck.animals-wild	Άγρια ζώα
 deck.body-parts	Μέρη του σώματος
+deck.dinosaurs	Δεινόσαυροι
 deck.emotions	Συναισθήματα
 deck.food-fruits	Φρούτα
 deck.food-vegetables	Λαχανικά
@@ -23,3 +24,5 @@ style.pastel	Παστέλ
 style.pastel.desc	Ξηρό παστέλ σε χρωματιστό χαρτί
 style.watercolor	Ακουαρέλα
 style.watercolor.desc	Απλωμένες διάφανες πινελιές, χαρτί που διακρίνεται από κάτω
+style.linocut	Λινόλεουμ χαρακτική
+style.linocut.desc	Έντονα σκαλιστά σχήματα τυπωμένα σε λίγα χρώματα

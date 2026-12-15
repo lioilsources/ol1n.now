@@ -11,6 +11,7 @@ deck.animals-reptiles	Rèptils i amfibis
 deck.animals-sea	Animals marins
 deck.animals-wild	Animals salvatges
 deck.body-parts	Parts del cos
+deck.dinosaurs	Dinosaures
 deck.emotions	Emocions
 deck.food-fruits	Fruita
 deck.food-vegetables	Verdura
@@ -23,3 +24,5 @@ style.pastel	Pastel
 style.pastel.desc	Pastel sec sobre paper tintat
 style.watercolor	Aquarel·la
 style.watercolor.desc	Aiguades que s'escampen, paper que es transparenta
+style.linocut	Linogravat
+style.linocut.desc	Formes contundents tallades i estampades en pocs colors

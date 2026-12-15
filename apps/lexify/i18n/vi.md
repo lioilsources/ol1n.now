@@ -29,6 +29,13 @@ Mỗi bộ thẻ minh họa có hai phong cách hình: ảnh chụp và một ph
 tay (bút lông và mực, phấn màu hoặc màu nước). Bạn có thể đổi bất cứ lúc
 nào.
 
+### Mới: Khủng long
+
+Bộ thẻ trả phí mới **Khủng long** mang đến 30 loài khủng long và bò sát thời tiền
+sử: T. rex, Triceratops, Stegosaurus và nhiều loài khác. Hình có hai phong cách,
+ảnh chụp chân thực và tranh khắc lino, còn thẻ có ở 30 ngôn ngữ. Bạn mua ngay
+trong ứng dụng.
+
 ### Ngoại tuyến, không tài khoản, không quảng cáo
 
 Hình ảnh của bộ thẻ chỉ tải về một lần, sau đó mọi thứ chạy trên thiết bị.

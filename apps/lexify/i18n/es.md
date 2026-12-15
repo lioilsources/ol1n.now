@@ -28,6 +28,13 @@ Cada baraja ilustrada tiene dos estilos de imagen: fotografía y un estilo
 dibujado (pincel y tinta, pastel o acuarela). Puedes cambiarlo cuando
 quieras.
 
+### Novedad: Dinosaurios
+
+La nueva baraja de pago **Dinosaurios** trae 30 dinosaurios y reptiles
+prehistóricos: T. rex, Triceratops, Stegosaurus y más. Las imágenes vienen en
+dos estilos, fotografía realista y linograbado, y las tarjetas están en 30
+idiomas. La compras directamente en la app.
+
 ### Sin conexión, sin cuenta, sin anuncios
 
 Las imágenes de una baraja se descargan una vez y luego todo funciona en el

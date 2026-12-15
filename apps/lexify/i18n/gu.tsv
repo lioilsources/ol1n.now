@@ -11,6 +11,7 @@ deck.animals-reptiles	સરીસૃપ અને ઉભયજીવી
 deck.animals-sea	દરિયાઈ પ્રાણીઓ
 deck.animals-wild	જંગલી પ્રાણીઓ
 deck.body-parts	શરીરના અંગો
+deck.dinosaurs	ડાયનાસોર
 deck.emotions	લાગણીઓ
 deck.food-fruits	ફળો
 deck.food-vegetables	શાકભાજી
@@ -23,3 +24,5 @@ style.pastel	પેસ્ટલ
 style.pastel.desc	રંગીન કાગળ પર સૂકો પેસ્ટલ
 style.watercolor	જળરંગ
 style.watercolor.desc	ફેલાતા રંગોના પડ, અંદરથી દેખાતો કાગળ
+style.linocut	લિનોકટ
+style.linocut.desc	કોતરેલા સ્પષ્ટ આકાર, થોડા રંગોમાં છાપેલા

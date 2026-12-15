@@ -11,6 +11,7 @@ deck.animals-reptiles	爬蟲類和兩棲類
 deck.animals-sea	海洋動物
 deck.animals-wild	野生動物
 deck.body-parts	身體部位
+deck.dinosaurs	恐龍
 deck.emotions	情緒
 deck.food-fruits	水果
 deck.food-vegetables	蔬菜
@@ -23,3 +24,5 @@ style.pastel	粉彩
 style.pastel.desc	有色紙上的乾粉彩
 style.watercolor	水彩
 style.watercolor.desc	暈染的水彩層次，透出紙面
+style.linocut	麻膠版畫
+style.linocut.desc	刻出的鮮明造型，以幾種顏色印製

@@ -27,6 +27,13 @@ no subscription.
 Every illustrated deck comes in two picture styles: photos and one drawn
 style (brush and ink, pastel or watercolour). You can switch at any time.
 
+### New: Dinosaurs
+
+The new paid deck **Dinosaurs** brings 30 dinosaurs and prehistoric reptiles:
+T. rex, Triceratops, Stegosaurus and more. The pictures come in two styles,
+realistic photos and linocut, and the cards are in 30 languages. You buy it
+right in the app.
+
 ### Offline, no account, no ads
 
 A deck's pictures download once, then everything runs on your device. No

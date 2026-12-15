@@ -27,6 +27,13 @@ semua pasangan bahasa dan gaya, tanpa langganan.
 Setiap dek bergambar ada dua gaya gambar: foto dan satu gaya lukisan (berus
 dan dakwat, pastel atau cat air). Anda boleh menukarnya bila-bila masa.
 
+### Baharu: Dinosaur
+
+Dek berbayar baharu **Dinosaur** membawakan 30 dinosaur dan reptilia prasejarah:
+T. rex, Triceratops, Stegosaurus dan banyak lagi. Gambarnya dalam dua gaya,
+foto realistik dan cetakan lino, dan kadnya dalam 30 bahasa. Anda boleh
+membelinya terus dalam aplikasi.
+
 ### Luar talian, tanpa akaun, tanpa iklan
 
 Gambar dek dimuat turun sekali, kemudian semuanya berjalan dalam peranti.

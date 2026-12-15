@@ -28,6 +28,13 @@ Her resimli destenin iki görsel stili vardır: fotoğraf ve bir çizim stili
 (fırça ve mürekkep, pastel ya da suluboya). İstediğin zaman geçiş
 yapabilirsin.
 
+### Yeni: Dinozorlar
+
+Yeni ücretli **Dinozorlar** destesi 30 dinozor ve tarih öncesi sürüngen
+getiriyor: T. rex, Triceratops, Stegosaurus ve daha fazlası. Görseller iki
+stilde, gerçekçi fotoğraf ve linol baskı, kartlar ise 30 dilde. Desteyi doğrudan
+uygulamadan satın alırsın.
+
 ### Çevrimdışı, hesapsız, reklamsız
 
 Bir destenin resimleri bir kez indirilir, sonra her şey cihazda çalışır.

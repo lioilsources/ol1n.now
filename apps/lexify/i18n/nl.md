@@ -27,6 +27,13 @@ alle taalparen en stijlen, zonder abonnement.
 Elk geïllustreerd pakket heeft twee beeldstijlen: foto's en één getekende
 stijl (penseel en inkt, pastel of aquarel). Wisselen kan altijd.
 
+### Nieuw: Dinosaurussen
+
+Het nieuwe betaalde pakket **Dinosaurussen** brengt 30 dinosaurussen en
+prehistorische reptielen: T. rex, Triceratops, Stegosaurus en meer. De
+afbeeldingen zijn er in twee stijlen, realistische foto en linosnede, en de
+kaartjes in 30 talen. Je koopt het direct in de app.
+
 ### Offline, zonder account, zonder advertenties
 
 De afbeeldingen van een pakket worden één keer gedownload, daarna draait

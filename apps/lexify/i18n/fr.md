@@ -30,6 +30,13 @@ Chaque paquet illustré existe en deux styles d'image : photo et un style
 dessiné (pinceau et encre, pastel ou aquarelle). Tu peux changer à tout
 moment.
 
+### Nouveau : Dinosaures
+
+Le nouveau paquet payant **Dinosaures** réunit 30 dinosaures et reptiles
+préhistoriques : T. rex, tricératops, stégosaure et bien d'autres. Les images
+existent en deux styles, photo réaliste et linogravure, et les cartes en 30
+langues. Tu l'achètes directement dans l'app.
+
 ### Hors ligne, sans compte, sans pub
 
 Les images d'un paquet se téléchargent une fois, puis tout tourne sur

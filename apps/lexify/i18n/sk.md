@@ -27,6 +27,13 @@ a štýly, bez predplatného.
 Každý ilustrovaný balíček má dva štýly obrázkov: fotografie a jeden kreslený
 (štetec a tuš, pastel alebo akvarel). Prepnúť sa dá kedykoľvek.
 
+### Novinka: Dinosaury
+
+Nový platený balíček **Dinosaury** prináša 30 dinosaurov a praveké plazy:
+T. rex, triceratops, stegosaurus a ďalšie. Obrázky sú v dvoch štýloch,
+realistická fotografia a linoryt, a kartičky v 30 jazykoch. Kúpiš ho priamo v
+appke.
+
 ### Offline, bez účtu, bez reklám
 
 Obrázky balíčka sa stiahnu raz, potom všetko beží v zariadení. Žiadny účet,

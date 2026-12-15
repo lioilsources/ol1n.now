@@ -27,6 +27,13 @@ megvett pakli minden nyelvpárhoz és stílushoz feloldódik, előfizetés nélk
 Minden illusztrált pakli két képstílusban érhető el: fotó és egy rajzolt
 stílus (ecset és tus, pasztell vagy akvarell). Bármikor átválthatsz.
 
+### Újdonság: Dinoszauruszok
+
+Az új fizetős **Dinoszauruszok** pakli 30 dinoszauruszt és őskori hüllőt hoz:
+T. rex, Triceratops, Stegosaurus és még sok más. A képek két stílusban
+készültek, valósághű fotó és linómetszet, a kártyák pedig 30 nyelven érhetők
+el. Közvetlenül az appban veheted meg.
+
 ### Offline, fiók és reklám nélkül
 
 A pakli képei egyszer töltődnek le, utána minden az eszközön fut. Nincs
