@@ -20,7 +20,7 @@
 #
 # Each app is one function at the bottom: where its artwork lives, how it is
 # bucketed, and what the categories are called. `grid` in cats.tsv is how the
-# page lays a category out (see visuals_page_html in build-site.sh):
+# page lays a category out (see visualsPage in cmd/build-site):
 #   pixel     hard-edged sprites, small tiles, never smoothed
 #   small     smooth artwork at the pixel grid's tile size, for long catalogues
 #   art       illustrations and cut-out stickers, larger tiles
@@ -396,7 +396,7 @@ import_handwrittenstickers() {
 # tight suit that the kids "sensitive" check exists to reject) and the IP-Adapter
 # runs (broken images, a measurement, not art).
 # stripy/<story>.webp are written but NOT listed in assets.tsv: the gamebook and
-# strips subpages read them by path (build-site.sh copies the whole folder).
+# strips subpages read them by path (the site generator copies the whole folder).
 import_webtoon() {
   command -v jq >/dev/null 2>&1 || { echo "error: jq not found" >&2; exit 1; }
   _d="$SRC/out/2026-10-18"; _o="$SRC/out/2026-10-17"

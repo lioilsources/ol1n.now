@@ -160,7 +160,7 @@ cache-busted (`?v=<hash>`); the HTML has a 10-min Cloudflare TTL, so hard-refres
 ## Before deploying: the icon check
 
 **Every app needs `apps/<slug>/icon.png`.** It is easy to miss because nothing
-fails: `build-site.sh:35` falls back to the app's **first letter** in the icon
+fails: the generator (`iconHTML` in `cmd/build-site`) falls back to the app's **first letter** in the icon
 box, so the build is green, the page renders, and the store just quietly shows a
 letter tile next to twelve real icons. Missed on **ugcfactory** (2026-08-23) and
 on apps before it — hence this section.

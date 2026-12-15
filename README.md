@@ -15,7 +15,9 @@ Repo se jmenuje `ol1n.now`, doména je `olin.now`.
    (repos jsou public; obchází to 100 MB/soubor a ~1 GB limit Pages).
 3. **`make screenshots`** vezme raw screenshoty z `apps/<slug>/screenshots/raw/`
    a resizne je na přesné rozměry vyžadované obchody do `dist/screenshots/<slug>/`.
-4. **`make build`** vygeneruje statický web do `dist/`.
+4. **`make build`** vygeneruje statický web do `dist/` (Go program `cmd/build-site`, pár sekund).
+   Původní bashový generátor `scripts/build-site.sh` zůstává jednu verzi jako
+   `make build-legacy` pro porovnání výstupu (běží asi hodinu).
 5. **`make deploy`** spustí workflow „Build & Deploy store“, který `make all` postaví na CI
    z `origin/main` a publikuje přes GitHub Pages (`olin.now` na rootu; `CNAME` soubor v buildu
    drží custom doménu). Nejdřív commit a push; větev `gh-pages` je mrtvá, nepushuj na ni.
@@ -180,7 +182,7 @@ ve hře, který vysype katalog manévrů:
 Dráhy se **vzorkují v Dartu** přes `Maneuver.poseAt`, ne dopočítávají
 v JavaScriptu — galerie má ukazovat to, co engine doopravdy letí, a druhá
 implementace easingu by se rozešla s první při první změně křivky. Gesto (mřížka
-3×3) kreslí `build-site.sh` do SVG, animaci plátna `assets/js/store.js`.
+3×3) kreslí generátor (`cmd/build-site`) do SVG, animaci plátna `assets/js/store.js`.
 
 Bez Dartu import proběhne, jen si nechá už zacommitovaný dump manévrů.
 
@@ -221,7 +223,8 @@ je potřeba přeložit znovu. `make og` vyrobí náhledové obrázky pro sdílen
 
 ## Závislosti
 
-- `bash`, `awk`, `sed` (běžné)
+- Go (verze podle `go.mod`, jen standardní knihovna) pro `make build`
+- `bash`, `awk`, `sed` (běžné; pomocné skripty a `make build-legacy`)
 - `gh` CLI (pro `make fetch` a `make store-icons`)
 - ImageMagick `magick` (pro `make screenshots`, `make import-skins`, `make import-fleets`) — `brew install imagemagick`
   (pro skiny je potřeba WebP delegát: `magick -list format | grep WEBP`)

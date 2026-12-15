@@ -4,7 +4,7 @@
 
 Screenshots on the site are **WebP** (gallery + `full/`, q82): PNG made the Pages
 artifact ~360 MB and deploys timed out. Pages may keep linking a screenshot by
-its raw `.png` name; `build-site.sh` (`webp_links`) points the link at the
+its raw `.png` name; the generator (`webpLinks`) points the link at the
 `.webp` copy.
 
 ## Screenshots from a throwaway web build
