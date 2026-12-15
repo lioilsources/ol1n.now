@@ -12,7 +12,7 @@
 #           apps/kirian/skins/assets.tsv                   (one row per asset)
 #           apps/kirian/skins/<id>/<category>/<name>.{webp,m4a}
 #
-# Categories are baked into the output tree here, so build-site.sh stays dumb
+# Categories are baked into the output tree here, so the site generator stays dumb
 # and only filters manifest rows (same split as resize-screenshots.sh's
 # desktop/mobile).
 #

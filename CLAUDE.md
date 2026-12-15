@@ -3,13 +3,14 @@
 ## Purpose
 Static app store for own apps (Windows/macOS/Linux/mobile) at `olin.now`, on GitHub Pages.
 No backend: download buttons link straight to GitHub release assets. Built from Markdown
-app metadata by a Makefile + bash pipeline.
+app metadata by a Makefile: bash helpers + a Go generator (`cmd/build-site`, stdlib only).
 
 ## Build
 ```bash
 make fetch        # latest GitHub release artifacts per app -> dist/downloads/<slug>.tsv (gh + jq)
 make screenshots  # raw screenshots/videos -> dist/screenshots/<slug>/ (ImageMagick with WebP, ffmpeg)
-make build        # static site -> dist/ (gate: must finish; warns about missing icons)
+make build        # static site -> dist/ via Go, seconds (gate: must finish; warns about missing icons)
+make test         # go vet + unit tests of the generator
 make serve        # build + serve dist/ locally
 make deploy       # trigger the CI deploy workflow (builds origin/main: push first)
 make help         # all targets, incl. authoring-only import-* / store-icons / og
@@ -19,13 +20,14 @@ make help         # all targets, incl. authoring-only import-* / store-icons / o
 - `apps/<slug>/` — `meta.md` (front-matter + description), `icon.png` 512×512, `i18n/`, `screenshots/raw/`, optional galleries
 - `pages/` — hand-written standalone pages (`business.html` = olin.now/business)
 - `templates/` — HTML/CSS templates, `templates/i18n/<lang>.tsv` site chrome (cs is the base)
-- `scripts/` — `build-site.sh`, fetch/import/screenshot helpers, `shoot.mjs` (headless Chrome)
+- `cmd/build-site/` — the site generator (Go); `scripts/build-site.sh` is the old bash one, `make build-legacy`, kept one release
+- `scripts/` — fetch/import/screenshot helpers, `shoot.mjs` (headless Chrome)
 - `assets/`, `static/` — site-wide assets; `static/` is copied to the site root as is
 - `dist/` — built site (git-ignored); `store-screenshots/` — store-size copies, never published
 
 ## Adding a new app
 1. `apps/<slug>/meta.md` with YAML front-matter. The index sorts apps alphabetically by
-   `name` (Czech style, `name_key` in `build-site.sh`); there is no `order` field.
+   `name` (Czech style, `nameKey` in `cmd/build-site`); there is no `order` field.
 2. `apps/<slug>/icon.png` (512×512) — **easy to forget**: without it the build silently
    falls back to the first letter instead of failing.
 3. Screenshots into `apps/<slug>/screenshots/raw/<kind>/<platform>/`.
@@ -43,7 +45,7 @@ Per-app quirks (store links, `artifacts:`, empty `repo:`, `master` branches): `d
   whole anywhere in the repo.
 - `pages/pass*.html`, `assets/css/pass.css`, `static/pass.json` are synced from `lioilsources/Pass`;
   edit them there.
-- `build-site.sh` knows no app by name: galleries are gated on their manifests in `dist/`.
+- The generator knows no app by name: galleries are gated on their manifests in `dist/`.
 - A translated standalone page must keep the source markup:
   `scripts/check-page-translation.py <source> <translation>` after every Czech edit.
 - New chrome key goes into all 45 `templates/i18n/*.tsv` catalogs.

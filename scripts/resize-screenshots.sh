@@ -50,7 +50,7 @@ MAC_APPSTORE="2880x1800"         # Mac App Store
 # Web copies (gallery + full) are WebP: PNG screenshots made the Pages artifact
 # ~360 MB and deploys kept timing out in "syncing_files"; WebP q82 is ~7x
 # smaller with no visible difference. An ImageMagick without the WebP coder
-# keeps the source format, and build-site.sh only rewrites links to .webp
+# keeps the source format, and the site generator only rewrites links to .webp
 # copies that exist.
 if "$MAGICK" -list format 2>/dev/null | grep -Eq '^ *WEBP\*? +WEBP +rw'; then
   WEB_EXT=webp

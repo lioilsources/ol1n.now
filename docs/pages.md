@@ -2,7 +2,7 @@
 
 ## Standalone pages (olin.now/business)
 
-`pages/<name>.html` is a body fragment; `build-site.sh` wraps it in the store's
+`pages/<name>.html` is a body fragment; the generator (`cmd/build-site`) wraps it in the store's
 head/foot and writes `dist/<name>.html`, which GitHub Pages also serves as
 `/<name>`. Leading `<!-- title: -->`, `<!-- description: -->`, `<!-- email-user: -->`
 and `<!-- email-domain: -->` lines are metadata, not content; `__EMAIL__` in the body
@@ -28,7 +28,7 @@ The build also puts a non-breaking space after one-letter Czech prepositions in
 these pages (never in the generated store pages).
 
 Translations are whole files next to the source: `pages/<name>.<lang>.html` for
-`en de fr es it nl pl hu uk pt-BR vi ja ko` (menu order is `PAGE_LANGS` in `build-site.sh`). Czech keeps
+`en de fr es it nl pl hu uk pt-BR vi ja ko` (menu order is `pageLangs` in `cmd/build-site/pages.go`). Czech keeps
 `/business`; every other language is `/business.<lang>` (GitHub Pages serves it with and
 without `.html`, so each page declares its canonical URL without it). The build adds per
 language: `<html lang>`, meta description, canonical, `hreflang` for all versions plus

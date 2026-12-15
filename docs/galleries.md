@@ -32,7 +32,7 @@ Only `kirian` has one today. Source of truth is the game repo `lioilsources/Kira
 Safari/iOS), buckets sprites into categories by filename, and writes the two TSV
 manifests. `make build` only copies the result.
 
-`build-site.sh` gates the whole feature on `dist/skins/<slug>/skins.tsv` existing,
+The generator (`cmd/build-site`) gates the whole feature on `dist/skins/<slug>/skins.tsv` existing,
 so apps without skins render byte-identically to before. It emits a teaser section
 on `<slug>.html` and a full explorer at `<slug>-skins.html` (skin picker + one panel
 per skin, categories: preview, vessels, enemies, boss, asteroids, fx, ui, backgrounds,
@@ -48,7 +48,7 @@ the art lives in that app's checkout, how it is bucketed, the Czech titles — a
 `make build` only copies the result. Gated on `dist/visuals/<slug>/cats.tsv`; emits a
 teaser on `<slug>.html` (the head of the **first** category) and `<slug>-visuals.html`.
 
-Nothing in `build-site.sh` knows an app by name. The layout of a category is the
+Nothing in the generator knows an app by name. The layout of a category is the
 fourth column of `cats.tsv`, and the sentence above the teaser is `visuals:` in the
 app's `meta.md` (`{n}` = number of pieces). Adding a gallery is a function in the
 import script plus that one front-matter line.
@@ -107,7 +107,7 @@ and visuals (flat artwork): ten interchangeable sprite sets over one shared game
 So the per-fleet panels are followed by a section that belongs to no fleet —
 maneuvers, battle sounds and unit themes.
 
-`build-site.sh` gates it on `dist/fleets/<slug>/fleets.tsv`, exactly like skins,
+The generator gates it on `dist/fleets/<slug>/fleets.tsv`, exactly like skins,
 and emits a teaser on `<slug>.html` plus `<slug>-fleets.html`. That subpage
 reuses the skins markup (`.skins`, `.skin-picker`, `.skin-chip[data-skin]`,
 `[data-audio]`), so fleet switching and the single audio channel come from the

@@ -37,7 +37,8 @@ apps/<slug>/
 pages/<name>.html      # Hand-written standalone pages -> dist/<name>.html (business.html = olin.now/business)
 
 assets/                # Site-wide assets (CSS, fonts, icons)
-scripts/               # Makefile helper scripts
+cmd/build-site/        # The site generator (Go, standard library only; go.mod at the root)
+scripts/               # Makefile helper scripts (build-site.sh = the old bash generator, make build-legacy)
 templates/             # HTML/CSS templates for site generation
   i18n/<lang>.tsv      # Site chrome strings, one catalog per language (cs is the base)
 
@@ -55,7 +56,7 @@ CNAME                  # olin.now (included in build for GitHub Pages custom dom
 
 Tooling: `make screenshots` needs **ImageMagick** (`magick`, with WebP); **ffmpeg** is only
 required when `raw/` contains videos (transcodes to web mp4 + generates a poster).
-`make fetch` needs `gh` (authenticated) + `jq`.
+`make fetch` needs `gh` (authenticated) + `jq`. `make build` needs Go (the version in `go.mod`).
 `make import-skins` needs ImageMagick **with a WebP delegate** + ffmpeg + a local
 Kiran checkout (`KIRAN_SRC`, defaults to `../Kiran`); it is never run on CI.
 `make import-fleets` is the same shape for OrbitronTactics (`ORBITRON_SRC`,
@@ -69,7 +70,9 @@ maneuver catalog; without it the committed dump is kept.
 ```bash
 make fetch        # Fetch latest GitHub release artifacts per app → dist/downloads/<slug>.tsv
 make screenshots  # Resize raw screenshots + transcode videos → dist/screenshots/<slug>/
-make build        # Generate static site → dist/
+make build        # Generate static site → dist/ (Go, cmd/build-site; a few seconds)
+make build-legacy # The old bash generator (scripts/build-site.sh), kept one release for comparison (~1 h)
+make test         # go vet + unit tests of the generator
 make deploy       # Trigger the CI deploy workflow (builds from origin/main — push first!)
 make import-skins # (authoring, local only) Re-encode Kiran skin galleries → apps/kirian/skins/
 make import-visuals APP=<slug> # (authoring, local only) Re-encode one app's artwork → apps/<slug>/visuals/

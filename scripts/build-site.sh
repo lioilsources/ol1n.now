@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 # Generate the static store site from apps/*/meta.md into dist/.
+# LEGACY: superseded by the Go generator in cmd/build-site (`make build`), which
+# writes the same bytes. Kept for one release as `make build-legacy` to compare.
 # Pure bash (3.2-compatible) + sed/awk. No external generators.
 set -eu
 
