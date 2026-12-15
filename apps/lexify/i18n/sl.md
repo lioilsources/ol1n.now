@@ -1,5 +1,5 @@
 ---
-tagline: Slikovne kartice za besedišče v 17 jezikih, deluje brez povezave
+tagline: Slikovne kartice za besedišče v 30 jezikih, deluje brez povezave
 ---
 Lexify te uči besedišče s slikovnimi karticami. Vsaka kartica poveže besedo
 s sliko, kratko definicijo in izgovorjavo z glasom naprave. Kartice
@@ -10,19 +10,16 @@ ki jih že znaš.
 ### Jezikovni par
 
 Izbereš jezik, ki ga znaš, in jezik, ki se ga učiš. Vsak paket deluje v vseh
-**17 jezikih**: angleščina, arabščina, češčina, francoščina, grščina,
-hebrejščina, hindijščina, indonezijščina, japonščina, kitajščina,
-korejščina, nemščina, portugalščina, ruščina, španščina, turščina in
-vietnamščina. Isti paket lahko brez doplačila dodaš v še en par.
+**30 jezikih**. Isti paket lahko brez doplačila dodaš v še en par.
 
-### Petnajst paketov po petdeset kartic
+### 23 paketov po 30 do 50 kartic
 
 Domače živali, barve, števila in **zastave sveta** so brezplačni. Zastave
 prikazujejo petdeset najbolj naseljenih držav: zastavo, državo, glavno mesto
 in število prebivalcev. Ptice, živali s kmetije, žuželke, plazilci in
 dvoživke, morske živali, divje živali, deli telesa, čustva, sadje, zelenjava
 in vreme se kupijo enkrat. Kupljeni paket se odklene za vse jezikovne pare in
-sloge, brez naročnine.
+sloge, brez naročnine. Slavni avtomobili, gradbeni stroji, dinozavri, glasbila, ladje in čolni, vesolje, igrače in promet imajo po trideset kartic in se kupijo enako.
 
 Vsak ilustrirani paket ima dva sloga slik: fotografije in en risani slog
 (čopič in tuš, pastel ali akvarel). Preklopiš lahko kadar koli.

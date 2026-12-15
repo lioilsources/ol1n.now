@@ -1,5 +1,5 @@
 ---
-tagline: Kuvakortit sanaston opiskeluun 17 kielellä, toimii offline
+tagline: Kuvakortit sanaston opiskeluun 30 kielellä, toimii offline
 ---
 Lexify opettaa sanastoa kuvakorttien avulla. Jokaisessa kortissa on sana,
 kuva, lyhyt määritelmä ja ääntäminen laitteesi äänellä. Pyyhkäiset kortteja
@@ -9,19 +9,17 @@ repetition) tuo vaikeat sanat esiin useammin ja jo osaamasi harvemmin.
 ### Kielipari
 
 Valitset kielen, jota osaat, ja kielen, jota opiskelet. Jokainen pakka
-toimii kaikilla **17 kielellä**: arabia, englanti, espanja, heprea, hindi,
-indonesia, japani, kiina, korea, kreikka, portugali, ranska, saksa, tšekki,
-turkki, venäjä ja vietnam. Saman pakan voit lisätä toiseen kielipariin
+toimii kaikilla **30 kielellä**. Saman pakan voit lisätä toiseen kielipariin
 ilman lisämaksua.
 
-### Viisitoista pakkaa, viisikymmentä korttia kussakin
+### 23 pakkaa, 30–50 korttia kussakin
 
 Lemmikit, värit, numerot ja **maailman liput** ovat ilmaisia. Liput
 esittelevät viisikymmentä väkirikkainta maata: lipun, maan, pääkaupungin ja
 asukasluvun. Linnut, kotieläimet, hyönteiset, matelijat ja sammakkoeläimet,
 merieläimet, villieläimet, kehonosat, tunteet, hedelmät, vihannekset ja sää
 ostetaan kertamaksulla. Ostettu pakka avautuu kaikille kielipareille ja
-tyyleille, ilman tilausta.
+tyyleille, ilman tilausta. Kuuluisat autot, työkoneet, dinosaurukset, soittimet, laivat ja veneet, avaruus, lelut ja liikenne sisältävät kukin kolmekymmentä korttia, ja ne ostetaan samalla tavalla.
 
 Jokaisessa kuvitetussa pakassa on kaksi kuvatyyliä: valokuvat ja yksi
 piirretty tyyli (sivellin ja tussi, pastelli tai vesiväri). Voit vaihtaa

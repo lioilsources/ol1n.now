@@ -1,5 +1,5 @@
 ---
-tagline: Cartonașe ilustrate pentru vocabular în 17 limbi, funcționează offline
+tagline: Cartonașe ilustrate pentru vocabular în 30 limbi, funcționează offline
 ---
 Lexify te învață vocabular cu cartonașe ilustrate. Fiecare cartonaș leagă un
 cuvânt de o imagine, o definiție scurtă și pronunția cu vocea dispozitivului.
@@ -10,12 +10,10 @@ cele pe care le știi deja.
 ### Pereche de limbi
 
 Alegi o limbă pe care o știi și una pe care o înveți. Fiecare pachet
-funcționează în toate cele **17 limbi**: arabă, cehă, chineză, coreeană, ebraică,
-engleză, franceză, germană, greacă, hindi, indoneziană, japoneză,
-portugheză, rusă, spaniolă, turcă și vietnameză. Același pachet îl poți
+funcționează în toate cele **30 limbi**. Același pachet îl poți
 adăuga în altă pereche fără să plătești în plus.
 
-### Cincisprezece pachete a câte cincizeci de cartonașe
+### 23 de pachete a câte 30–50 de cartonașe
 
 Animalele de companie, culorile, numerele și **steagurile lumii** sunt
 gratuite. Steagurile prezintă cele mai populate cincizeci de țări: steagul,
@@ -23,7 +21,7 @@ gratuite. Steagurile prezintă cele mai populate cincizeci de țări: steagul,
 reptile și amfibieni, animale marine, animale sălbatice, părți ale corpului,
 emoții, fructe, legume și vremea se cumpără o singură dată. Un pachet
 cumpărat se deblochează pentru toate perechile de limbi și stilurile, fără
-abonament.
+abonament. Mașinile celebre, utilajele de construcții, dinozaurii, instrumentele muzicale, navele și bărcile, spațiul, jucăriile și transportul au câte treizeci de cartonașe și se cumpără la fel.
 
 Fiecare pachet ilustrat are două stiluri de imagine: fotografii și un stil
 desenat (pensulă și tuș, pastel sau acuarelă). Poți schimba oricând.

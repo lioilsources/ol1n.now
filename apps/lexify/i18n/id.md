@@ -1,5 +1,5 @@
 ---
-tagline: Kartu bergambar untuk belajar kosakata dalam 17 bahasa, bisa offline
+tagline: Kartu bergambar untuk belajar kosakata dalam 30 bahasa, bisa offline
 ---
 Lexify mengajarkan kosakata lewat kartu bergambar. Setiap kartu memadukan
 kata dengan gambar, definisi singkat, dan pelafalan dari suara perangkatmu.
@@ -11,19 +11,17 @@ hafal.
 ### Pasangan bahasa
 
 Pilih bahasa yang kamu kuasai dan bahasa yang sedang kamu pelajari. Setiap
-dek bisa dipakai dalam semua **17 bahasa**: Arab, Ceko, Hindi, Ibrani, Indonesia,
-Inggris, Jepang, Jerman, Korea, Mandarin, Portugis, Prancis, Rusia,
-Spanyol, Turki, Vietnam, dan Yunani. Dek yang sama bisa kamu tambahkan ke
+dek bisa dipakai dalam semua **30 bahasa**. Dek yang sama bisa kamu tambahkan ke
 pasangan bahasa lain tanpa biaya tambahan.
 
-### Lima belas dek berisi lima puluh kartu
+### 23 dek berisi 30 sampai 50 kartu
 
 Hewan peliharaan, warna, angka, dan **bendera dunia** gratis. Dek bendera
 menampilkan lima puluh negara dengan penduduk terbanyak: bendera, negara,
 ibu kota, dan jumlah penduduk. Burung, hewan ternak, serangga, reptil dan
 amfibi, hewan laut, hewan liar, bagian tubuh, emosi, buah, sayuran, dan
 cuaca dibeli sekali saja. Dek yang sudah dibeli terbuka untuk semua pasangan
-bahasa dan gaya, tanpa langganan.
+bahasa dan gaya, tanpa langganan. Mobil ikonis, alat berat, dinosaurus, alat musik, kapal dan perahu, luar angkasa, mainan, dan transportasi masing-masing berisi tiga puluh kartu dan dibeli dengan cara yang sama.
 
 Setiap dek bergambar punya dua gaya gambar: foto dan satu gaya lukisan (kuas
 dan tinta, pastel, atau cat air). Kamu bisa beralih kapan saja.

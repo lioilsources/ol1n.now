@@ -1,5 +1,5 @@
 ---
-tagline: Flashcard illustrate per il lessico in 17 lingue, funziona offline
+tagline: Flashcard illustrate per il lessico in 30 lingue, funziona offline
 ---
 Lexify ti insegna il lessico con flashcard illustrate. Ogni carta abbina una
 parola a un'immagine, una breve definizione e la pronuncia con la voce del
@@ -10,19 +10,17 @@ parole che non ti entrano e meno spesso quelle che sai già.
 ### Coppia di lingue
 
 Scegli una lingua che conosci e una che stai imparando. Ogni mazzo funziona
-in tutte le **17 lingue**: arabo, ceco, cinese, coreano, ebraico, francese,
-giapponese, greco, hindi, indonesiano, inglese, portoghese, russo, spagnolo,
-tedesco, turco e vietnamita. Puoi aggiungere lo stesso mazzo in un'altra
+in tutte le **30 lingue**. Puoi aggiungere lo stesso mazzo in un'altra
 coppia senza pagare di più.
 
-### Quindici mazzi da cinquanta carte
+### 23 mazzi da 30 a 50 carte
 
 Animali domestici, colori, numeri e **bandiere del mondo** sono gratis. Le
 bandiere mostrano i cinquanta paesi più popolosi: bandiera, paese, capitale e
 numero di abitanti. Uccelli, animali della fattoria, insetti, rettili e
 anfibi, animali marini, animali selvatici, parti del corpo, emozioni, frutta,
 verdura e meteo si acquistano una volta sola. Un mazzo acquistato si sblocca
-per tutte le coppie di lingue e tutti gli stili, senza abbonamento.
+per tutte le coppie di lingue e tutti gli stili, senza abbonamento. Auto iconiche, macchine da cantiere, dinosauri, strumenti musicali, navi e barche, spazio, giocattoli e trasporti hanno trenta carte ciascuno e si comprano allo stesso modo.
 
 Ogni mazzo illustrato ha due stili di immagine: foto e uno stile disegnato
 (pennello e inchiostro, pastello o acquerello). Puoi cambiarlo quando vuoi.

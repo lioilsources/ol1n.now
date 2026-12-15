@@ -2,7 +2,7 @@
 slug: lexify
 name: Lexify
 repo: lioilsources/DuolingoCards
-tagline: Obrázkové kartičky na slovíčka v 17 jazycích, funguje offline
+tagline: Obrázkové kartičky na slovíčka v 30 jazycích, funguje offline
 featured: false
 langs: cs,en,ar,bn,ca,da,de,el,es,fi,fr,gu,he,hi,hr,hu,id,it,ja,kn,ko,ml,mr,ms,nb,nl,or,pa,pl,pt-BR,pt-PT,ro,ru,sk,sl,sv,ta,te,th,tr,uk,ur,vi,zh-Hans,zh-Hant
 desktop: macos,windows,linux
@@ -21,19 +21,16 @@ listuješ swipem a značíš si, co umíš a co ne; spaced repetition pak vrací
 ### Jazyková dvojice
 
 Vybereš jazyk, který umíš, a jazyk, který se učíš. Každý balíček funguje ve
-všech **17 jazycích**: angličtina, arabština, čeština, čínština,
-francouzština, hebrejština, hindština, indonéština, japonština, korejština,
-němčina, portugalština, řečtina, ruština, španělština, turečtina
-a vietnamština. Stejný balíček můžeš přidat v další dvojici bez doplatku.
+všech **30 jazycích**. Stejný balíček můžeš přidat v další dvojici bez doplatku.
 
-### Patnáct balíčků po padesáti kartách
+### 23 balíčků po 30 až 50 kartách
 
 Domácí zvířata, barvy, čísla a **vlajky světa** jsou zdarma. Vlajky ukazují
 padesát nejlidnatějších zemí: vlajku, zemi, hlavní město a počet obyvatel.
 Ptáci, hospodářská zvířata, hmyz, plazi a obojživelníci, mořská zvířata,
 divoká zvířata, části těla, emoce, ovoce, zelenina a počasí se kupují
 jednorázově. Koupený balíček se odemkne pro všechny jazykové dvojice a styly,
-bez předplatného.
+bez předplatného. Slavná auta, bagry a stavební stroje, dinosauři, hudební nástroje, lodě a čluny, vesmír, hračky a doprava mají po třiceti kartách a kupují se stejně.
 
 Každý ilustrovaný balíček má dva styly obrázků: fotografie a jeden kreslený
 (štětec a tuš, pastel nebo akvarel). Přepnout jde kdykoli.
