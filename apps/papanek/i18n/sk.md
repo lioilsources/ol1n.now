@@ -27,6 +27,6 @@ Zadarmo je 50 receptov naprieč kuchyňami: česká, talianska, vietnamská, áz
 
 ### Offline, bez účtu
 
-Papánek nepotrebuje internet ani registráciu a nemá reklamy ani analytiku tretích strán. Na vlastný server vývojára idú len anonymné štatistiky používania bez identifikátorov a dajú sa vypnúť v Nastaveniach. Recepty aj obrázky sú priamo v appke. Appka je po česky aj po anglicky.
+Papánek nepotrebuje internet ani registráciu a nemá reklamy ani analytiku tretích strán. Na vlastný server vývojára idú len anonymné štatistiky používania bez identifikátorov a dajú sa vypnúť v Nastaveniach. Nejdú cez žiadne SDK tretích strán, IP adresa sa neukladá a nedajú sa spojiť s tebou. Surové záznamy sa po 365 dňoch mažú a zostanú z nich len denné súčty. Recepty aj obrázky sú priamo v appke. Appka je po česky aj po anglicky.
 
 Zatiaľ vo vývoji: prvá testovacia verzia 0.1 je v TestFlighte pre iPhone a ako APK pre Android v sekcii **Na stiahnutie**.
