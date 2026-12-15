@@ -3,6 +3,7 @@ nav.all_apps	← Kaikki sovellukset
 nav.back_to	← Takaisin: %s
 nav.lang	Kieli
 nav.az	Sovellukset kirjaimen mukaan
+nav.book	Kirja
 title.app	%s — olin.now
 title.skins	%s — skinit — olin.now
 badge.featured	★ Suositeltu
