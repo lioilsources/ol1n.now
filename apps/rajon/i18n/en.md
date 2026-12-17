@@ -33,8 +33,11 @@ and shoot the street below.
 
 ### Status
 
-Alpha build for Android, download below; iOS for testers only so far. The game
-has sound and vibration and saves itself. Not in the stores yet. No ads, no
+Alpha builds to download below: Android, macOS, Windows and Linux (AppImage);
+iOS for testers only so far. On a computer the game runs fullscreen with
+keyboard and mouse (F11 toggles the window). On a phone it also plays with a
+game controller, then in landscape. The game has sound and vibration and saves
+itself. Not in the stores yet. No ads, no
 tracking, no internet connection needed.
 
 Map data © OpenStreetMap contributors.
