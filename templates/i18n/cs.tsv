@@ -2,7 +2,7 @@
 # key by key, so a language only has to carry what it actually changes.
 # Format: <key>TAB<value>. Lines starting with # are comments.
 #
-# Notes for translators (scripts/build-site.sh is the only reader):
+# Notes for translators (cmd/build-site is the only reader):
 # - %s / %d are printf arguments (`tf`): keep every one, in the same order.
 #   Numbers arrive as digits; in an inflecting language word the sentence so
 #   that any count reads right ("Lodě: %s" rather than "%s lodí"). Czech gets

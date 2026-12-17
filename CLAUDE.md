@@ -20,7 +20,7 @@ make help         # all targets, incl. authoring-only import-* / store-icons / o
 - `apps/<slug>/` — `meta.md` (front-matter + description), `icon.png` 512×512, `i18n/`, `screenshots/raw/`, optional galleries
 - `pages/` — hand-written standalone pages (`business.html` = olin.now/business)
 - `templates/` — HTML/CSS templates, `templates/i18n/<lang>.tsv` site chrome (cs is the base)
-- `cmd/build-site/` — the site generator (Go); `scripts/build-site.sh` is the old bash one, `make build-legacy`, kept one release
+- `cmd/build-site/` — the site generator (Go)
 - `scripts/` — fetch/import/screenshot helpers, `shoot.mjs` (headless Chrome)
 - `assets/`, `static/` — site-wide assets; `static/` is copied to the site root as is
 - `dist/` — built site (git-ignored); `store-screenshots/` — store-size copies, never published
