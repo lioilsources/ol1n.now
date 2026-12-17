@@ -5,9 +5,9 @@ repo: lioilsources/Rajon
 tagline: Akční hra shora na skutečné mapě pražské Hanspaulky
 featured: false
 langs: cs,en
-desktop:
+desktop: macos,windows,linux
 mobile: android,ios
-artifacts: android
+artifacts: macos,windows,linux,android
 appstore:
 playstore:
 testflight:
@@ -43,8 +43,10 @@ ploché střechy vedou schody a shora je vidět i střílet na ulici.
 
 ### Stav
 
-Alfa verze pro Android ke stažení níže, iOS zatím jen pro testery. Hra má
-zvuk a vibrace a ukládá se sama. V obchodech zatím není. Bez reklam, bez
+Alfa verze ke stažení níže: Android, macOS, Windows a Linux (AppImage),
+iOS zatím jen pro testery. Na počítači hra běží na celou obrazovku
+s klávesnicí a myší (F11 přepíná okno). Na telefonu jde hrát i s herním
+ovladačem, pak na šířku. Hra má zvuk a vibrace a ukládá se sama. V obchodech zatím není. Bez reklam, bez
 sledování a bez připojení k internetu.
 
 Mapová data © přispěvatelé OpenStreetMap.
