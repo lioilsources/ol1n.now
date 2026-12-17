@@ -1,5 +1,5 @@
 ---
-tagline: Obrazkowe fiszki do nauki słówek w 17 językach, działa offline
+tagline: Obrazkowe fiszki do nauki słówek w 30 językach, działa offline
 ---
 Lexify uczy słówek za pomocą obrazkowych fiszek. Każda fiszka łączy słowo
 z obrazkiem, krótką definicją i wymową z głosu urządzenia. Przesuwasz fiszki
@@ -10,23 +10,27 @@ do tych, które już znasz.
 ### Para językowa
 
 Wybierasz język, który znasz, i język, którego się uczysz. Każda talia
-działa we wszystkich **17 językach**: angielski, arabski, chiński, czeski,
-francuski, grecki, hebrajski, hindi, indonezyjski, japoński, koreański,
-niemiecki, portugalski, rosyjski, hiszpański, turecki i wietnamski. Tę samą
+działa we wszystkich **30 językach**. Tę samą
 talię możesz dodać w kolejnej parze bez dopłaty.
 
-### Piętnaście talii po pięćdziesiąt kart
+### 23 talie po 30–50 kart
 
 Zwierzęta domowe, kolory, liczby i **flagi świata** są za darmo. Flagi
 pokazują pięćdziesiąt najludniejszych krajów: flagę, kraj, stolicę i liczbę
 mieszkańców. Ptaki, zwierzęta gospodarskie, owady, gady i płazy, zwierzęta
 morskie, dzikie zwierzęta, części ciała, emocje, owoce, warzywa i pogodę
 kupujesz jednorazowo. Kupiona talia odblokowuje się dla wszystkich par
-językowych i stylów, bez subskrypcji.
+językowych i stylów, bez subskrypcji. Słynne samochody, maszyny budowlane, dinozaury, instrumenty muzyczne, statki i łodzie, kosmos, zabawki i transport mają po trzydzieści kart i kupuje się je tak samo.
 
 Każda ilustrowana talia ma dwa style obrazków: zdjęcia i jeden styl
 rysowany (pędzel i tusz, pastel albo akwarela). Przełączyć możesz w każdej
 chwili.
+
+### Nowość: Dinozaury
+
+Nowa płatna talia **Dinozaury** to 30 dinozaurów i prehistorycznych gadów:
+T. rex, triceratops, stegozaur i inne. Obrazki są w dwóch stylach, realistyczne
+zdjęcie i linoryt, a karty w 30 językach. Kupisz ją bezpośrednio w aplikacji.
 
 ### Offline, bez konta, bez reklam
 

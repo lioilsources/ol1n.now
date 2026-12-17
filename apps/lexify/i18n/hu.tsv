@@ -11,6 +11,7 @@ deck.animals-reptiles	Hüllők és kétéltűek
 deck.animals-sea	Tengeri állatok
 deck.animals-wild	Vadállatok
 deck.body-parts	Testrészek
+deck.dinosaurs	Dinoszauruszok
 deck.emotions	Érzelmek
 deck.food-fruits	Gyümölcsök
 deck.food-vegetables	Zöldségek
@@ -23,3 +24,5 @@ style.pastel	Pasztell
 style.pastel.desc	Száraz pasztell színezett papíron
 style.watercolor	Akvarell
 style.watercolor.desc	Szétfutó lazúrok, átsejlő papír
+style.linocut	Linómetszet
+style.linocut.desc	Erőteljes, metszett formák néhány színnel nyomtatva

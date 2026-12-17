@@ -98,6 +98,16 @@ body-parts	watercolor	1	body.mouth.webp	ústa
 body-parts	watercolor	2	body.heart.webp	srdce
 body-parts	watercolor	3	body.arm.webp	paže
 body-parts	watercolor	4	body.leg.webp	noha
+dinosaurs	photo	0	dino.t_rex.webp	Tyranosaurus
+dinosaurs	photo	1	dino.triceratops.webp	Triceratops
+dinosaurs	photo	2	dino.stegosaurus.webp	Stegosaurus
+dinosaurs	photo	3	dino.brachiosaurus.webp	Brachiosaurus
+dinosaurs	photo	4	dino.velociraptor.webp	Velociraptor
+dinosaurs	linocut	0	dino.ankylosaurus.webp	Ankylosaurus
+dinosaurs	linocut	1	dino.spinosaurus.webp	Spinosaurus
+dinosaurs	linocut	2	dino.parasaurolophus.webp	Parasaurolophus
+dinosaurs	linocut	3	dino.pteranodon.webp	Pteranodon
+dinosaurs	linocut	4	dino.diplodocus.webp	Diplodocus
 emotions	photo	0	emotion.happy.webp	šťastný
 emotions	photo	1	emotion.sad.webp	smutný
 emotions	photo	2	emotion.angry.webp	naštvaný

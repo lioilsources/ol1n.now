@@ -11,6 +11,7 @@ deck.animals-reptiles	الزواحف والبرمائيات
 deck.animals-sea	الحيوانات البحرية
 deck.animals-wild	الحيوانات البرية
 deck.body-parts	أجزاء الجسم
+deck.dinosaurs	الديناصورات
 deck.emotions	المشاعر
 deck.food-fruits	الفواكه
 deck.food-vegetables	الخضروات
@@ -23,3 +24,5 @@ style.pastel	باستيل
 style.pastel.desc	باستيل جاف على ورق ملوّن
 style.watercolor	ألوان مائية
 style.watercolor.desc	طبقات مائية منسابة، والورق يظهر من خلالها
+style.linocut	طباعة اللينو
+style.linocut.desc	أشكال جريئة محفورة ومطبوعة بعدة ألوان

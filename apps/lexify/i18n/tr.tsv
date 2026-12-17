@@ -11,6 +11,7 @@ deck.animals-reptiles	Sürüngenler ve amfibiler
 deck.animals-sea	Deniz canlıları
 deck.animals-wild	Vahşi hayvanlar
 deck.body-parts	Vücut bölümleri
+deck.dinosaurs	Dinozorlar
 deck.emotions	Duygular
 deck.food-fruits	Meyveler
 deck.food-vegetables	Sebzeler
@@ -23,3 +24,5 @@ style.pastel	Pastel
 style.pastel.desc	Renkli kâğıt üzerine kuru pastel
 style.watercolor	Suluboya
 style.watercolor.desc	Yayılan renk geçişleri, alttan görünen kâğıt
+style.linocut	Linol baskı
+style.linocut.desc	Birkaç renkte basılmış, oyulmuş güçlü biçimler

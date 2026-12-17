@@ -11,6 +11,7 @@ deck.animals-reptiles	సరీసృపాలు మరియు ఉభయచ�
 deck.animals-sea	సముద్ర జీవులు
 deck.animals-wild	అడవి జంతువులు
 deck.body-parts	శరీర భాగాలు
+deck.dinosaurs	డైనోసార్లు
 deck.emotions	భావోద్వేగాలు
 deck.food-fruits	పండ్లు
 deck.food-vegetables	కూరగాయలు
@@ -23,3 +24,5 @@ style.pastel	పాస్టెల్
 style.pastel.desc	రంగు కాగితంపై పొడి పాస్టెల్
 style.watercolor	వాటర్‌కలర్
 style.watercolor.desc	పరచుకునే రంగు పొరలు, లోపలి నుంచి కనిపించే కాగితం
+style.linocut	లినోకట్
+style.linocut.desc	చెక్కిన బలమైన ఆకారాలు, కొన్ని రంగుల్లో ముద్రించినవి

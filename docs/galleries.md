@@ -173,8 +173,8 @@ catalogs as of app 1.28.1 and drift with them; the style map section was written
 ## Decks gallery
 
 Only `lexify` has one. Fourth gallery shape: a catalog of flashcard decks, each
-drawn in two art styles (always `photo` plus one illustrated look — ink, pastel or
-watercolor). Every deck gets a sample of **ten different cards**: the first five in
+drawn in two art styles (always `photo` plus one illustrated look — ink, pastel,
+watercolor or linocut). Every deck gets a sample of **ten different cards**: the first five in
 its default style, the next five in the other one, so a visitor sees both looks
 without the same word twice (cards are deduplicated on their Czech label — weather
 has two keys that are both "bouřka").

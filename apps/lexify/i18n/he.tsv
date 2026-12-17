@@ -11,6 +11,7 @@ deck.animals-reptiles	זוחלים ודו־חיים
 deck.animals-sea	חיות ים
 deck.animals-wild	חיות בר
 deck.body-parts	איברי הגוף
+deck.dinosaurs	דינוזאורים
 deck.emotions	רגשות
 deck.food-fruits	פירות
 deck.food-vegetables	ירקות
@@ -23,3 +24,5 @@ style.pastel	פסטל
 style.pastel.desc	פסטל יבש על נייר צבעוני
 style.watercolor	צבעי מים
 style.watercolor.desc	שכבות מים מתפשטות, הנייר נשקף מבעדן
+style.linocut	הדפס לינוליאום
+style.linocut.desc	צורות חרוטות ונועזות, מודפסות בכמה צבעים

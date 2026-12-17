@@ -11,6 +11,7 @@ deck.animals-reptiles	ஊர்வன மற்றும் நீர்நி�
 deck.animals-sea	கடல் விலங்குகள்
 deck.animals-wild	காட்டு விலங்குகள்
 deck.body-parts	உடல் உறுப்புகள்
+deck.dinosaurs	டைனோசர்கள்
 deck.emotions	உணர்ச்சிகள்
 deck.food-fruits	பழங்கள்
 deck.food-vegetables	காய்கறிகள்
@@ -23,3 +24,5 @@ style.pastel	பேஸ்டல்
 style.pastel.desc	வண்ணக் காகிதத்தில் உலர் பேஸ்டல்
 style.watercolor	நீர்வண்ணம்
 style.watercolor.desc	பரவும் வண்ணப் படலங்கள், ஊடே தெரியும் காகிதம்
+style.linocut	லினோகட்
+style.linocut.desc	செதுக்கிய தடித்த வடிவங்கள், சில வண்ணங்களில் அச்சிடப்பட்டவை

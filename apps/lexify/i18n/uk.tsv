@@ -11,6 +11,7 @@ deck.animals-reptiles	Плазуни та земноводні
 deck.animals-sea	Морські тварини
 deck.animals-wild	Дикі тварини
 deck.body-parts	Частини тіла
+deck.dinosaurs	Динозаври
 deck.emotions	Емоції
 deck.food-fruits	Фрукти
 deck.food-vegetables	Овочі
@@ -23,3 +24,5 @@ style.pastel	Пастель
 style.pastel.desc	Суха пастель на тонованому папері
 style.watercolor	Акварель
 style.watercolor.desc	Розтікання фарби, папір, що просвічує
+style.linocut	Ліногравюра
+style.linocut.desc	Чіткі вирізані форми, надруковані кількома кольорами

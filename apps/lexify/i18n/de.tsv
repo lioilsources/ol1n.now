@@ -11,6 +11,7 @@ deck.animals-reptiles	Reptilien und Amphibien
 deck.animals-sea	Meerestiere
 deck.animals-wild	Wildtiere
 deck.body-parts	Körperteile
+deck.dinosaurs	Dinosaurier
 deck.emotions	Gefühle
 deck.food-fruits	Obst
 deck.food-vegetables	Gemüse
@@ -23,3 +24,5 @@ style.pastel	Pastell
 style.pastel.desc	Trockenpastell auf getöntem Papier
 style.watercolor	Aquarell
 style.watercolor.desc	Verlaufende Lasuren, durchscheinendes Papier
+style.linocut	Linolschnitt
+style.linocut.desc	Kräftige geschnitzte Formen, in wenigen Farben gedruckt

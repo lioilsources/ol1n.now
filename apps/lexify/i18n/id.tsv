@@ -11,6 +11,7 @@ deck.animals-reptiles	Reptil dan amfibi
 deck.animals-sea	Hewan laut
 deck.animals-wild	Hewan liar
 deck.body-parts	Bagian tubuh
+deck.dinosaurs	Dinosaurus
 deck.emotions	Emosi
 deck.food-fruits	Buah-buahan
 deck.food-vegetables	Sayuran
@@ -23,3 +24,5 @@ style.pastel	Pastel
 style.pastel.desc	Pastel kering di atas kertas berwarna
 style.watercolor	Cat air
 style.watercolor.desc	Sapuan warna yang meresap, kertas yang tembus pandang
+style.linocut	Cukil lino
+style.linocut.desc	Bentuk tegas hasil cukilan, dicetak dalam beberapa warna

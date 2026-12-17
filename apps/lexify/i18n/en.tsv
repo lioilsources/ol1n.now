@@ -11,6 +11,7 @@ deck.animals-reptiles	Reptiles and amphibians
 deck.animals-sea	Sea animals
 deck.animals-wild	Wild animals
 deck.body-parts	Body parts
+deck.dinosaurs	Dinosaurs
 deck.emotions	Emotions
 deck.food-fruits	Fruit
 deck.food-vegetables	Vegetables
@@ -23,3 +24,5 @@ style.pastel	Pastel
 style.pastel.desc	Dry pastel on tinted paper
 style.watercolor	Watercolour
 style.watercolor.desc	Blooming washes, paper showing through
+style.linocut	Linocut
+style.linocut.desc	Bold carved shapes printed in a few colours

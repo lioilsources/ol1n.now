@@ -11,6 +11,7 @@ deck.animals-reptiles	Plazilci in dvoživke
 deck.animals-sea	Morske živali
 deck.animals-wild	Divje živali
 deck.body-parts	Deli telesa
+deck.dinosaurs	Dinozavri
 deck.emotions	Čustva
 deck.food-fruits	Sadje
 deck.food-vegetables	Zelenjava
@@ -23,3 +24,5 @@ style.pastel	Pastel
 style.pastel.desc	Suhi pastel na toniranem papirju
 style.watercolor	Akvarel
 style.watercolor.desc	Razlite lazure, papir, ki prosojno sije skozi
+style.linocut	Linorez
+style.linocut.desc	Izraziti izrezljani liki, natisnjeni v nekaj barvah

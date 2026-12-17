@@ -11,6 +11,7 @@ deck.animals-reptiles	Gady i płazy
 deck.animals-sea	Zwierzęta morskie
 deck.animals-wild	Dzikie zwierzęta
 deck.body-parts	Części ciała
+deck.dinosaurs	Dinozaury
 deck.emotions	Emocje
 deck.food-fruits	Owoce
 deck.food-vegetables	Warzywa
@@ -23,3 +24,5 @@ style.pastel	Pastel
 style.pastel.desc	Suchy pastel na barwionym papierze
 style.watercolor	Akwarela
 style.watercolor.desc	Rozlewające się laserunki, prześwitujący papier
+style.linocut	Linoryt
+style.linocut.desc	Wyraziste rzeźbione kształty drukowane w kilku kolorach

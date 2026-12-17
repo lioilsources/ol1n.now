@@ -11,6 +11,7 @@ deck.animals-reptiles	सरपटणारे व उभयचर प्रा�
 deck.animals-sea	सागरी प्राणी
 deck.animals-wild	वन्य प्राणी
 deck.body-parts	शरीराचे अवयव
+deck.dinosaurs	डायनासोर
 deck.emotions	भावना
 deck.food-fruits	फळे
 deck.food-vegetables	भाज्या
@@ -23,3 +24,5 @@ style.pastel	पेस्टल
 style.pastel.desc	रंगीत कागदावर कोरडे पेस्टल
 style.watercolor	जलरंग
 style.watercolor.desc	पसरणारे रंगांचे थर, आतून दिसणारा कागद
+style.linocut	लिनोकट
+style.linocut.desc	कोरलेले ठळक आकार, मोजक्या रंगांत छापलेले

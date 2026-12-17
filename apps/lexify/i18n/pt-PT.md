@@ -1,5 +1,5 @@
 ---
-tagline: Cartões ilustrados para aprender vocabulário em 17 línguas, funciona offline
+tagline: Cartões ilustrados para aprender vocabulário em 30 línguas, funciona offline
 ---
 O Lexify ensina vocabulário com cartões ilustrados. Cada cartão junta uma
 palavra a uma imagem, uma definição curta e a pronúncia pela voz do teu
@@ -10,23 +10,28 @@ custam e menos vezes as que já sabes.
 ### Par de línguas
 
 Escolhes uma língua que sabes e outra que estás a aprender. Cada baralho
-funciona nas **17 línguas**: alemão, árabe, checo, chinês, coreano,
-espanhol, francês, grego, hebraico, hindi, indonésio, inglês, japonês,
-português, russo, turco e vietnamita. Podes adicionar o mesmo baralho noutro
+funciona nas **30 línguas**. Podes adicionar o mesmo baralho noutro
 par sem pagar mais.
 
-### Quinze baralhos de cinquenta cartões
+### 23 baralhos de 30 a 50 cartões
 
 Animais de estimação, cores, números e **bandeiras do mundo** são grátis. As
 bandeiras mostram os cinquenta países mais populosos: bandeira, país, capital
 e população. Aves, animais da quinta, insetos, répteis e anfíbios, animais
 marinhos, animais selvagens, partes do corpo, emoções, fruta, legumes e
 tempo compram-se uma única vez. Um baralho comprado fica desbloqueado para
-todos os pares de línguas e estilos, sem subscrição.
+todos os pares de línguas e estilos, sem subscrição. Carros icónicos, máquinas de construção, dinossauros, instrumentos musicais, navios e barcos, espaço, brinquedos e transportes têm trinta cartões cada e compram-se da mesma forma.
 
 Cada baralho ilustrado tem dois estilos de imagem: fotografia e um estilo
 desenhado (pincel e tinta-da-china, pastel ou aguarela). Podes mudar quando
 quiseres.
+
+### Novidade: Dinossauros
+
+O novo baralho pago **Dinossauros** traz 30 dinossauros e répteis
+pré-históricos: T. rex, tricerátops, estegossauro e outros. As imagens têm dois
+estilos, fotografia realista e linogravura, e os cartões estão em 30 línguas.
+Compras diretamente na app.
 
 ### Offline, sem conta, sem anúncios
 

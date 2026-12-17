@@ -11,6 +11,7 @@ deck.animals-reptiles	ਰੀਂਗਣ ਵਾਲੇ ਅਤੇ ਜਲ-ਥਲੀ �
 deck.animals-sea	ਸਮੁੰਦਰੀ ਜੀਵ
 deck.animals-wild	ਜੰਗਲੀ ਜਾਨਵਰ
 deck.body-parts	ਸਰੀਰ ਦੇ ਅੰਗ
+deck.dinosaurs	ਡਾਇਨਾਸੋਰ
 deck.emotions	ਭਾਵਨਾਵਾਂ
 deck.food-fruits	ਫਲ
 deck.food-vegetables	ਸਬਜ਼ੀਆਂ
@@ -23,3 +24,5 @@ style.pastel	ਪੇਸਟਲ
 style.pastel.desc	ਰੰਗੀਨ ਕਾਗ਼ਜ਼ ਉੱਤੇ ਸੁੱਕਾ ਪੇਸਟਲ
 style.watercolor	ਵਾਟਰਕਲਰ
 style.watercolor.desc	ਫੈਲਦੀਆਂ ਰੰਗਾਂ ਦੀਆਂ ਪਰਤਾਂ, ਝਲਕਦਾ ਕਾਗ਼ਜ਼
+style.linocut	ਲਿਨੋਕੱਟ
+style.linocut.desc	ਉੱਕਰੀਆਂ ਗੂੜ੍ਹੀਆਂ ਸ਼ਕਲਾਂ, ਕੁਝ ਰੰਗਾਂ ਵਿੱਚ ਛਾਪੀਆਂ

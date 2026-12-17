@@ -11,6 +11,7 @@ deck.animals-reptiles	Matelijat ja sammakkoeläimet
 deck.animals-sea	Merieläimet
 deck.animals-wild	Villieläimet
 deck.body-parts	Kehonosat
+deck.dinosaurs	Dinosaurukset
 deck.emotions	Tunteet
 deck.food-fruits	Hedelmät
 deck.food-vegetables	Vihannekset
@@ -23,3 +24,5 @@ style.pastel	Pastelli
 style.pastel.desc	Kuiva pastelli sävytetyllä paperilla
 style.watercolor	Vesiväri
 style.watercolor.desc	Leviävät laveeraukset, läpi kuultava paperi
+style.linocut	Linoleikkaus
+style.linocut.desc	Voimakkaita kaiverrettuja muotoja muutamalla värillä painettuna

@@ -11,6 +11,7 @@ deck.animals-reptiles	সরীসৃপ ও উভচর
 deck.animals-sea	সামুদ্রিক প্রাণী
 deck.animals-wild	বন্য প্রাণী
 deck.body-parts	শরীরের অংশ
+deck.dinosaurs	ডাইনোসর
 deck.emotions	আবেগ
 deck.food-fruits	ফল
 deck.food-vegetables	সবজি
@@ -23,3 +24,5 @@ style.pastel	প্যাস্টেল
 style.pastel.desc	রঙিন কাগজে শুকনো প্যাস্টেল
 style.watercolor	জলরং
 style.watercolor.desc	ছড়িয়ে পড়া রঙের পরত, ভেতর দিয়ে দেখা যায় কাগজ
+style.linocut	লিনোকাট
+style.linocut.desc	খোদাই করা স্পষ্ট আকার, কয়েকটি রঙে ছাপা

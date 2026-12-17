@@ -1,5 +1,5 @@
 ---
-tagline: Picture flashcards for vocabulary in 17 languages, works offline
+tagline: Picture flashcards for vocabulary in 30 languages, works offline
 ---
 Lexify teaches vocabulary with picture flashcards. Each card pairs a word
 with a picture, a short definition and pronunciation from your device's
@@ -10,22 +10,27 @@ often, and the ones you already know less often.
 ### Language pair
 
 Pick a language you know and a language you're learning. Every deck works in
-all **17 languages**: Arabic, Chinese, Czech, English, French, German, Greek,
-Hebrew, Hindi, Indonesian, Japanese, Korean, Portuguese, Russian, Spanish,
-Turkish and Vietnamese. You can add the same deck in another pair at no
+all **30 languages**. You can add the same deck in another pair at no
 extra cost.
 
-### Fifteen decks of fifty cards
+### 23 decks of 30 to 50 cards
 
 Pets, colours, numbers and **world flags** are free. Flags shows the fifty
 most populous countries: the flag, the country, its capital and population.
 Birds, farm animals, insects, reptiles and amphibians, sea animals, wild
 animals, body parts, emotions, fruit, vegetables and weather are one-time
 purchases. A purchased deck unlocks for every language pair and style, with
-no subscription.
+no subscription. Iconic cars, construction machines, dinosaurs, musical instruments, ships and boats, space, toys and transport have thirty cards each and are bought the same way.
 
 Every illustrated deck comes in two picture styles: photos and one drawn
 style (brush and ink, pastel or watercolour). You can switch at any time.
+
+### New: Dinosaurs
+
+The new paid deck **Dinosaurs** brings 30 dinosaurs and prehistoric reptiles:
+T. rex, Triceratops, Stegosaurus and more. The pictures come in two styles,
+realistic photos and linocut, and the cards are in 30 languages. You buy it
+right in the app.
 
 ### Offline, no account, no ads
 

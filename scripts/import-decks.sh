@@ -68,6 +68,7 @@ arb_key() {
     pony-watercolor) echo stylePonyWatercolor ;;
     pony-oil) echo stylePonyOil ;;     illustrious-oil) echo styleIllustriousOil ;;
     illustrious-anime) echo styleAnime ;;
+    linocut) echo styleLinocut ;;
     illustrious-flat) echo styleFlat ;;
     illustrious-ukiyoe) echo styleUkiyoe ;;
     illustrious-mucha) echo styleMucha ;;
