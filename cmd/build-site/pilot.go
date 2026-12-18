@@ -2,7 +2,8 @@ package main
 
 // Pilot call-out. An app whose meta.md carries `pilot: <offer id>` is looking
 // for its first pilot customer: its page gets a badge and a button that leads
-// to that offer on the offers page (pages/business.html).
+// to that offer on the offers page (pages/business.html), and its card on the
+// index gets the badge.
 //
 // The offer id is the `data-skin` of the offer's panel. store.js opens the
 // panel whose data-skin equals the URL hash, so the link is
@@ -55,20 +56,20 @@ type pilot struct {
 	hreflang string // set when the offers page is in another language than the app page
 }
 
-// pilotOf resolves the `pilot:` key of an app for the language being built.
+// pilotOf resolves the `pilot:` key of an app for a page in `lang`.
 // An id that no panel carries would open the first offer instead of the right
 // one, so it is dropped with a warning rather than linked.
-func (b *builder) pilotOf(slug, id string) pilot {
+func (b *builder) pilotOf(slug, id, lang string) pilot {
 	if id == "" {
 		return pilot{}
 	}
-	file, pageLang := b.offersFile(b.cat.lang)
+	file, pageLang := b.offersFile(lang)
 	if !reOfferID.MatchString(id) || !b.offerKnown(file, id) {
 		warnOnce(b, "%s: pilot: %q is not an offer on pages/%s - no pilot call-out", slug, id, file)
 		return pilot{}
 	}
 	p := pilot{href: file + "#" + id}
-	if pageLang != b.cat.lang {
+	if pageLang != lang {
 		p.hreflang = pageLang
 	}
 	return p
@@ -76,7 +77,8 @@ func (b *builder) pilotOf(slug, id string) pilot {
 
 func (p pilot) on() bool { return p.href != "" }
 
-// pilotBadge goes next to the platform badges.
+// pilotBadge goes next to the platform badges, in the language being built
+// (on a foreign index a Czech card still gets that index's chrome).
 func (b *builder) pilotBadge(p pilot) string {
 	if !p.on() {
 		return ""

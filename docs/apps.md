@@ -55,8 +55,9 @@ can be smoke-tested without burning a tag. It ships macOS only — `app/windows`
 
 **Pilot call-out.** `pilot: <offer id>` in the front-matter marks an app that is looking for
 its first pilot customer (added 2026-12-18: terrareality → `reality`, megajob → `rekonstrukce`,
-predavka → `gastro`, pmtracker → `firmy`). The app page's hero gets the badge `badge.pilot`
-(„Hledám pilot“) and the button `pilot.cta` („Chci pilot“) to that offer on the business page:
+predavka → `gastro`, pmtracker → `firmy`). The app's card on the index and the app page's hero
+get the badge `badge.pilot` („Hledám pilot“); the hero also gets the button `pilot.cta`
+(„Chci pilot“) to that offer on the business page:
 `business.html#<id>` in Czech, `business.<lang>.html#<id>` where the offers are translated,
 `business.en.html#<id>` (with `hreflang="en"`) in every other language. The id is the
 `data-skin` of the offer's panel, because that is what `show()` in `store.js` matches the hash
