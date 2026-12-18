@@ -53,6 +53,17 @@ version (matching that repo's other workflows), and it has `workflow_dispatch` s
 can be smoke-tested without burning a tag. It ships macOS only — `app/windows` and
 `app/linux` do not exist.
 
+**Pilot call-out.** `pilot: <offer id>` in the front-matter marks an app that is looking for
+its first pilot customer (added 2026-12-18: terrareality → `reality`, megajob → `rekonstrukce`,
+predavka → `gastro`, pmtracker → `firmy`). The app page's hero gets the badge `badge.pilot`
+(„Hledám pilot“) and the button `pilot.cta` („Chci pilot“) to that offer on the business page:
+`business.html#<id>` in Czech, `business.<lang>.html#<id>` where the offers are translated,
+`business.en.html#<id>` (with `hreflang="en"`) in every other language. The id is the
+`data-skin` of the offer's panel, because that is what `show()` in `store.js` matches the hash
+against — the panel's element id (`#panel-<id>`) opens the first offer instead. An id no panel
+carries is dropped with a build warning, and `TestPilotOffersExist` fails on it (`make test`).
+Remove the key when the pilot is found. Code: `cmd/build-site/pilot.go`.
+
 **Store links.** `appstore:` / `playstore:` in the front-matter render after the download
 buttons as home-screen style tiles (`assets/img/store-{appstore,playstore}.svg`, hand-drawn
 look-alikes, name underneath, `.store-icon` in `store.css`); `testflight:` / `contentdb:`

@@ -4,6 +4,7 @@ name: Předávka
 repo:
 tagline: Klidná kuchyně ve špičce — kuchaři slyší objednávky, obsluha vidí, za kolik minut co ponese
 featured: false
+pilot: gastro
 desktop: Web
 mobile: android
 appstore:

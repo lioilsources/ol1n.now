@@ -216,6 +216,8 @@ a:hover { text-decoration: underline; }
   background: var(--bg-soft); color: var(--text-dim); border: 1px solid var(--border);
 }
 .badge.featured { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+/* an app looking for its first pilot customer (meta.md `pilot:`) */
+.badge.pilot { background: var(--card); color: var(--accent); border-color: var(--accent); }
 
 /* App detail page */
 .app-hero { display: flex; gap: 24px; align-items: center; padding: 24px 0 8px; }
@@ -227,6 +229,7 @@ a:hover { text-decoration: underline; }
 .app-hero .icon img { width: 100%; height: 100%; object-fit: cover; }
 .app-hero h1 { font-size: 32px; margin: 0 0 6px; letter-spacing: -0.02em; }
 .app-hero .tagline { color: var(--text-dim); font-size: 17px; margin: 0 0 10px; }
+.app-hero .pilot-cta { margin-top: 14px; }
 .back-link { display: inline-block; margin: 8px 0 0; color: var(--text-dim); font-size: 14px; }
 
 /* Page top row: back-link left, language flags right. A page with a single

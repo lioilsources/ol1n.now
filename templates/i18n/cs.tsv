@@ -20,6 +20,11 @@ title.app	%s — olin.now
 title.skins	%s — skiny — olin.now
 badge.featured	★ Doporučeno
 badge.mobile	Mobil
+# an app looking for its first pilot customer (meta.md `pilot:`): the badge, and the
+# button to its offer on the business page. "Pilot" is a pilot project, never an
+# aviator; the badge is the author speaking, the button the visitor.
+badge.pilot	Hledám pilot
+pilot.cta	Chci pilot
 sec.downloads	Ke stažení
 sec.description	Popis
 sec.shots_desktop	Screenshoty — desktop

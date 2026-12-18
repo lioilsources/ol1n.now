@@ -4,6 +4,7 @@ name: MegaJob
 repo: lioilsources/MegaJob
 tagline: Rekonstrukce bez obvolávání — řemeslníci, harmonogram a dozor na dálku na jednom místě
 featured: false
+pilot: rekonstrukce
 visuals: {n} návrhů obrazovek a toků. Jsou to wireframy, ne snímky hotové aplikace — MegaJob se teprve staví.
 langs: cs,en
 desktop: Web

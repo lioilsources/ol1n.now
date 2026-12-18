@@ -23,6 +23,8 @@ borrowed from the store by path (`screenshots/terrareality/…`, `screenshots/pr
 renaming a raw file there breaks the business page too — the build warns about it. The
 Školy panel's SwypeKids shots broke exactly that way when that gallery was renumbered. The catch that comes with it: `show()`
 treats every hash as an offer id, so the page must not use other in-page anchors.
+App pages link the offers by that id too (`pilot:` in `apps/<slug>/meta.md`, see `docs/apps.md`),
+so renaming an offer's `data-skin` means renaming it there as well; `make test` catches a miss.
 
 The build also puts a non-breaking space after one-letter Czech prepositions in
 these pages (never in the generated store pages).

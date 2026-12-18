@@ -4,6 +4,7 @@ name: TerraReality
 repo:
 tagline: Pronájem bytu od hledání na mapě po zaplacený nájem — pro majitele, nájemníky i provozovatele
 featured: false
+pilot: reality
 desktop: Web
 mobile: android,ios
 langs: cs,en,ar,bn,ca,da,de,el,es,fi,fr,gu,he,hi,hr,hu,id,it,ja,kn,ko,ml,mr,ms,nb,nl,or,pa,pl,pt-BR,pt-PT,ro,ru,sk,sl,sv,ta,te,th,tr,uk,ur,vi,zh-Hans,zh-Hant

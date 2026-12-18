@@ -40,6 +40,7 @@ Volitelně přidej `apps/<slug>/icon.png` (čtvercová ikona). Hotovo — build 
 | `repo` | `owner/repo` na GitHubu (odkud se tahají release artefakty) |
 | `tagline` | Krátký popisek na kartě |
 | `featured` | `true` = badge „Doporučeno" |
+| `pilot` | id nabídky na `/business` (`data-skin` jejího panelu, např. `gastro`): stránka appky dostane štítek „Hledám pilot“ a tlačítko „Chci pilot“ na tu nabídku (volitelné) |
 | `desktop` | CSV platforem: `macos,windows,linux` |
 | `mobile` | CSV platforem: `android,ios` |
 | `artifacts` | CSV bucketů pro `make fetch`; default `macos,windows,linux,android`. `mod` = platformově neutrální `.zip` (Luanti mod) |
