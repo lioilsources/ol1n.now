@@ -40,8 +40,14 @@ Por enquanto a versão de teste é só para **Android**. Ela roda com uma empres
 
 **O que ainda não esperar**
 
-- Sem internet o app não funciona; o modo offline vem depois.
+- Sem internet não dá para iniciar nem parar uma medição. Quando não houver sinal, anote o horário e tente de novo mais tarde.
 - Uma medição esquecida não para sozinha; pare manualmente.
 - Ainda não há versão de iPhone para testers.
+- A folha de ponto não pode ser baixada do app como arquivo.
+- Uma obra com local e a atribuição de pessoas não podem ser criadas no app; quem as cria é um administrador, a partir de um arquivo. Uma obra criada no app não tem local, e a localização não é verificada nela.
+- A localização só é verificada ao iniciar a medição, não ao parar.
+- Um registro não pode ser corrigido no app.
+- Não há recuperação de senha; um administrador fornece uma nova senha.
+- As mensagens de erro são, em alguns pontos, técnicas e em inglês.
 
 Mande bugs ou ideias para quem te convidou: o que você estava fazendo, o que aconteceu e com qual conta. Uma captura de tela ajuda muito.

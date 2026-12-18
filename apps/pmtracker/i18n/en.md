@@ -40,8 +40,14 @@ The test version is only for **Android** for now. It runs against a demo company
 
 **What not to expect yet**
 
-- The app doesn't work without internet; offline mode will come later.
+- Without internet you can't start or stop a session. When there's no signal, write down the time and try again later.
 - A forgotten session doesn't stop on its own; stop it manually.
 - There's no iPhone version for testers yet.
+- The timesheet can't be downloaded from the app as a file.
+- A job with a location and the assignment of people can't be set up in the app; an administrator creates them from a file. A job created in the app has no location, so location isn't verified for it.
+- Location is verified only when a session starts, not when it stops.
+- An entry can't be corrected in the app.
+- There's no password reset; an administrator issues a new password.
+- Error messages are technical in places and in English.
 
 Send bugs or ideas to the person who invited you: what you were doing, what happened and which account you used. A screenshot helps a lot.

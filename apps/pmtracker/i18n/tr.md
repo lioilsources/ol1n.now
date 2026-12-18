@@ -40,8 +40,14 @@ Test sürümü şimdilik yalnızca **Android** için. Uydurma kişiler ve iki i�
 
 **Henüz neler beklememeli**
 
-- Uygulama internetsiz çalışmaz, çevrimdışı mod daha sonra gelecek.
+- İnternet olmadan ölçüm ne başlatılabilir ne de durdurulabilir. Sinyal yoksa saati not et ve daha sonra yeniden dene.
 - Unutulan ölçüm kendiliğinden durmaz, elle durdur.
 - Test kullanıcıları için iPhone sürümü henüz yok.
+- Puantaj uygulamadan dosya olarak indirilemez.
+- Yeri olan bir iş ve kişilerin atanması uygulamada yapılamaz; bunları bir sistem yöneticisi dosyadan oluşturur. Uygulamada oluşturulan işin yeri yoktur ve o işte konum doğrulanmaz.
+- Konum yalnızca ölçüm başlatılırken doğrulanır, durdurulurken doğrulanmaz.
+- Kayıt uygulamada düzeltilemez.
+- Şifre sıfırlama yok; yeni şifreyi bir sistem yöneticisi verir.
+- Hata mesajları yer yer teknik ve İngilizce.
 
 Hataları veya fikirleri seni davet eden kişiye gönder: ne yapıyordun, ne oldu ve hangi hesapla. Bir ekran görüntüsü çok yardımcı olur.

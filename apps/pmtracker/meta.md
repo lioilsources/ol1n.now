@@ -77,9 +77,18 @@ k testování pozval.
 
 **Co zatím nečekat**
 
-- Bez internetu aplikace nefunguje, offline režim přijde později.
+- Bez internetu nejde měření zahájit ani ukončit. Když není signál, zapiš si
+  čas a zkus to později.
 - Zapomenuté měření se samo nezastaví, zastav ho ručně.
 - Verze pro iPhone zatím pro testery není.
+- Výkaz nejde z aplikace stáhnout jako soubor.
+- Zakázku s místem a přiřazení lidí nejde udělat v aplikaci; zakládá je správce
+  ze souboru. Zakázka založená v aplikaci místo nemá a poloha se u ní
+  neověřuje.
+- Poloha se ověřuje jen při zahájení měření, při ukončení ne.
+- Záznam nejde v aplikaci opravit.
+- Obnova hesla není; nové heslo vydá správce.
+- Chybové hlášky jsou místy technické a anglicky.
 
 Chybu nebo nápad pošli tomu, kdo tě pozval: co jsi dělal, co se stalo a pod
 jakým účtem. Snímek obrazovky hodně pomůže.

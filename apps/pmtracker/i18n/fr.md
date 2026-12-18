@@ -40,8 +40,14 @@ Pour l'instant, la version de test n'existe que pour **Android**. Elle tourne su
 
 **Ce qu'il ne faut pas encore attendre**
 
-- Sans internet, l'app ne fonctionne pas ; le mode hors ligne viendra plus tard.
+- Sans internet, impossible de démarrer ou d'arrêter un pointage. Quand il n'y a pas de réseau, note l'heure et réessaie plus tard.
 - Un pointage oublié ne s'arrête pas tout seul ; arrête-le à la main.
 - Il n'y a pas encore de version iPhone pour les testeurs.
+- La feuille de temps ne peut pas être téléchargée depuis l'app sous forme de fichier.
+- Un chantier avec son lieu et l'affectation des personnes ne peuvent pas être créés dans l'app ; un administrateur les crée à partir d'un fichier. Un chantier créé dans l'app n'a pas de lieu et la position n'y est pas vérifiée.
+- La position n'est vérifiée qu'au démarrage du pointage, pas à l'arrêt.
+- Une saisie ne peut pas être corrigée dans l'app.
+- Il n'y a pas de réinitialisation du mot de passe ; un administrateur fournit un nouveau mot de passe.
+- Les messages d'erreur sont par endroits techniques et en anglais.
 
 Envoie bugs et idées à la personne qui t'a invité : ce que tu faisais, ce qui s'est passé et avec quel compte. Une capture d'écran aide beaucoup.

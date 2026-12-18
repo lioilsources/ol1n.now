@@ -40,8 +40,14 @@ Testversjonen finnes foreløpig bare for **Android**. Den kjører mot et testfir
 
 **Dette skal du ikke vente deg ennå**
 
-- Uten internett virker ikke appen; frakoblet modus kommer senere.
+- Uten internett kan en måling verken startes eller stoppes. Når det ikke er dekning, skriv ned klokkeslettet og prøv igjen senere.
 - En glemt måling stopper ikke av seg selv; stopp den manuelt.
 - Det finnes ennå ingen iPhone-versjon for testere.
+- Timelisten kan ikke lastes ned fra appen som en fil.
+- Et oppdrag med sted og tildeling av personer kan ikke opprettes i appen; en administrator oppretter dem fra en fil. Et oppdrag som er opprettet i appen, har ikke noe sted, og posisjonen kontrolleres ikke for det.
+- Posisjonen kontrolleres bare når målingen startes, ikke når den stoppes.
+- En registrering kan ikke rettes i appen.
+- Det finnes ingen tilbakestilling av passord; en administrator gir ut et nytt passord.
+- Feilmeldinger er enkelte steder tekniske og på engelsk.
 
 Send feil eller ideer til den som inviterte deg: hva du gjorde, hva som skjedde og hvilken konto du brukte. Et skjermbilde hjelper mye.

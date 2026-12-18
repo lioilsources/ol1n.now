@@ -40,8 +40,14 @@ Preizkusna različica je zaenkrat samo za **Android**. Teče na preizkusnem podj
 
 **Česa še ne pričakovati**
 
-- Brez interneta aplikacija ne deluje, način brez povezave pride pozneje.
+- Brez interneta merjenja ni mogoče ne začeti ne ustaviti. Ko ni signala, si zapiši čas in poskusi pozneje.
 - Pozabljeno merjenje se ne ustavi samo, ustavi ga ročno.
 - Različice za iPhone za preizkuševalce še ni.
+- Evidence ni mogoče prenesti iz aplikacije kot datoteko.
+- Naročila z mestom in razporeditve ljudi ni mogoče ustvariti v aplikaciji; ustvari ju skrbnik iz datoteke. Naročilo, ustvarjeno v aplikaciji, nima mesta, zato se lokacija pri njem ne preverja.
+- Lokacija se preverja samo ob začetku merjenja, ob ustavitvi ne.
+- Zapisa v aplikaciji ni mogoče popraviti.
+- Ponastavitve gesla ni; novo geslo izda skrbnik.
+- Sporočila o napakah so ponekod tehnična in v angleščini.
 
 Napako ali idejo pošlji tistemu, ki te je povabil: kaj si počel, kaj se je zgodilo in s katerim računom. Posnetek zaslona zelo pomaga.

@@ -40,8 +40,14 @@ Testiversio on toistaiseksi vain **Androidille**. Se toimii testiyrityksellä �
 
 **Mitä ei vielä kannata odottaa**
 
-- Ilman internetiä sovellus ei toimi, offline-tila tulee myöhemmin.
+- Ilman internetiä mittausta ei voi aloittaa eikä pysäyttää. Kun kenttää ei ole, kirjoita aika muistiin ja yritä myöhemmin uudelleen.
 - Unohtunut mittaus ei pysähdy itsestään, pysäytä se käsin.
 - iPhone-versiota testaajille ei vielä ole.
+- Tuntikirjausta ei voi ladata sovelluksesta tiedostona.
+- Kohdetta, jolla on paikka, ja ihmisten määräämistä kohteisiin ei voi tehdä sovelluksessa; ylläpitäjä luo ne tiedostosta. Sovelluksessa luodulla kohteella ei ole paikkaa, eikä sijaintia tarkisteta sen kohdalla.
+- Sijainti tarkistetaan vain mittausta aloitettaessa, ei pysäytettäessä.
+- Merkintää ei voi korjata sovelluksessa.
+- Salasanan palautusta ei ole; uuden salasanan antaa ylläpitäjä.
+- Virheilmoitukset ovat paikoin teknisiä ja englanninkielisiä.
 
 Lähetä virheet ja ideat sille, joka kutsui sinut: mitä teit, mitä tapahtui ja millä tilillä. Kuvakaappaus auttaa paljon.

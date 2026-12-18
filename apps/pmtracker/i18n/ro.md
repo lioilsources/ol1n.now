@@ -40,8 +40,14 @@ Deocamdată versiunea de test e doar pentru **Android**. Rulează pe o firmă de
 
 **La ce să nu te aștepți încă**
 
-- Fără internet aplicația nu funcționează; modul offline vine mai târziu.
+- Fără internet, o măsurătoare nu poate fi nici pornită, nici oprită. Când nu ai semnal, notează ora și încearcă mai târziu.
 - O măsurătoare uitată nu se oprește singură; oprește-o manual.
 - Încă nu există versiune de iPhone pentru testeri.
+- Foaia de pontaj nu poate fi descărcată din aplicație ca fișier.
+- O lucrare cu loc și repartizarea oamenilor nu pot fi create în aplicație; le creează un administrator dintr-un fișier. O lucrare creată în aplicație nu are loc, iar locația nu se verifică pentru ea.
+- Locația se verifică doar la pornirea măsurătorii, nu și la oprire.
+- O înregistrare nu poate fi corectată în aplicație.
+- Nu există recuperare a parolei; o parolă nouă o dă un administrator.
+- Mesajele de eroare sunt pe alocuri tehnice și în engleză.
 
 Trimite erorile sau ideile celui care te-a invitat: ce făceai, ce s-a întâmplat și cu ce cont. O captură de ecran ajută mult.
