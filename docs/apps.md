@@ -144,9 +144,14 @@ apps/display/build/web` in that repo (scenarios `empty`, `few`, `rush`, clock fr
 borrows them by path; its status section lists what the pilot still has to verify — update it
 when the pilot happens.
 
-**megajob** (MegaJob, added 2026-11-27) is a product that does not exist yet: a renovation
-coordination tool (plan in the MegaJob project's `Prompts/`). `repo:` and `artifacts:` are empty,
-so the page shows „Buildy brzy k dispozici“ and no store badge. Everything on it is a wireframe:
+**megajob** (MegaJob, added 2026-11-27) is a renovation coordination tool (plan in the MegaJob
+project's `Prompts/`). Since 2026-12-18 the page no longer says that the app does not exist: the
+app is in closed testing (TestFlight), with no tag, no GitHub Release and no store listing, so
+`artifacts:` and the store keys stay empty and the page shows „Buildy brzy k dispozici“ and no
+store badge. The status text must not promise sign-in by SMS code: there is no SMS gateway yet
+and only phone numbers entered on the server can sign in. Real screenshots are not on the page
+yet; they will be shot from the demo job described in the MegaJob repo's `docs/demo.md`.
+Everything pictured is still a wireframe:
 the visuals gallery and `pages/features.html` are rendered from `apps/megajob/wireframes/`
 (see `docs/galleries.md`), the screenshot sections stay empty on purpose, and names and
 addresses in the drafts are made up. `icon.png` is a placeholder (white M on #2f6fed).
