@@ -26,6 +26,10 @@ treats every hash as an offer id, so the page must not use other in-page anchors
 App pages link the offers by that id too (`pilot:` in `apps/<slug>/meta.md`, see `docs/apps.md`),
 so renaming an offer's `data-skin` means renaming it there as well; `make test` catches a miss.
 
+Pilot prices: `rekonstrukce` has been free from the start; since 2026-12-18 the pilots of `firmy`,
+`reality` and `gastro` are free too (price row „zdarma“, JSON-LD offer price 0; `gastro` also says
+that the hardware for the pilot is supplied). Setup and running prices did not change.
+
 The build also puts a non-breaking space after one-letter Czech prepositions in
 these pages (never in the generated store pages).
 
