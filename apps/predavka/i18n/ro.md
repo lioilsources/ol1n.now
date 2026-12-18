@@ -3,7 +3,7 @@ tagline: O bucătărie liniștită la ora de vârf — bucătarii aud comenzile,
 ---
 La ora de vârf, un restaurant pierde timp între bucătărie și sală. Bonurile se adună pe linie, ospătarii intră în bucătărie să întrebe când iese masa șapte, iar mâncarea care e gata se răcește la pass pentru că n-a observat-o nimeni. Předávka rezolvă asta fără să mai trebuiască cineva să se uite la alte ecrane: **bucătarii aud comenzile**, **ospătarii văd pe un singur ecran în câte minute vine ce și la ce masă**, iar mâncarea gata de la pass cere singură, după câteva minute, să fie ridicată.
 
-Totul rulează în restaurant pe un singur calculator mic: fără cloud, fără abonament lunar pentru servere și în cehă. Dacă pică internetul, serviciul merge mai departe.
+Totul rulează în restaurant pe un singur calculator mic: fără cloud, fără abonament lunar pentru servere și în cehă. Dacă pică internetul, serviciul merge mai departe. Lunar se plătesc doar operarea și mentenanța (actualizări și ajustări); prețul este în [oferta pentru restaurante](business.en.html#gastro).
 
 ### Bucătăria aude, nu trebuie să citească
 

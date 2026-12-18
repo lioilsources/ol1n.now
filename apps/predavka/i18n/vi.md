@@ -3,7 +3,7 @@ tagline: Bếp bình tĩnh giờ cao điểm — đầu bếp nghe đơn, phục
 ---
 Vào giờ cao điểm, nhà hàng mất thời gian giữa bếp và khu phục vụ. Phiếu order chồng chất ở dây chuyền, phục vụ chạy vào bếp hỏi khi nào bàn bảy có món, còn món đã xong thì nguội ở quầy ra món vì không ai để ý. Předávka giải quyết chuyện này mà không bắt ai phải nhìn thêm màn hình: **đầu bếp nghe thấy đơn**, **phục vụ nhìn một màn hình là biết bao nhiêu phút nữa món nào đến và cho bàn nào**, còn món đã xong ở quầy ra món sau vài phút sẽ tự nhắc người đến lấy.
 
-Mọi thứ chạy ngay trong nhà hàng trên một máy tính nhỏ: không cloud, không phí máy chủ hằng tháng, và bằng tiếng Séc. Khi mất internet, việc phục vụ vẫn tiếp tục.
+Mọi thứ chạy ngay trong nhà hàng trên một máy tính nhỏ: không cloud, không phí máy chủ hằng tháng, và bằng tiếng Séc. Khi mất internet, việc phục vụ vẫn tiếp tục. Hằng tháng chỉ phải trả phí vận hành và bảo trì (cập nhật và điều chỉnh); giá có trong [đề nghị dành cho nhà hàng](business.vi.html#gastro).
 
 ### Bếp nghe, không cần đọc
 

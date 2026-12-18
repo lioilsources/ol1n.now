@@ -3,7 +3,7 @@ tagline: Uma cozinha tranquila na hora de ponta — os cozinheiros ouvem os pedi
 ---
 Na hora de ponta, um restaurante perde tempo entre a cozinha e a sala. Os talões acumulam-se na linha, os empregados de mesa vão à cozinha perguntar quando sai a mesa sete, e a comida que já está pronta arrefece no passe porque ninguém deu por ela. O Předávka resolve isto sem obrigar ninguém a olhar para mais ecrãs: **os cozinheiros ouvem os pedidos**, **a sala vê num único ecrã daqui a quantos minutos chega o quê e a que mesa**, e o prato pronto no passe pede sozinho para ser levantado ao fim de alguns minutos.
 
-Tudo corre no restaurante num único computador pequeno: sem nuvem, sem mensalidade de servidores e em checo. Se a internet falhar, o serviço continua.
+Tudo corre no restaurante num único computador pequeno: sem nuvem, sem mensalidade de servidores e em checo. Se a internet falhar, o serviço continua. Por mês paga-se apenas o funcionamento e a manutenção (atualizações e ajustes); o preço está na [oferta para restaurantes](business.en.html#gastro).
 
 ### A cozinha ouve, não precisa de ler
 

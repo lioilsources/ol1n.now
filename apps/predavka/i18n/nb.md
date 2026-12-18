@@ -3,7 +3,7 @@ tagline: Et rolig kjøkken i rushet — kokkene hører bestillingene, servitøre
 ---
 I rushet taper en restaurant tid mellom kjøkkenet og salen. Bongene hoper seg opp ved linjen, servitørene går inn på kjøkkenet for å spørre når bord sju blir klart, og mat som er ferdig, blir kald på passet fordi ingen så den. Předávka løser dette uten at noen må se på flere skjermer: **kokkene hører bestillingene**, **servitørene ser på én skjerm om hvor mange minutter hva kommer, og til hvilket bord**, og ferdig mat på passet sier selv fra etter noen minutter at den må hentes.
 
-Alt kjører i restauranten på én liten datamaskin: uten sky, uten månedsavgift for servere og på tsjekkisk. Faller internett ut, fortsetter servicen.
+Alt kjører i restauranten på én liten datamaskin: uten sky, uten månedsavgift for servere og på tsjekkisk. Faller internett ut, fortsetter servicen. Det eneste som betales månedlig, er drift og vedlikehold (oppdateringer og tilpasninger); prisen står i [tilbudet til restauranter](business.en.html#gastro).
 
 ### Kjøkkenet hører, trenger ikke lese
 

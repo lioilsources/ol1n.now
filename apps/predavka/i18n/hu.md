@@ -3,7 +3,7 @@ tagline: Nyugodt konyha csúcsidőben — a szakácsok hallják a rendeléseket,
 ---
 Csúcsidőben az étteremben idő vész el a konyha és a vendégtér között. A blokkok halmozódnak a soron, a felszolgálók bejárnak a konyhára megkérdezni, mikor lesz kész a hetes asztal, a már elkészült étel pedig kihűl a pultnál, mert senki sem vette észre. A Předávka ezt úgy oldja meg, hogy senkinek sem kell még több képernyőt néznie: **a szakácsok hallják a rendeléseket**, **a felszolgálók egyetlen kijelzőn látják, hány perc múlva mi érkezik és melyik asztalhoz**, a kész étel pedig néhány perc után magától szól, hogy vigyék el.
 
-Minden az étteremben fut, egyetlen kis számítógépen: felhő nélkül, havi szerverdíj nélkül, csehül. Ha leáll az internet, a szolgáltatás tovább működik.
+Minden az étteremben fut, egyetlen kis számítógépen: felhő nélkül, havi szerverdíj nélkül, csehül. Ha leáll az internet, a szolgáltatás tovább működik. Havonta csak az üzemeltetésért és a karbantartásért (frissítések és módosítások) kell fizetni; az ár az [éttermeknek szóló ajánlatban](business.hu.html#gastro) található.
 
 ### A konyha hallja, nem kell olvasnia
 

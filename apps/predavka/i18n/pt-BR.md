@@ -3,7 +3,7 @@ tagline: Uma cozinha tranquila no horário de pico — os cozinheiros ouvem os p
 ---
 No horário de pico, o restaurante perde tempo entre a cozinha e o salão. As comandas se acumulam na linha, os garçons entram na cozinha para perguntar quando sai a mesa sete, e a comida que já está pronta esfria no passe porque ninguém viu. O Předávka resolve isso sem ninguém precisar olhar para mais telas: **os cozinheiros ouvem os pedidos**, **o salão vê em uma única tela em quantos minutos chega o quê e para qual mesa**, e o prato pronto no passe pede sozinho para ser retirado depois de alguns minutos.
 
-Tudo roda no restaurante em um único computador pequeno: sem nuvem, sem mensalidade de servidores e em tcheco. Se a internet cair, o serviço continua.
+Tudo roda no restaurante em um único computador pequeno: sem nuvem, sem mensalidade de servidores e em tcheco. Se a internet cair, o serviço continua. Por mês paga-se apenas a operação e a manutenção (atualizações e ajustes); o preço está na [oferta para restaurantes](business.pt-BR.html#gastro).
 
 ### A cozinha escuta, não precisa ler
 

@@ -3,7 +3,7 @@ tagline: Spokojna kuchnia w godzinach szczytu — kucharze słyszą zamówienia,
 ---
 W godzinach szczytu restauracja traci czas między kuchnią a salą. Bony piętrzą się przy linii, kelnerzy chodzą do kuchni pytać, kiedy będzie stolik siedem, a gotowe dania stygną na wydawce, bo nikt ich nie zauważył. Předávka rozwiązuje to bez dodatkowego wpatrywania się w ekrany: **kucharze słyszą zamówienia**, **kelnerzy widzą na jednym wyświetlaczu, za ile minut co przyjdzie i na który stolik**, a gotowe danie na wydawce po kilku minutach samo upomina się o odbiór.
 
-Wszystko działa w restauracji na jednym małym komputerze: bez chmury, bez miesięcznych opłat za serwery i po czesku. Gdy padnie internet, serwis działa dalej.
+Wszystko działa w restauracji na jednym małym komputerze: bez chmury, bez miesięcznych opłat za serwery i po czesku. Gdy padnie internet, serwis działa dalej. Co miesiąc płaci się tylko za obsługę i utrzymanie (aktualizacje i zmiany); cena jest w [ofercie dla restauracji](business.pl.html#gastro).
 
 ### Kuchnia słyszy, nie musi czytać
 

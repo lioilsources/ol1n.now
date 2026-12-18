@@ -3,7 +3,7 @@ tagline: Una cuina tranquil·la a l'hora punta: els cuiners senten les comandes 
 ---
 A l'hora punta, un restaurant perd temps entre la cuina i la sala. Els tiquets s'amunteguen a la línia, els cambrers entren a la cuina a preguntar quan surt la taula set, i el menjar que ja està fet es refreda al pass perquè ningú no se n'ha adonat. Předávka ho resol sense haver de mirar més pantalles: **els cuiners senten les comandes**, **la sala veu en una sola pantalla en quants minuts arriba què i a quina taula**, i el plat acabat al pass avisa tot sol, al cap d'uns minuts, que cal recollir-lo.
 
-Tot funciona al restaurant amb un sol ordinador petit: sense núvol, sense quota mensual per servidors i en txec. Si cau internet, el servei continua.
+Tot funciona al restaurant amb un sol ordinador petit: sense núvol, sense quota mensual per servidors i en txec. Si cau internet, el servei continua. L'únic pagament mensual és pel funcionament i el manteniment (actualitzacions i ajustos); el preu és a l'[oferta per a restaurants](business.en.html#gastro).
 
 ### La cuina escolta, no ha de llegir
 

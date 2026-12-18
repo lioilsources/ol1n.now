@@ -142,7 +142,11 @@ Flutter app's web build — fed by `go run ./tools/scenarios -serve :8093 -scena
 apps/display/build/web` in that repo (scenarios `empty`, `few`, `rush`, clock frozen), shot with
 `scripts/shoot.mjs` at 1280×800 @2x and 402×874 @3x. `pages/features.html` ("Jak to funguje")
 borrows them by path; its status section lists what the pilot still has to verify — update it
-when the pilot happens.
+when the pilot happens. The page promises "no monthly server fee"; since 2026-12-18 the sentence after it
+says that operation and maintenance are charged monthly and links the `gastro` offer (in `meta.md`,
+all 44 `i18n/<lang>.md` and `pages/features.html`; the link goes to `business.<lang>.html#gastro`
+where the offers are translated, else to the English page). No amount on the app page: the price
+lives in the offer only.
 
 **megajob** (MegaJob, added 2026-11-27) is a product that does not exist yet: a renovation
 coordination tool (plan in the MegaJob project's `Prompts/`). `repo:` and `artifacts:` are empty,

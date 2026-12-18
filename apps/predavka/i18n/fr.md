@@ -3,7 +3,7 @@ tagline: Une cuisine sereine au coup de feu — les cuisiniers entendent les com
 ---
 Au coup de feu, un restaurant perd du temps entre la cuisine et la salle. Les bons s'empilent sur la ligne, les serveurs viennent en cuisine demander quand la table sept sera prête, et les plats déjà prêts refroidissent au passe parce que personne ne les a remarqués. Předávka règle ça sans obliger personne à regarder plus d'écrans : **les cuisiniers entendent les commandes**, **la salle voit sur un seul écran dans combien de minutes arrive quoi et à quelle table**, et un plat prêt au passe réclame tout seul d'être envoyé au bout de quelques minutes.
 
-Tout tourne dans le restaurant sur un seul petit ordinateur : sans cloud, sans abonnement mensuel pour des serveurs, et en tchèque. Si internet tombe, le service continue.
+Tout tourne dans le restaurant sur un seul petit ordinateur : sans cloud, sans abonnement mensuel pour des serveurs, et en tchèque. Si internet tombe, le service continue. Seules l’exploitation et la maintenance (mises à jour et ajustements) se paient chaque mois ; le prix figure dans l’[offre pour les restaurants](business.fr.html#gastro).
 
 ### La cuisine écoute, elle n'a pas à lire
 

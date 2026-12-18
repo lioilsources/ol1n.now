@@ -3,7 +3,7 @@ tagline: Een rustige keuken in de spits — koks horen de bestellingen, de bedie
 ---
 In de spits gaat er in een restaurant tijd verloren tussen de keuken en de zaal. De bonnen stapelen zich op aan de lijn, de bediening loopt de keuken in om te vragen wanneer tafel zeven klaar is, en eten dat al klaar is wordt koud op de pass omdat niemand het zag. Předávka lost dat op zonder dat iemand naar nog meer schermen hoeft te kijken: **de koks horen de bestellingen**, **de bediening ziet op één scherm over hoeveel minuten wat naar welke tafel komt**, en klaar eten op de pass vraagt na een paar minuten vanzelf om opgehaald te worden.
 
-Alles draait in het restaurant op één kleine computer: zonder cloud, zonder maandelijkse kosten voor servers en in het Tsjechisch. Valt het internet uit, dan gaat de service gewoon door.
+Alles draait in het restaurant op één kleine computer: zonder cloud, zonder maandelijkse kosten voor servers en in het Tsjechisch. Valt het internet uit, dan gaat de service gewoon door. Maandelijks betaalt u alleen voor beheer en onderhoud (updates en aanpassingen); de prijs staat in het [aanbod voor restaurants](business.nl.html#gastro).
 
 ### De keuken luistert, hoeft niet te lezen
 

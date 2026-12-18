@@ -3,7 +3,7 @@ tagline: Ett lugnt kök under rusningen — kockarna hör beställningarna, serv
 ---
 Under rusningen förlorar en restaurang tid mellan köket och matsalen. Bongarna hopar sig vid linjen, servitörerna går in i köket för att fråga när bord sju blir klart, och mat som är färdig kallnar på passet för att ingen märkte den. Předávka löser det utan att någon behöver titta på fler skärmar: **kockarna hör beställningarna**, **serveringen ser på en enda skärm om hur många minuter vad kommer och till vilket bord**, och färdig mat på passet säger själv till efter ett par minuter att den ska hämtas.
 
-Allt körs i restaurangen på en enda liten dator: utan moln, utan månadsavgift för servrar och på tjeckiska. Går internet ner fortsätter servicen.
+Allt körs i restaurangen på en enda liten dator: utan moln, utan månadsavgift för servrar och på tjeckiska. Går internet ner fortsätter servicen. Det enda som betalas varje månad är drift och underhåll (uppdateringar och anpassningar); priset står i [erbjudandet för restauranger](business.en.html#gastro).
 
 ### Köket lyssnar, behöver inte läsa
 

@@ -21,7 +21,8 @@ a hotové jídlo si po pár minutách na předávce samo řekne o vyzvednutí.
 
 Všechno běží v restauraci na jednom malém počítači: bez cloudu, bez
 měsíčního poplatku za servery a v češtině. Při výpadku internetu služba běží
-dál.
+dál. Měsíčně se platí jen provoz a údržba (aktualizace a úpravy); cenu najdete
+v [nabídce pro restaurace](business.html#gastro).
 
 ### Kuchyň slyší, nemusí číst
 

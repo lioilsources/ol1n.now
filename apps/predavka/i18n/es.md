@@ -3,7 +3,7 @@ tagline: Una cocina tranquila en hora punta: los cocineros oyen las comandas y l
 ---
 En hora punta, un restaurante pierde tiempo entre la cocina y la sala. Las comandas se amontonan en la línea, los camareros entran en la cocina a preguntar cuándo sale la mesa siete y los platos que ya están listos se enfrían en el pase porque nadie se ha fijado en ellos. Předávka lo resuelve sin obligar a nadie a mirar más pantallas: **los cocineros oyen las comandas**, **la sala ve en una sola pantalla en cuántos minutos llega qué y a qué mesa**, y el plato terminado en el pase avisa solo, pasados unos minutos, de que hay que recogerlo.
 
-Todo funciona en el restaurante con un solo ordenador pequeño: sin nube, sin cuota mensual por servidores y en checo. Si se cae internet, el servicio sigue.
+Todo funciona en el restaurante con un solo ordenador pequeño: sin nube, sin cuota mensual por servidores y en checo. Si se cae internet, el servicio sigue. Lo único que se paga cada mes es el servicio y el mantenimiento (actualizaciones y ajustes); el precio está en la [oferta para restaurantes](business.es.html#gastro).
 
 ### La cocina escucha, no tiene que leer
 

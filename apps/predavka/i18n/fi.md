@@ -3,7 +3,7 @@ tagline: Rauhallinen keittiö ruuhkassa — kokit kuulevat tilaukset, salihenkil
 ---
 Ruuhkassa ravintolassa kuluu aikaa keittiön ja salin välillä. Bongit kasautuvat linjalle, tarjoilijat käyvät keittiössä kysymässä, milloin pöytä seitsemän on valmis, ja jo valmis ruoka jäähtyy passilla, koska kukaan ei huomannut sitä. Předávka ratkaisee tämän ilman, että kenenkään tarvitsee tuijottaa lisää näyttöjä: **kokit kuulevat tilaukset**, **tarjoilijat näkevät yhdeltä näytöltä, monenko minuutin päästä mitäkin tulee ja mihin pöytään**, ja valmis ruoka passilla pyytää itse muutaman minuutin päästä hakemaan sen.
 
-Kaikki toimii ravintolassa yhdellä pienellä tietokoneella: ilman pilveä, ilman kuukausimaksua palvelimista ja tšekiksi. Jos internet katkeaa, palvelu jatkuu.
+Kaikki toimii ravintolassa yhdellä pienellä tietokoneella: ilman pilveä, ilman kuukausimaksua palvelimista ja tšekiksi. Jos internet katkeaa, palvelu jatkuu. Kuukausittain maksetaan vain käytöstä ja ylläpidosta (päivitykset ja muutokset); hinta on [ravintoloiden tarjouksessa](business.en.html#gastro).
 
 ### Keittiö kuulee, ei tarvitse lukea
 
