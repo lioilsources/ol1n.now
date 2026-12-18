@@ -39,9 +39,10 @@ const offersFixture = `<!-- title: Offers -->
 </section>
 `
 
-// buildFixture builds a three-app site in a temp dir with the repo's real
+// buildFixture builds a four-app site in a temp dir with the repo's real
 // templates and catalogs: alpha looks for a pilot, beta does not, gamma names
-// an offer that does not exist. The offers page is translated to en and de only.
+// an offer that does not exist, delta looks for one and is Czech only. The
+// offers page is translated to en and de only.
 func buildFixture(t *testing.T) (*builder, func(name string) string) {
 	t.Helper()
 	root := t.TempDir()
@@ -50,7 +51,8 @@ func buildFixture(t *testing.T) (*builder, func(name string) string) {
 	write(t, root+"/apps/alpha/meta.md", meta("alpha", "Alpha", "langs: cs,en,de,sk\npilot: gastro\n"))
 	write(t, root+"/apps/beta/meta.md", meta("beta", "Beta", "langs: cs,en\n"))
 	write(t, root+"/apps/gamma/meta.md", meta("gamma", "Gamma", "langs: cs,en\npilot: panel-gastro\n"))
-	for _, a := range []string{"alpha", "beta", "gamma"} {
+	write(t, root+"/apps/delta/meta.md", meta("delta", "Delta", "pilot: firmy\n"))
+	for _, a := range []string{"alpha", "beta", "gamma", "delta"} {
 		write(t, root+"/apps/"+a+"/icon.png", "png")
 	}
 	for _, l := range []string{"", ".en", ".de"} {
@@ -136,6 +138,51 @@ func TestPilotCallOut(t *testing.T) {
 	for msg := range b.warned {
 		if !strings.HasPrefix(msg, `gamma: pilot: "panel-gastro" is not an offer on pages/business.`) {
 			t.Errorf("unexpected warning %q", msg)
+		}
+	}
+}
+
+// card is the index card of one app.
+func card(t *testing.T, index, slug string) string {
+	t.Helper()
+	for _, c := range strings.Split(index, `<a class="app-card"`)[1:] {
+		c = c[:strings.Index(c, "</a>")]
+		if strings.Contains(c, ` href="`+slug+`.`) {
+			return c
+		}
+	}
+	t.Fatalf("no card of %s", slug)
+	return ""
+}
+
+func TestPilotBadgeOnIndexCards(t *testing.T) {
+	_, page := buildFixture(t)
+	cases := []struct {
+		index string
+		badge map[string]string // slug -> badge text, "" = none
+	}{
+		{"index.html", map[string]string{"alpha": "Hledám pilot", "beta": "", "gamma": "", "delta": "Hledám pilot"}},
+		// delta has no English page: its Czech card still gets the index's own chrome
+		{"index.en.html", map[string]string{"alpha": "Seeking a pilot customer", "beta": "", "gamma": "", "delta": "Seeking a pilot customer"}},
+		{"index.sk.html", map[string]string{"alpha": "Hľadám pilotného zákazníka", "beta": "", "delta": "Hľadám pilotného zákazníka"}},
+	}
+	for _, c := range cases {
+		idx := page(c.index)
+		for slug, want := range c.badge {
+			got := card(t, idx, slug)
+			if want == "" {
+				if strings.Contains(got, "pilot") {
+					t.Errorf("%s: card of %s has a pilot badge", c.index, slug)
+				}
+				continue
+			}
+			if !strings.Contains(got, `<span class="badge pilot">`+want+`</span>`) {
+				t.Errorf("%s: card of %s lacks badge %q:\n%s", c.index, slug, want, got)
+			}
+			// the button belongs to the app page, never to a card
+			if strings.Contains(got, "pilot-cta") {
+				t.Errorf("%s: card of %s carries the button", c.index, slug)
+			}
 		}
 	}
 }

@@ -559,7 +559,10 @@ func (b *builder) build() {
 	var cards strings.Builder
 	azSeen := map[string]bool{}
 	cardOf := map[string]string{} // slug + "." + lang -> index card in that language
-	type fallback struct{ az, featured, desktop, mobile, name, tagline, icon string }
+	type fallback struct {
+		az, featured, desktop, mobile, name, tagline, icon string
+		pl                                                 pilot // resolved for the base language, like the card's link
+	}
 	fallbacks := map[string]fallback{}
 	indexLangs := []string{base}
 	var indexSlugs []string
@@ -588,7 +591,8 @@ func (b *builder) build() {
 			}
 		}
 		desktop, mobile := b.fm(meta, "desktop"), b.fm(meta, "mobile")
-		fallbacks[slug] = fallback{azid, featured, desktop, mobile, name, b.fm(meta, "tagline"), icon}
+		fallbacks[slug] = fallback{azid, featured, desktop, mobile, name, b.fm(meta, "tagline"), icon,
+			b.pilotOf(slug, b.fm(meta, "pilot"), base)}
 
 		for _, lang := range langs {
 			b.cat = b.loadCatalog(lang, b.tpl+"/i18n/"+base+".tsv", b.tpl+"/i18n/"+lang+".tsv", appdir+"/i18n/"+lang+".tsv")
@@ -604,10 +608,9 @@ func (b *builder) build() {
 			}
 			lname := fmL("name")
 			tagline := fmL("tagline")
-			// index cards keep the plain badges; the app's own page adds the pilot call-out
-			badges := b.badgesFrom(featured, "", desktop, mobile)
-			pl := b.pilotOf(slug, b.fm(meta, "pilot"))
-			heroBadges := b.badgesFrom(featured, b.pilotBadge(pl), desktop, mobile)
+			// the pilot badge rides on the index card and in the hero; the button is the hero's
+			pl := b.pilotOf(slug, b.fm(meta, "pilot"), lang)
+			badges := b.badgesFrom(featured, b.pilotBadge(pl), desktop, mobile)
 			// a declared language without a meta translation shows the Czech text
 			clang := ""
 			if lang != base && lmeta == meta {
@@ -642,7 +645,7 @@ func (b *builder) build() {
 			b.emitHead(&w, b.cat.tf("title.app", lname), headApp)
 			w.WriteString(pageTop(b.pageName("index", "", lang), b.cat.t("nav.all_apps"), lswApp))
 			fmt.Fprintf(&w, "<section class=\"app-hero\">\n  <div class=\"icon\">%s</div>\n  <div>\n    <h1>%s</h1>\n    <p class=\"tagline\"%s>%s</p>\n    <div class=\"badges\">%s</div>\n%s  </div>\n</section>\n",
-				icon, lname, clang, tagline, heroBadges, b.pilotButton(pl))
+				icon, lname, clang, tagline, badges, b.pilotButton(pl))
 			fmt.Fprintf(&w, "<section class=\"section\"><h2>%s</h2><div class=\"downloads\">\n", esc(b.cat.t("sec.downloads")))
 			sl := b.storeLinks(meta)
 			b.downloads(&w, slug, sl)
@@ -752,7 +755,7 @@ func (b *builder) build() {
 				}
 				f := fallbacks[slug]
 				fmt.Fprintf(&w, "<a class=\"app-card\"%s href=\"%s\" hreflang=\"%s\">\n  <div class=\"icon\">%s</div>\n  <h3 class=\"name\">%s</h3>\n  <p class=\"tagline\" lang=\"%s\" dir=\"ltr\">%s</p>\n  <div class=\"badges\">%s</div>\n</a>\n",
-					f.az, b.pageName(slug, "", base), base, f.icon, f.name, base, f.tagline, b.badgesFrom(f.featured, "", f.desktop, f.mobile))
+					f.az, b.pageName(slug, "", base), base, f.icon, f.name, base, f.tagline, b.badgesFrom(f.featured, b.pilotBadge(f.pl), f.desktop, f.mobile))
 			}
 		}
 		w.WriteString("</section>\n")
