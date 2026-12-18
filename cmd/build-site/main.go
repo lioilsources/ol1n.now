@@ -28,6 +28,7 @@ type builder struct {
 	headTpl, footTpl            []string
 	pages                       map[string]string // dist/*.html, written at the end
 	warnings                    int
+	warned                      map[string]bool // messages already printed (an app is built once per language)
 }
 
 func fatalf(format string, a ...any) {
@@ -38,6 +39,19 @@ func fatalf(format string, a ...any) {
 func warnf(b *builder, format string, a ...any) {
 	b.warnings++
 	fmt.Fprintf(os.Stderr, "  warning: "+format+"\n", a...)
+}
+
+// warnOnce is warnf for a finding that every language of an app would repeat.
+func warnOnce(b *builder, format string, a ...any) {
+	msg := fmt.Sprintf(format, a...)
+	if b.warned[msg] {
+		return
+	}
+	if b.warned == nil {
+		b.warned = map[string]bool{}
+	}
+	b.warned[msg] = true
+	warnf(b, "%s", msg)
 }
 
 func main() {
@@ -196,11 +210,14 @@ func (b *builder) iconHTML(slug, name string) string {
 	return ""
 }
 
-func (b *builder) badgesFrom(featured, desktop, mobile string) string {
+// badgesFrom: status badges first (featured, then `status`, the ready-made
+// pilot badge or ""), then the platforms.
+func (b *builder) badgesFrom(featured, status, desktop, mobile string) string {
 	out := ""
 	if featured == "true" {
 		out += `<span class="badge featured">` + esc(b.cat.t("badge.featured")) + "</span>"
 	}
+	out += status
 	for _, p := range ifsSplit(desktop, ",") {
 		l := p
 		switch p {
@@ -587,7 +604,10 @@ func (b *builder) build() {
 			}
 			lname := fmL("name")
 			tagline := fmL("tagline")
-			badges := b.badgesFrom(featured, desktop, mobile)
+			// index cards keep the plain badges; the app's own page adds the pilot call-out
+			badges := b.badgesFrom(featured, "", desktop, mobile)
+			pl := b.pilotOf(slug, b.fm(meta, "pilot"))
+			heroBadges := b.badgesFrom(featured, b.pilotBadge(pl), desktop, mobile)
 			// a declared language without a meta translation shows the Czech text
 			clang := ""
 			if lang != base && lmeta == meta {
@@ -621,8 +641,8 @@ func (b *builder) build() {
 			var w strings.Builder
 			b.emitHead(&w, b.cat.tf("title.app", lname), headApp)
 			w.WriteString(pageTop(b.pageName("index", "", lang), b.cat.t("nav.all_apps"), lswApp))
-			fmt.Fprintf(&w, "<section class=\"app-hero\">\n  <div class=\"icon\">%s</div>\n  <div>\n    <h1>%s</h1>\n    <p class=\"tagline\"%s>%s</p>\n    <div class=\"badges\">%s</div>\n  </div>\n</section>\n",
-				icon, lname, clang, tagline, badges)
+			fmt.Fprintf(&w, "<section class=\"app-hero\">\n  <div class=\"icon\">%s</div>\n  <div>\n    <h1>%s</h1>\n    <p class=\"tagline\"%s>%s</p>\n    <div class=\"badges\">%s</div>\n%s  </div>\n</section>\n",
+				icon, lname, clang, tagline, heroBadges, b.pilotButton(pl))
 			fmt.Fprintf(&w, "<section class=\"section\"><h2>%s</h2><div class=\"downloads\">\n", esc(b.cat.t("sec.downloads")))
 			sl := b.storeLinks(meta)
 			b.downloads(&w, slug, sl)
@@ -732,7 +752,7 @@ func (b *builder) build() {
 				}
 				f := fallbacks[slug]
 				fmt.Fprintf(&w, "<a class=\"app-card\"%s href=\"%s\" hreflang=\"%s\">\n  <div class=\"icon\">%s</div>\n  <h3 class=\"name\">%s</h3>\n  <p class=\"tagline\" lang=\"%s\" dir=\"ltr\">%s</p>\n  <div class=\"badges\">%s</div>\n</a>\n",
-					f.az, b.pageName(slug, "", base), base, f.icon, f.name, base, f.tagline, b.badgesFrom(f.featured, f.desktop, f.mobile))
+					f.az, b.pageName(slug, "", base), base, f.icon, f.name, base, f.tagline, b.badgesFrom(f.featured, "", f.desktop, f.mobile))
 			}
 		}
 		w.WriteString("</section>\n")

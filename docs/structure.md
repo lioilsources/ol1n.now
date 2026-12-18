@@ -4,7 +4,7 @@
 
 ```
 apps/<slug>/
-  meta.md              # YAML front-matter (name, repo, platforms, store links, icon_src) + Markdown description
+  meta.md              # YAML front-matter (name, repo, platforms, store links, icon_src, pilot) + Markdown description
   icon.png             # REQUIRED. 512x512. Missing = silent first-letter fallback, build stays green
   i18n/                # Optional, app-owned translations (see "Languages")
     <lang>.md          #   front-matter overrides (tagline, name) + translated description
