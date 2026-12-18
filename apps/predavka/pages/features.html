@@ -90,7 +90,7 @@
 <p>Reproduktor stojí na předávce, kde je víc slyšet než u odsávání. Mluví jen krátkými větami a číslo stolu je vždycky první:</p>
 <ul>
 <li><strong>Nová objednávka:</strong> „Stůl sedm: dvě svíčkové, jeden řízek.“ (s úpravou: „…, s úpravou.“)</li>
-<li><strong>Čeká na kuchaře</strong> (nikdo jídlo nevzal 2 minuty): „Stůl sedm, gril, čeká na kuchaře.“ Ozve se jednou za stůl a stanici.</li>
+<li><strong>Čeká na kuchaře</strong> (nikdo jídlo nevzal 2 minuty): „Stůl sedm, gril, čeká na kuchaře.“ Když na jedné stanici čeká víc stolů, zazní jedna věta za stanici s jejich počtem: „Gril, čeká pět stolů.“</li>
 <li><strong>Kompletní:</strong> „Stůl sedm, kompletní.“</li>
 <li><strong>Stárne na předávce</strong> (hotové jídlo stojí 3 minuty): „Stůl sedm hotovo, na předávce tři minuty.“ Opakuje se, dokud si ho někdo nevezme.</li>
 <li><strong>Další chod:</strong> „Stůl sedm, připravit hlavní.“</li>
@@ -196,10 +196,10 @@
 <div class="feat-text">
 <p>Předávka je <strong>funkční prototyp</strong>. Hotové a otestované v simulaci provozu: server, české hlášky, odposlech bonovací tiskárny, fronty, převzetí, odhady a jejich učení, chody, upozornění, nastavení a všechny displeje.</p>
 <p><strong>Zatím neověřené v ostrém provozu:</strong> srozumitelnost hlasu v hluku odsávání, ozvučení kuchyně více reproduktory, výkon na cílovém mini PC a čitelnost na skutečných televizích. To je náplň pilotu v jedné restauraci.</p>
-<p>Simulace špičky ukázala dvě věci, které se doladí před pilotem:</p>
+<p>Simulace špičky ukázala dvě slabá místa. Obě úpravy jsou hotové:</p>
 <ul>
-<li>Když se stejná stanice zasekne u více stolů najednou, hlášky „čeká na kuchaře“ se mají sloučit do jedné („Gril, čeká pět stolů“), aby nezablokovaly hlas na minutu a půl.</li>
-<li>Televize na placu se vejde zhruba šest stolů. Pro velké večery bude potřeba kompaktnější režim, aby byly vidět všechny.</li>
+<li>Když se stejná stanice zasekne u více stolů najednou, hlášky „čeká na kuchaře“ se sloučí do jedné věty s počtem stolů („Gril, čeká pět stolů“) a nezazní pět vět za sebou.</li>
+<li>Do šesti stolů má každý stůl na placu jeden velký řádek. Když je jich víc a obrazovka je dost široká (televize), plac se přepne na kompaktní mřížku a ukáže všechny stoly najednou bez posouvání: číslo stolu, čas a stav. Vyzkoušeno s 15 stoly; čitelnost mřížky na skutečné televizi zatím ověřená není.</li>
 </ul>
 </div>
 </div>
