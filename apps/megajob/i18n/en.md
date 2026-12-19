@@ -1,6 +1,6 @@
 ---
 tagline: Renovations without the phone marathon — tradespeople, schedule and remote oversight in one place
-visuals: {n} draft screens and flows. They are wireframes, not screenshots of a finished app — MegaJob is still being built. The drafts are in Czech.
+visuals: {n} draft screens and flows. They are wireframes, not screenshots of the app, which is still in closed testing. The drafts are in Czech.
 ---
 MegaJob is a tool for renovating flats and houses. It breaks a job into steps,
 staffs them with tradespeople, keeps the schedule and shows what is really
@@ -63,8 +63,13 @@ and anything paid will always be marked.
 
 ### Status
 
-In development. The first version is under way: a coordinator sets up a job
-in the web console and offers shifts, and a craftsperson takes or declines
-them in the app. It goes to the first testers soon. Arrival checks, the diary
-and remote oversight are next. Sharing spare capacity between coordinators,
-payments in plain sight and jobs without a coordinator come later.
+The app is in closed testing (TestFlight). It is not in the stores yet, and
+the Android version has not reached testers. A coordinator sets up a job in
+the web console and offers shifts. In the app, a tradesperson has shifts,
+arrival and departure, photos, the diary and voice notes. A customer sees
+days, photos and times; a coordinator sees the board of the day.
+
+Sign-in is for invited testers only for now.
+
+Sharing spare capacity between coordinators, payments in plain sight and jobs
+without a coordinator come later.

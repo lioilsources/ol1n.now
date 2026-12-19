@@ -148,9 +148,14 @@ all 44 `i18n/<lang>.md` and `pages/features.html`; the link goes to `business.<l
 where the offers are translated, else to the English page). No amount on the app page: the price
 lives in the offer only.
 
-**megajob** (MegaJob, added 2026-11-27) is a product that does not exist yet: a renovation
-coordination tool (plan in the MegaJob project's `Prompts/`). `repo:` and `artifacts:` are empty,
-so the page shows „Buildy brzy k dispozici“ and no store badge. Everything on it is a wireframe:
+**megajob** (MegaJob, added 2026-11-27) is a renovation coordination tool (plan in the MegaJob
+project's `Prompts/`). Since 2026-12-18 the page no longer says that the app does not exist: the
+app is in closed testing (TestFlight), with no tag, no GitHub Release and no store listing, so
+`artifacts:` and the store keys stay empty and the page shows „Buildy brzy k dispozici“ and no
+store badge. The status text says only „přihlášení“ with no method (no SMS code, no phone
+number): the sign-in method is changing to e-mail (owner's decision of 2026-12-19). Real screenshots are not on the page
+yet; they will be shot from the demo job described in the MegaJob repo's `docs/demo.md`.
+Everything pictured is still a wireframe:
 the visuals gallery and `pages/features.html` are rendered from `apps/megajob/wireframes/`
 (see `docs/galleries.md`), the screenshot sections stay empty on purpose, and names and
 addresses in the drafts are made up. `icon.png` is a placeholder (white M on #2f6fed).

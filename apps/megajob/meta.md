@@ -5,7 +5,7 @@ repo: lioilsources/MegaJob
 tagline: Rekonstrukce bez obvolávání — řemeslníci, harmonogram a dozor na dálku na jednom místě
 featured: false
 pilot: rekonstrukce
-visuals: {n} návrhů obrazovek a toků. Jsou to wireframy, ne snímky hotové aplikace — MegaJob se teprve staví.
+visuals: {n} návrhů obrazovek a toků. Jsou to wireframy, ne snímky z aplikace. Ta je zatím v uzavřeném testování.
 langs: cs,en
 desktop: Web
 mobile: android,ios
@@ -70,8 +70,13 @@ a placené bude vždy označené.
 
 ### Stav
 
-Ve vývoji. Rozpracovaná je první verze: koordinátor ve webové konzoli založí
-zakázku a nabídne šichty, řemeslník je v appce vezme nebo odmítne. K prvním
-testerům se dostane brzy. Ověření příchodu, deník a dozor na dálku jsou na řadě
-hned potom. Sdílení volných kapacit mezi koordinátory, platby na očích a zadání
-bez koordinátora přijdou později.
+Appka je v uzavřeném testování (TestFlight). V obchodech zatím není a verze pro
+Android se k testerům ještě nedostala. Koordinátor ve webové konzoli založí
+zakázku a nabídne šichty. Řemeslník má v appce šichty, příchod a odchod, fotky,
+deník a hlasové poznámky. Zákazník v ní vidí dny, fotky a časy, koordinátor
+nástěnku dne.
+
+Přihlášení je zatím jen pro pozvané testery.
+
+Sdílení volných kapacit mezi koordinátory, platby na očích a zadání bez
+koordinátora přijdou později.
