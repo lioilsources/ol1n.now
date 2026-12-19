@@ -13,7 +13,7 @@ Um membro da equipe registra tempo nas obras às quais está atribuído. Um gest
 
 ### Status
 
-É um MVP: já existem o modelo de dados, os papéis, a verificação da geocerca e as telas de login, medição, obras, escala, relatórios e administração. O modo offline para obras sem sinal está pronto, mas ainda não foi ativado, e o app ainda não roda em nenhuma empresa. Para entrar, você precisa de uma conta fornecida pelo seu empregador.
+É um MVP: já existem o modelo de dados, os papéis, a verificação da geocerca e as telas de login, medição, obras, escala, relatórios e administração. O modo offline para obras sem sinal ainda não existe, e o app ainda não roda em nenhuma empresa. Para entrar, você precisa de uma conta fornecida pelo seu empregador.
 
 ### Para beta testers
 

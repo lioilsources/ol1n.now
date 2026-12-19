@@ -13,7 +13,7 @@ Súradnice sa odošlú **len pri štarte a zastavení** merania. Server overí, 
 
 ### Stav
 
-Je to MVP: stojí dátový model, roly, overenie geofence a obrazovky pre prihlásenie, meranie, zákazky, rozpis, reporty a správu. Offline režim pre stavby bez signálu je pripravený, ale ešte nie je zapnutý, a aplikácia zatiaľ nebeží v žiadnej firme. Na prihlásenie potrebuješ účet od svojho zamestnávateľa.
+Je to MVP: stojí dátový model, roly, overenie geofence a obrazovky pre prihlásenie, meranie, zákazky, rozpis, reporty a správu. Offline režim pre stavby bez signálu zatiaľ nie je, a aplikácia zatiaľ nebeží v žiadnej firme. Na prihlásenie potrebuješ účet od svojho zamestnávateľa.
 
 ### Pre beta testerov
 

@@ -13,7 +13,7 @@ Un membru al echipei pontează timp pe lucrările la care e repartizat. Un manag
 
 ### Stadiu
 
-E un MVP: sunt gata modelul de date, rolurile, verificarea geofence-ului și ecranele de autentificare, măsurare, lucrări, repartizare, rapoarte și administrare. Modul offline pentru șantierele fără semnal e pregătit, dar încă nu e activat, iar aplicația încă nu rulează la nicio firmă. Ca să te autentifici, ai nevoie de un cont de la angajatorul tău.
+E un MVP: sunt gata modelul de date, rolurile, verificarea geofence-ului și ecranele de autentificare, măsurare, lucrări, repartizare, rapoarte și administrare. Modul offline pentru șantierele fără semnal încă nu există, iar aplicația încă nu rulează la nicio firmă. Ca să te autentifici, ai nevoie de un cont de la angajatorul tău.
 
 ### Pentru beta testeri
 

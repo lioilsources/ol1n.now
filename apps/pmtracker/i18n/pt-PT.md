@@ -13,7 +13,7 @@ Um membro da equipa regista tempo nas obras a que está atribuído. Um gestor ge
 
 ### Estado
 
-É um MVP: estão prontos o modelo de dados, os perfis, a verificação da geovedação e os ecrãs de início de sessão, medição, obras, escala, relatórios e administração. O modo offline para obras sem rede está preparado, mas ainda não está ativado, e a app ainda não funciona em nenhuma empresa. Para iniciar sessão, precisas de uma conta dada pelo teu empregador.
+É um MVP: estão prontos o modelo de dados, os perfis, a verificação da geovedação e os ecrãs de início de sessão, medição, obras, escala, relatórios e administração. O modo offline para obras sem rede ainda não existe, e a app ainda não funciona em nenhuma empresa. Para iniciar sessão, precisas de uma conta dada pelo teu empregador.
 
 ### Para beta testers
 

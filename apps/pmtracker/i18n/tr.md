@@ -13,7 +13,7 @@ Bir ekip üyesi atandığı işlerde süre tutar. Bir yönetici bunun yanında i
 
 ### Durum
 
-Bu bir MVP: veri modeli, roller, coğrafi sınır doğrulaması ve giriş, ölçüm, işler, personel planı, raporlar ve yönetim ekranları hazır. Çekmeyen şantiyeler için çevrimdışı mod hazır ama henüz açılmadı ve uygulama henüz hiçbir firmada çalışmıyor. Giriş için işvereninden alacağın bir hesap gerekiyor.
+Bu bir MVP: veri modeli, roller, coğrafi sınır doğrulaması ve giriş, ölçüm, işler, personel planı, raporlar ve yönetim ekranları hazır. Çekmeyen şantiyeler için çevrimdışı mod henüz yok ve uygulama henüz hiçbir firmada çalışmıyor. Giriş için işvereninden alacağın bir hesap gerekiyor.
 
 ### Beta test kullanıcıları için
 

@@ -13,7 +13,7 @@ A csapattag azokon a munkákon méri az idejét, amelyekhez be van osztva. A vez
 
 ### Állapot
 
-Ez egy MVP: kész az adatmodell, a szerepkörök, a geokerítés-ellenőrzés, valamint a bejelentkezés, mérés, munkák, beosztás, riportok és adminisztráció képernyői. A térerő nélküli építkezésekhez szánt offline mód elő van készítve, de még nincs bekapcsolva, és az app még egyetlen cégnél sem fut. A bejelentkezéshez a munkáltatódtól kapott fiók kell.
+Ez egy MVP: kész az adatmodell, a szerepkörök, a geokerítés-ellenőrzés, valamint a bejelentkezés, mérés, munkák, beosztás, riportok és adminisztráció képernyői. A térerő nélküli építkezésekhez szánt offline mód még nincs, és az app még egyetlen cégnél sem fut. A bejelentkezéshez a munkáltatódtól kapott fiók kell.
 
 ### Bétatesztelőknek
 

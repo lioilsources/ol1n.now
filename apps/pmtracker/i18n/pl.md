@@ -13,7 +13,7 @@ Członek zespołu rejestruje czas na zleceniach, do których jest przypisany. Ki
 
 ### Stan
 
-To MVP: gotowe są model danych, role, weryfikacja geofence i ekrany logowania, pomiaru, zleceń, grafiku, raportów i administracji. Tryb offline dla budów bez zasięgu jest przygotowany, ale jeszcze niewłączony, a aplikacja nie działa jeszcze w żadnej firmie. Do zalogowania potrzebujesz konta od swojego pracodawcy.
+To MVP: gotowe są model danych, role, weryfikacja geofence i ekrany logowania, pomiaru, zleceń, grafiku, raportów i administracji. Trybu offline dla budów bez zasięgu jeszcze nie ma, a aplikacja nie działa jeszcze w żadnej firmie. Do zalogowania potrzebujesz konta od swojego pracodawcy.
 
 ### Dla beta testerów
 

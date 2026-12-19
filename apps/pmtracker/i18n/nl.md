@@ -13,7 +13,7 @@ Een teamlid registreert tijd op de opdrachten waaraan het is toegewezen. Een lei
 
 ### Status
 
-Het is een MVP: het datamodel, de rollen, de geofencecontrole en de schermen voor inloggen, meten, opdrachten, planning, rapporten en beheer staan. Een offlinemodus voor bouwplaatsen zonder bereik is voorbereid, maar nog niet ingeschakeld, en de app draait nog bij geen enkel bedrijf. Om in te loggen heb je een account van je werkgever nodig.
+Het is een MVP: het datamodel, de rollen, de geofencecontrole en de schermen voor inloggen, meten, opdrachten, planning, rapporten en beheer staan. Een offlinemodus voor bouwplaatsen zonder bereik is er nog niet, en de app draait nog bij geen enkel bedrijf. Om in te loggen heb je een account van je werkgever nodig.
 
 ### Voor bètatesters
 

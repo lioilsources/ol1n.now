@@ -13,7 +13,7 @@ Et teammedlem fører tid på oppdragene det er tildelt. En leder administrerer i
 
 ### Status
 
-Det er en MVP: datamodellen, rollene, geogjerde-sjekken og skjermene for innlogging, måling, oppdrag, bemanningsplan, rapporter og administrasjon er på plass. Frakoblet modus for byggeplasser uten dekning er klar, men ennå ikke slått på, og appen er ennå ikke i bruk i noen bedrift. For å logge inn trenger du en konto fra arbeidsgiveren din.
+Det er en MVP: datamodellen, rollene, geogjerde-sjekken og skjermene for innlogging, måling, oppdrag, bemanningsplan, rapporter og administrasjon er på plass. Frakoblet modus for byggeplasser uten dekning finnes ikke ennå, og appen er ennå ikke i bruk i noen bedrift. For å logge inn trenger du en konto fra arbeidsgiveren din.
 
 ### For betatestere
 

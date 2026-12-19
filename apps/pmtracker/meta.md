@@ -37,8 +37,7 @@ klient.
 
 Je to MVP: stojí datový model, role, ověření geofence a obrazovky pro
 přihlášení, měření, zakázky, rozpis, reporty a správu. Offline režim pro stavby
-bez signálu je připravený, ale ještě není zapnutý, a aplikace zatím neběží
-u žádné firmy. Pro přihlášení potřebuje účet od svého zaměstnavatele.
+bez signálu zatím není a aplikace zatím neběží u žádné firmy. Pro přihlášení potřebuje účet od svého zaměstnavatele.
 
 ### Pro beta testery
 

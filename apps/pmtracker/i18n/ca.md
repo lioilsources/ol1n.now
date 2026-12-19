@@ -13,7 +13,7 @@ Un membre de l'equip registra temps a les obres a què està assignat. Un respon
 
 ### Estat
 
-És un MVP: hi ha el model de dades, els rols, la verificació de la geotanca i les pantalles d'inici de sessió, mesura, obres, assignació, informes i administració. El mode sense connexió per a obres sense cobertura està preparat però encara no activat, i l'app encara no funciona a cap empresa. Per iniciar sessió necessites un compte de la teva empresa.
+És un MVP: hi ha el model de dades, els rols, la verificació de la geotanca i les pantalles d'inici de sessió, mesura, obres, assignació, informes i administració. El mode sense connexió per a obres sense cobertura encara no existeix, i l'app encara no funciona a cap empresa. Per iniciar sessió necessites un compte de la teva empresa.
 
 ### Per als beta testers
 

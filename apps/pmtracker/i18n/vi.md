@@ -13,7 +13,7 @@ Thành viên nhóm chấm công trên những công trình mình được phân 
 
 ### Tình trạng
 
-Đây là bản MVP: đã có mô hình dữ liệu, vai trò, xác minh vùng địa lý và các màn hình đăng nhập, đo giờ, công trình, phân công, báo cáo và quản trị. Chế độ ngoại tuyến cho công trường không có sóng đã sẵn sàng nhưng chưa bật, và ứng dụng chưa chạy ở công ty nào. Để đăng nhập, bạn cần tài khoản do chủ lao động cấp.
+Đây là bản MVP: đã có mô hình dữ liệu, vai trò, xác minh vùng địa lý và các màn hình đăng nhập, đo giờ, công trình, phân công, báo cáo và quản trị. Chưa có chế độ ngoại tuyến cho công trường không có sóng, và ứng dụng chưa chạy ở công ty nào. Để đăng nhập, bạn cần tài khoản do chủ lao động cấp.
 
 ### Dành cho người thử nghiệm beta
 

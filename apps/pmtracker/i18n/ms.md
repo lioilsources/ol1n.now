@@ -13,7 +13,7 @@ Ahli pasukan merekod masa pada projek yang ditugaskan kepadanya. Pengurus turut 
 
 ### Status
 
-Ini MVP: model data, peranan, pengesahan geopagar dan skrin untuk log masuk, pengukuran, projek, jadual, laporan dan pentadbiran sudah tersedia. Mod luar talian untuk tapak binaan tanpa isyarat sudah disediakan tetapi belum diaktifkan, dan aplikasi ini belum digunakan di mana-mana syarikat. Untuk log masuk, anda memerlukan akaun daripada majikan anda.
+Ini MVP: model data, peranan, pengesahan geopagar dan skrin untuk log masuk, pengukuran, projek, jadual, laporan dan pentadbiran sudah tersedia. Mod luar talian untuk tapak binaan tanpa isyarat belum ada, dan aplikasi ini belum digunakan di mana-mana syarikat. Untuk log masuk, anda memerlukan akaun daripada majikan anda.
 
 ### Untuk penguji beta
 

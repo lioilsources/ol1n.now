@@ -13,7 +13,7 @@ Un membro del team registra il tempo sulle commesse a cui è assegnato. Un respo
 
 ### Stato
 
-È un MVP: ci sono il modello dei dati, i ruoli, la verifica del geofence e le schermate di accesso, misurazione, commesse, pianificazione, report e amministrazione. La modalità offline per i cantieri senza segnale è pronta ma non ancora attiva, e l'app non è ancora in uso presso nessuna azienda. Per accedere ti serve un account fornito dal tuo datore di lavoro.
+È un MVP: ci sono il modello dei dati, i ruoli, la verifica del geofence e le schermate di accesso, misurazione, commesse, pianificazione, report e amministrazione. La modalità offline per i cantieri senza segnale non c'è ancora, e l'app non è ancora in uso presso nessuna azienda. Per accedere ti serve un account fornito dal tuo datore di lavoro.
 
 ### Per i beta tester
 

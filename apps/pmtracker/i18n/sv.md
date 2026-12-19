@@ -13,7 +13,7 @@ En teammedlem registrerar tid på de uppdrag hen är tilldelad. En chef hanterar
 
 ### Status
 
-Det är en MVP: datamodellen, rollerna, geofence-kontrollen och skärmarna för inloggning, mätning, uppdrag, schema, rapporter och administration är på plats. Offlineläge för byggen utan täckning är förberett men ännu inte påslaget, och appen används ännu inte på något företag. För att logga in behöver du ett konto från din arbetsgivare.
+Det är en MVP: datamodellen, rollerna, geofence-kontrollen och skärmarna för inloggning, mätning, uppdrag, schema, rapporter och administration är på plats. Offlineläge för byggen utan täckning finns inte ännu, och appen används ännu inte på något företag. För att logga in behöver du ett konto från din arbetsgivare.
 
 ### För betatestare
 

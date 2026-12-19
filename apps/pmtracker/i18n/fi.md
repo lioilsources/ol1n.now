@@ -13,7 +13,7 @@ Tiimin jäsen kirjaa aikaa kohteisiin, joihin hänet on määrätty. Esihenkilö
 
 ### Tilanne
 
-Tämä on MVP: tietomalli, roolit, geoaidan tarkistus sekä kirjautumisen, mittauksen, kohteiden, työvuorojen, raporttien ja ylläpidon näkymät ovat valmiina. Offline-tila katvealueilla oleville työmaille on valmisteltu mutta ei vielä käytössä, eikä sovellus ole vielä käytössä yhdessäkään yrityksessä. Kirjautumiseen tarvitset tilin työnantajaltasi.
+Tämä on MVP: tietomalli, roolit, geoaidan tarkistus sekä kirjautumisen, mittauksen, kohteiden, työvuorojen, raporttien ja ylläpidon näkymät ovat valmiina. Offline-tila katvealueilla oleville työmaille puuttuu vielä, eikä sovellus ole vielä käytössä yhdessäkään yrityksessä. Kirjautumiseen tarvitset tilin työnantajaltasi.
 
 ### Beetatestaajille
 

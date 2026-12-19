@@ -13,7 +13,7 @@ Koordinate se šalju **samo pri pokretanju i zaustavljanju** mjerenja. Poslužit
 
 ### Stanje
 
-Ovo je MVP: gotovi su podatkovni model, uloge, provjera geoograde i zasloni za prijavu, mjerenje, naloge, raspored, izvještaje i administraciju. Izvanmrežni način za gradilišta bez signala pripremljen je, ali još nije uključen, a aplikacija još ne radi ni u jednoj tvrtki. Za prijavu ti treba račun od tvog poslodavca.
+Ovo je MVP: gotovi su podatkovni model, uloge, provjera geoograde i zasloni za prijavu, mjerenje, naloge, raspored, izvještaje i administraciju. Izvanmrežni način za gradilišta bez signala još ne postoji, a aplikacija još ne radi ni u jednoj tvrtki. Za prijavu ti treba račun od tvog poslodavca.
 
 ### Za beta testere
 

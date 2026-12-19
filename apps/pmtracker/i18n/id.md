@@ -13,7 +13,7 @@ Anggota tim mencatat waktu di proyek yang ditugaskan kepadanya. Manajer juga men
 
 ### Status
 
-Ini MVP: model data, peran, verifikasi geofence, dan layar untuk login, pengukuran, proyek, jadwal, laporan, serta administrasi sudah ada. Mode offline untuk lokasi proyek tanpa sinyal sudah disiapkan tetapi belum diaktifkan, dan aplikasinya belum dipakai di perusahaan mana pun. Untuk login, kamu perlu akun dari pemberi kerjamu.
+Ini MVP: model data, peran, verifikasi geofence, dan layar untuk login, pengukuran, proyek, jadwal, laporan, serta administrasi sudah ada. Mode offline untuk lokasi proyek tanpa sinyal belum ada, dan aplikasinya belum dipakai di perusahaan mana pun. Untuk login, kamu perlu akun dari pemberi kerjamu.
 
 ### Untuk penguji beta
 

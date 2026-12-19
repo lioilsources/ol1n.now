@@ -13,7 +13,7 @@ A team member tracks time on the jobs they're assigned to. A manager also manage
 
 ### Status
 
-It's an MVP: the data model, roles, geofence verification and the screens for sign-in, tracking, jobs, roster, reports and administration are in place. Offline mode for construction sites without signal is ready but not switched on yet, and the app isn't running at any company yet. To sign in, you need an account from your employer.
+It's an MVP: the data model, roles, geofence verification and the screens for sign-in, tracking, jobs, roster, reports and administration are in place. Offline mode for construction sites without signal doesn't exist yet, and the app isn't running at any company yet. To sign in, you need an account from your employer.
 
 ### For beta testers
 

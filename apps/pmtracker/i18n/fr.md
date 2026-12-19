@@ -13,7 +13,7 @@ Un membre de l'équipe pointe son temps sur les chantiers auxquels il est affect
 
 ### État
 
-C'est un MVP : le modèle de données, les rôles, la vérification du géorepérage et les écrans de connexion, de pointage, de chantiers, de planning, de rapports et d'administration sont en place. Le mode hors ligne pour les chantiers sans réseau est prêt mais pas encore activé, et l'app ne tourne encore dans aucune entreprise. Pour te connecter, il te faut un compte fourni par ton employeur.
+C'est un MVP : le modèle de données, les rôles, la vérification du géorepérage et les écrans de connexion, de pointage, de chantiers, de planning, de rapports et d'administration sont en place. Le mode hors ligne pour les chantiers sans réseau n'existe pas encore, et l'app ne tourne encore dans aucune entreprise. Pour te connecter, il te faut un compte fourni par ton employeur.
 
 ### Pour les bêta-testeurs
 

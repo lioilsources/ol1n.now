@@ -13,7 +13,7 @@ Ein Teammitglied erfasst Zeit auf den Aufträgen, denen es zugeordnet ist. Ein M
 
 ### Stand
 
-Es ist ein MVP: Datenmodell, Rollen, Geofence-Prüfung und die Bildschirme für Anmeldung, Zeitmessung, Aufträge, Personaleinsatz, Berichte und Verwaltung stehen. Ein Offline-Modus für Baustellen ohne Empfang ist vorbereitet, aber noch nicht eingeschaltet, und die App läuft noch bei keiner Firma. Zum Anmelden brauchst du ein Konto von deinem Arbeitgeber.
+Es ist ein MVP: Datenmodell, Rollen, Geofence-Prüfung und die Bildschirme für Anmeldung, Zeitmessung, Aufträge, Personaleinsatz, Berichte und Verwaltung stehen. Einen Offline-Modus für Baustellen ohne Empfang gibt es noch nicht, und die App läuft noch bei keiner Firma. Zum Anmelden brauchst du ein Konto von deinem Arbeitgeber.
 
 ### Für Betatester
 

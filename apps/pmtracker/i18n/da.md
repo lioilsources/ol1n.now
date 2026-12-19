@@ -13,7 +13,7 @@ Et teammedlem registrerer tid på de opgaver, det er tilknyttet. En leder admini
 
 ### Status
 
-Det er en MVP: datamodellen, rollerne, geofence-tjekket og skærmene til login, måling, opgaver, vagtplan, rapporter og administration er på plads. Offlinetilstand til byggepladser uden dækning er klar, men endnu ikke slået til, og appen kører endnu ikke i nogen virksomhed. For at logge ind skal du have en konto fra din arbejdsgiver.
+Det er en MVP: datamodellen, rollerne, geofence-tjekket og skærmene til login, måling, opgaver, vagtplan, rapporter og administration er på plads. Offlinetilstand til byggepladser uden dækning findes endnu ikke, og appen kører endnu ikke i nogen virksomhed. For at logge ind skal du have en konto fra din arbejdsgiver.
 
 ### Til betatestere
 

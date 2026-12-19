@@ -13,7 +13,7 @@ Koordinate se pošljejo **samo ob začetku in ustavitvi** merjenja. Strežnik pr
 
 ### Stanje
 
-To je MVP: pripravljeni so podatkovni model, vloge, preverjanje geoograje in zasloni za prijavo, merjenje, naročila, razpored, poročila in upravljanje. Način brez povezave za gradbišča brez signala je pripravljen, a še ni vklopljen, aplikacija pa še ne teče v nobenem podjetju. Za prijavo potrebuješ račun od svojega delodajalca.
+To je MVP: pripravljeni so podatkovni model, vloge, preverjanje geoograje in zasloni za prijavo, merjenje, naročila, razpored, poročila in upravljanje. Način brez povezave za gradbišča brez signala še ne obstaja, aplikacija pa še ne teče v nobenem podjetju. Za prijavo potrebuješ račun od svojega delodajalca.
 
 ### Za beta preizkuševalce
 

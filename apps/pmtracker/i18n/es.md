@@ -13,7 +13,7 @@ Un miembro del equipo registra tiempo en las obras a las que está asignado. Un 
 
 ### Estado
 
-Es un MVP: están listos el modelo de datos, los roles, la verificación de la geovalla y las pantallas de inicio de sesión, medición, obras, asignación de personal, informes y administración. El modo sin conexión para obras sin cobertura está preparado pero aún no activado, y la app todavía no funciona en ninguna empresa. Para iniciar sesión necesitas una cuenta de tu empresa.
+Es un MVP: están listos el modelo de datos, los roles, la verificación de la geovalla y las pantallas de inicio de sesión, medición, obras, asignación de personal, informes y administración. El modo sin conexión para obras sin cobertura todavía no existe, y la app todavía no funciona en ninguna empresa. Para iniciar sesión necesitas una cuenta de tu empresa.
 
 ### Para beta testers
 
