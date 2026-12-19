@@ -9,7 +9,7 @@ desktop: macos,windows,linux
 mobile: android,ios
 visuals: Ukázky nálepek složených v aplikaci a vzorníky sad písma.
 appstore:
-playstore:
+playstore: https://play.google.com/store/apps/details?id=com.ol1n.handwrittenStickers
 testflight:
 icon_src: handwritten_stickers/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png
 ---

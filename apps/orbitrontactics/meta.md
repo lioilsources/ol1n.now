@@ -8,8 +8,8 @@ langs: cs,en,ar,bn,ca,da,de,el,es,fi,fr,gu,he,hi,hr,hu,id,it,ja,kn,ko,ml,mr,ms,n
 featured: false
 desktop:
 mobile: android,ios
-appstore:
-playstore:
+appstore: https://apps.apple.com/app/id6786616881
+playstore: https://play.google.com/store/apps/details?id=com.ol1n.orbitronTactics
 testflight:
 play: https://lioilsources.github.io/OrbitronTactics/play/
 ---

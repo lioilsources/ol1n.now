@@ -8,8 +8,8 @@ desktop:
 mobile: android,ios
 artifacts: android
 langs: cs,en,ar,bn,ca,da,de,el,es,fi,fr,gu,he,hi,hr,hu,id,it,ja,kn,ko,ml,mr,ms,nb,nl,or,pa,pl,pt-BR,pt-PT,ro,ru,sk,sl,sv,ta,te,th,tr,uk,ur,vi,zh-Hans,zh-Hant
-appstore:
-playstore:
+appstore: https://apps.apple.com/app/id6825362297
+playstore: https://play.google.com/store/apps/details?id=com.ol1n.hajanek
 testflight:
 icon_src: app/assets/icon/icon.png
 ---

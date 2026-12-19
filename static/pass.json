@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "entitlement": "all_apps",
   "pass": {
     "name": "Ol1n Pass",
@@ -58,6 +58,148 @@
       "unlocks": [
         "15 filter collections"
       ],
+      "products": [
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.art_unlock",
+          "android": "com.ol1n.mirrorbooth.collection.art_unlock",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.fantasy_unlock",
+          "android": "com.ol1n.mirrorbooth.collection.fantasy_unlock",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.mosaic",
+          "android": "com.ol1n.mirrorbooth.collection.mosaic",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.halftone",
+          "android": "com.ol1n.mirrorbooth.collection.halftone",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.sketch",
+          "android": "com.ol1n.mirrorbooth.collection.sketch",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.optics",
+          "android": "com.ol1n.mirrorbooth.collection.optics",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.kaleido",
+          "android": "com.ol1n.mirrorbooth.collection.kaleido",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.tiles",
+          "android": "com.ol1n.mirrorbooth.collection.tiles",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.glitch",
+          "android": "com.ol1n.mirrorbooth.collection.glitch",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.vhs",
+          "android": "com.ol1n.mirrorbooth.collection.vhs",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.face",
+          "android": "com.ol1n.mirrorbooth.collection.face",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.layers",
+          "android": "com.ol1n.mirrorbooth.collection.layers",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.paint",
+          "android": "com.ol1n.mirrorbooth.collection.paint",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.color",
+          "android": "com.ol1n.mirrorbooth.collection.color",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.light",
+          "android": "com.ol1n.mirrorbooth.collection.light",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.all_unlock",
+          "android": "com.ol1n.mirrorbooth.collection.all_unlock",
+          "price_usd": 4.99,
+          "kind": "all_bundle",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.all_unlock_s1",
+          "android": "com.ol1n.mirrorbooth.collection.all_unlock_s1",
+          "price_usd": 3.99,
+          "kind": "all_bundle",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.all_unlock_s2",
+          "android": "com.ol1n.mirrorbooth.collection.all_unlock_s2",
+          "price_usd": 2.99,
+          "kind": "all_bundle",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.all_unlock_s3",
+          "android": "com.ol1n.mirrorbooth.collection.all_unlock_s3",
+          "price_usd": 1.99,
+          "kind": "all_bundle",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.mirrorbooth.collection.all_unlock_s4",
+          "android": "com.ol1n.mirrorbooth.collection.all_unlock_s4",
+          "price_usd": 0.99,
+          "kind": "all_bundle",
+          "verified": false
+        }
+      ],
       "kids": false,
       "pass_since": null,
       "notes": "Store state 2026-12-17. 15 collection unlocks (excl. all_unlock tiers and the two legacy consumables)."
@@ -73,6 +215,190 @@
       "unlock_value_usd": 13.86,
       "unlocks": [
         "14 ship skins"
+      ],
+      "products": [
+        {
+          "ios": "com.ol1n.kiran.skin_space_invaders",
+          "android": "com.ol1n.kiran.skin_space_invaders",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_asteroids",
+          "android": "com.ol1n.kiran.skin_asteroids",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_tempest",
+          "android": "com.ol1n.kiran.skin_tempest",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_river_raid",
+          "android": "com.ol1n.kiran.skin_river_raid",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_zaxxon",
+          "android": "com.ol1n.kiran.skin_zaxxon",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_twinbee",
+          "android": "com.ol1n.kiran.skin_twinbee",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_candy_drift",
+          "android": "com.ol1n.kiran.skin_candy_drift",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_rtype",
+          "android": "com.ol1n.kiran.skin_rtype",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_blazing_lazers",
+          "android": "com.ol1n.kiran.skin_blazing_lazers",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_abadox",
+          "android": "com.ol1n.kiran.skin_abadox",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_solar_striker",
+          "android": "com.ol1n.kiran.skin_solar_striker",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_axelay",
+          "android": "com.ol1n.kiran.skin_axelay",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_thunder_force",
+          "android": "com.ol1n.kiran.skin_thunder_force",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_star_fox",
+          "android": "com.ol1n.kiran.skin_star_fox",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_lords_of_thunder",
+          "android": "com.ol1n.kiran.skin_lords_of_thunder",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_tyrian_dos",
+          "android": "com.ol1n.kiran.skin_tyrian_dos",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_ikaruga",
+          "android": "com.ol1n.kiran.skin_ikaruga",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_gradius_v",
+          "android": "com.ol1n.kiran.skin_gradius_v",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_luftrausers",
+          "android": "com.ol1n.kiran.skin_luftrausers",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_nuclear_throne",
+          "android": "com.ol1n.kiran.skin_nuclear_throne",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skin_nex_machina",
+          "android": "com.ol1n.kiran.skin_nex_machina",
+          "price_usd": 0.99,
+          "kind": "single",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skins_all",
+          "android": "com.ol1n.kiran.skins_all",
+          "price_usd": 4.99,
+          "kind": "all_bundle",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skins_all_s1",
+          "android": "com.ol1n.kiran.skins_all_s1",
+          "price_usd": 3.99,
+          "kind": "all_bundle",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skins_all_s2",
+          "android": "com.ol1n.kiran.skins_all_s2",
+          "price_usd": 2.99,
+          "kind": "all_bundle",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skins_all_s3",
+          "android": "com.ol1n.kiran.skins_all_s3",
+          "price_usd": 1.99,
+          "kind": "all_bundle",
+          "verified": false
+        },
+        {
+          "ios": "com.ol1n.kiran.skins_all_s4",
+          "android": "com.ol1n.kiran.skins_all_s4",
+          "price_usd": 0.99,
+          "kind": "all_bundle",
+          "verified": false
+        }
       ],
       "kids": false,
       "pass_since": null,
@@ -236,6 +562,178 @@
       "kids": true,
       "pass_since": null,
       "notes": "Store state 2026-12-17. Kids Category: no login without a parental gate. No IAP today."
+    },
+    {
+      "slug": "metropole",
+      "name": "Metropole",
+      "ios_bundle_id": "com.ol1n.metropole",
+      "android_package": "com.ol1n.metropole",
+      "appstore_id": null,
+      "appstore_url": null,
+      "playstore_url": "https://play.google.com/store/apps/details?id=com.ol1n.metropole",
+      "unlock_value_usd": null,
+      "unlocks": [],
+      "kids": false,
+      "pass_since": null,
+      "notes": "Added 2026-12-19, Pass planned. Live on Google Play. Unlock value not checked yet."
+    },
+    {
+      "slug": "doggiowars",
+      "name": "DoggioWars",
+      "ios_bundle_id": "com.ol1n.doggiowars",
+      "android_package": "com.ol1n.doggiowarsgame",
+      "appstore_id": null,
+      "appstore_url": null,
+      "playstore_url": null,
+      "unlock_value_usd": null,
+      "unlocks": [],
+      "kids": false,
+      "pass_since": null,
+      "notes": "Added 2026-12-19, Pass planned. Not in the stores yet. Unlock value not checked yet."
+    },
+    {
+      "slug": "chemomat",
+      "name": "Alchymio",
+      "ios_bundle_id": "com.ol1n.chemomat",
+      "android_package": "com.ol1n.chemomat",
+      "appstore_id": null,
+      "appstore_url": null,
+      "playstore_url": null,
+      "unlock_value_usd": null,
+      "unlocks": [
+        "full version"
+      ],
+      "kids": true,
+      "pass_since": null,
+      "notes": "Added 2026-12-19, Pass planned. Not in the stores yet. Unlock value not checked yet."
+    },
+    {
+      "slug": "naproti",
+      "name": "Naproti",
+      "ios_bundle_id": "com.ol1n.naproti",
+      "android_package": "com.ol1n.naproti",
+      "appstore_id": null,
+      "appstore_url": null,
+      "playstore_url": null,
+      "unlock_value_usd": null,
+      "unlocks": [
+        "all games"
+      ],
+      "kids": false,
+      "pass_since": null,
+      "notes": "Added 2026-12-19, Pass planned. Not in the stores yet. Unlock value not checked yet."
+    },
+    {
+      "slug": "restyler",
+      "name": "Restyler",
+      "ios_bundle_id": "com.ol1n.restyler",
+      "android_package": "com.ol1n.restyler",
+      "appstore_id": null,
+      "appstore_url": null,
+      "playstore_url": null,
+      "unlock_value_usd": null,
+      "unlocks": [],
+      "kids": false,
+      "pass_since": null,
+      "notes": "Added 2026-12-19, Pass planned. Not in the stores yet. Unlock value not checked yet."
+    },
+    {
+      "slug": "hajanek",
+      "name": "Hajánek",
+      "ios_bundle_id": "com.ol1n.hajanek",
+      "android_package": "com.ol1n.hajanek",
+      "appstore_id": "6825362297",
+      "appstore_url": "https://apps.apple.com/app/id6825362297",
+      "playstore_url": "https://play.google.com/store/apps/details?id=com.ol1n.hajanek",
+      "unlock_value_usd": null,
+      "unlocks": [],
+      "kids": false,
+      "pass_since": null,
+      "notes": "Added 2026-12-19, Pass planned. Live on App Store and Google Play. Unlock value not checked yet."
+    },
+    {
+      "slug": "chess4princesses",
+      "name": "Princess Chess",
+      "ios_bundle_id": "com.ol1n.princesschess",
+      "android_package": "com.ol1n.princesschess",
+      "appstore_id": "6835740612",
+      "appstore_url": "https://apps.apple.com/app/id6835740612",
+      "playstore_url": "https://play.google.com/store/apps/details?id=com.ol1n.princesschess",
+      "unlock_value_usd": null,
+      "unlocks": [],
+      "kids": true,
+      "pass_since": null,
+      "notes": "Added 2026-12-19, Pass planned. Live on App Store and Google Play. Unlock value not checked yet."
+    },
+    {
+      "slug": "astro",
+      "name": "Astromat",
+      "ios_bundle_id": "com.ol1n.astro",
+      "android_package": "com.ol1n.astro",
+      "appstore_id": null,
+      "appstore_url": null,
+      "playstore_url": "https://play.google.com/store/apps/details?id=com.ol1n.astro",
+      "unlock_value_usd": null,
+      "unlocks": [],
+      "kids": false,
+      "pass_since": null,
+      "notes": "Added 2026-12-19, Pass planned. Live on Google Play. Unlock value not checked yet."
+    },
+    {
+      "slug": "kittens",
+      "name": "Kittens",
+      "ios_bundle_id": "com.ol1n.kittens",
+      "android_package": "com.ol1n.kittens",
+      "appstore_id": null,
+      "appstore_url": null,
+      "playstore_url": null,
+      "unlock_value_usd": null,
+      "unlocks": [],
+      "kids": false,
+      "pass_since": null,
+      "notes": "Added 2026-12-19, Pass planned. Not in the stores yet. Unlock value not checked yet."
+    },
+    {
+      "slug": "mutants",
+      "name": "Mutants",
+      "ios_bundle_id": "com.ol1n.mutant",
+      "android_package": "com.ol1n.mutant",
+      "appstore_id": null,
+      "appstore_url": null,
+      "playstore_url": null,
+      "unlock_value_usd": null,
+      "unlocks": [],
+      "kids": false,
+      "pass_since": null,
+      "notes": "Added 2026-12-19, Pass planned. Not in the stores yet. Unlock value not checked yet."
+    },
+    {
+      "slug": "rajon",
+      "name": "Rajón",
+      "ios_bundle_id": "com.ol1n.rajon",
+      "android_package": "com.ol1n.rajon",
+      "appstore_id": null,
+      "appstore_url": null,
+      "playstore_url": null,
+      "unlock_value_usd": null,
+      "unlocks": [],
+      "kids": false,
+      "pass_since": null,
+      "notes": "Added 2026-12-19, Pass planned. Not in the stores yet. Unlock value not checked yet."
+    },
+    {
+      "slug": "fotballsimulator",
+      "name": "Fotball Simulator",
+      "ios_bundle_id": "com.ol1n.fotballSimulator",
+      "android_package": "com.ol1n.fotballSimulator",
+      "appstore_id": null,
+      "appstore_url": null,
+      "playstore_url": null,
+      "unlock_value_usd": null,
+      "unlocks": [],
+      "kids": false,
+      "pass_since": null,
+      "notes": "Added 2026-12-19, Pass planned. Not in the stores yet. Unlock value not checked yet."
     }
   ]
 }

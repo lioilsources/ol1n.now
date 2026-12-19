@@ -10,7 +10,7 @@ desktop:
 mobile: android,ios,web
 artifacts: android
 appstore:
-playstore:
+playstore: https://play.google.com/store/apps/details?id=com.ol1n.astro
 testflight:
 web: https://lioilsources.github.io/Astro/app/
 ---

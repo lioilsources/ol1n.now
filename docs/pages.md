@@ -77,3 +77,10 @@ where the data goes, retention and the off switch. It uses the app-subpage prose
 retention in `lioilsources/StoreMetrics` (README, „Měření“); when the dictionary, the list of
 measuring apps or the retention changes, update this page in the same release. No server
 hostname or address belongs on it.
+
+**`olin.now/go/<slug>`** (added 2026-12-19) is generated for every app by `cmd/build-site/golinks.go`:
+one address, so one printed QR code, for both stores. It reads `appstore:` / `playstore:` from
+`meta.md`, sends an iPhone or iPad to the App Store and an Android phone to Google Play, and falls
+back to the app's page on a computer or when that store does not have the app. `?src=cafe` becomes
+the App Analytics campaign (`ct`) and the Play `utm_source`; without it both say `qr`. The pages are
+`noindex` and not in the sitemap. `olin.now/mirror` stays as it is: it is burned into shared photos.

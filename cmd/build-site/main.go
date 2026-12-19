@@ -801,6 +801,8 @@ func (b *builder) build() {
 		writeFile(b.dist+"/"+n, b.pages[n])
 	}
 
+	b.goPages(metaFiles)
+
 	// ---- sitemap.xml + robots.txt ----
 	var sm strings.Builder
 	sm.WriteString("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n")

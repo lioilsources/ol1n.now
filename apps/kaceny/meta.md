@@ -10,7 +10,7 @@ mobile: android,ios,web
 artifacts:
 visuals: {n} ukázek — z každého balíčku jeden skin s mávající kachnou a pár nápadů na další cíle.
 appstore:
-playstore:
+playstore: https://play.google.com/store/apps/details?id=com.ol1n.kaceny
 testflight:
 play: https://lioilsources.github.io/Kaceny/play/
 icon_src: ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png
