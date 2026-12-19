@@ -33,8 +33,7 @@ Urejevalnik, vgrajene prednastavitve, izvoz v PNG in GIF, emoji in vezane črke 
 brezplačni. Plačljiva bo dodatna vsebina — tematski paketi pisav z lastnimi
 prednastavitvami (Rokopisi, Kaligrafija, Plakati in napisi, Za otroke, Materiali)
 — in shranjevanje lastnih prednastavitev. Zaklenjen nabor lahko preizkusiš v
-urejevalniku, plačilo pride na vrsto šele ob shranjevanju. Pakete bo mogoče kupiti
-v App Storu in Google Playu, kjer aplikacije še ni. V različici za Windows in
+urejevalniku, plačilo pride na vrsto šele ob shranjevanju. Različica za Android je na Google Playu. V različici za Windows in
 Linux je odklenjeno vse.
 
 Dva dela: orodje v Go, ki iz skena predloge ali iz pisave naredi nabor znakov, in

@@ -33,8 +33,7 @@ Editorul, presetările incluse, exportul PNG și GIF, emoji și literele legate 
 gratuite. Se va plăti pentru conținutul suplimentar — pachete tematice de scrisuri
 cu presetări proprii (Scrisuri de mână, Caligrafie, Afișe și inscripții, Pentru
 copii, Materiale) — și pentru salvarea presetărilor proprii. Poți încerca un set
-blocat în editor; plata apare abia la salvare. Pachetele se vor cumpăra din App
-Store și Google Play, unde aplicația nu este încă disponibilă. În versiunea pentru
+blocat în editor; plata apare abia la salvare. Versiunea pentru Android este în Google Play. În versiunea pentru
 Windows și Linux totul este deblocat.
 
 Două părți: un instrument în Go care face dintr-o scanare a șablonului sau dintr-un

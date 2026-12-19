@@ -35,5 +35,4 @@ Arte popular do mundo, Fantasia e ficção científica, Natureza e realismo, Lux
 compram-se em separado, com uma compra única na loja, ou todos de uma vez. Não
 há nada à venda que dê vantagem no jogo.
 
-Por agora é uma versão de teste. Para Android há um APK para descarregar; o
-jogo ainda não saiu na App Store nem no Google Play.
+A versão para Android está no Google Play.

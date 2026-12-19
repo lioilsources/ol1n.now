@@ -36,8 +36,7 @@ letras ligadas são grátis. Vai pagar-se o conteúdo extra — pacotes temátic
 letras com predefinições próprias (Manuscritos, Caligrafia, Cartazes e letreiros,
 Para crianças, Materiais) — e a gravação de predefinições próprias. Podes
 experimentar um conjunto bloqueado no editor; o pagamento só surge quando
-guardas. Os pacotes vão ser vendidos na App Store e no Google Play, onde a app
-ainda não está. Na versão para Windows e Linux está tudo desbloqueado.
+guardas. A versão para Android está no Google Play. Na versão para Windows e Linux está tudo desbloqueado.
 
 Duas partes: uma ferramenta em Go que transforma a digitalização do modelo ou um
 tipo de letra num conjunto de caracteres, e uma app em Flutter que compõe o texto

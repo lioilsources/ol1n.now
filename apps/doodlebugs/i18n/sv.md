@@ -27,4 +27,4 @@ Arenorna heter Metropolis, MistyPeaks, DuneSea, Volcano och Orbit. Terrängen i 
 
 På datorn piltangenter och mellanslag, eller en handkontroll (Xbox, DualShock). På telefonen en virtuell spak och avtryckare för att skjuta; styrning genom att luta telefonen går att slå på i inställningarna.
 
-Ingen reklam, inga köp i appen, ingen data samlas in. Desktop och Android finns att ladda ner, iOS finns tills vidare bara i TestFlight.
+Ingen reklam, inga köp i appen, ingen data samlas in. Appen finns i App Store och på Google Play.

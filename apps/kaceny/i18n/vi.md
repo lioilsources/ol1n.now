@@ -33,5 +33,4 @@ giới, Fantasy & khoa học viễn tưởng, Thiên nhiên & hiện thực, San
 mua riêng lẻ bằng giao dịch một lần trong cửa hàng, hoặc mua tất cả cùng lúc.
 Không có gì mua bằng tiền giúp bạn chơi tốt hơn.
 
-Hiện đây vẫn là bản thử nghiệm. Trên Android có file APK để tải về; game chưa
-phát hành trên App Store hay Google Play.
+Bản Android có trên Google Play.

@@ -33,8 +33,7 @@ Trình chỉnh sửa, preset có sẵn, xuất PNG và GIF, emoji và nối ch�
 Phần trả phí sẽ là nội dung thêm — các gói chữ theo chủ đề kèm preset riêng (Chữ
 viết tay, Thư pháp, Áp phích & chữ trang trí, Cho trẻ em, Chất liệu) — và việc
 lưu preset của riêng bạn. Bạn có thể thử một bộ đang khóa trong trình chỉnh sửa;
-chỉ khi lưu mới cần thanh toán. Các gói sẽ được bán trên App Store và Google
-Play, nơi ứng dụng chưa có mặt. Trên bản Windows và Linux, mọi thứ đều được mở
+chỉ khi lưu mới cần thanh toán. Bản Android có trên Google Play. Trên bản Windows và Linux, mọi thứ đều được mở
 khóa.
 
 Hai phần: một công cụ viết bằng Go tạo bộ ký tự từ bản quét mẫu hoặc từ một

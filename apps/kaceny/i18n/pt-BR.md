@@ -35,5 +35,4 @@ popular do mundo, Fantasia e ficção científica, Natureza e realismo, Luxo) s�
 vendidos separadamente, com compra única na loja, ou todos de uma vez. Nada do
 que se compra com dinheiro ajuda no jogo.
 
-Por enquanto é uma versão de teste. Para Android há um APK para baixar; o jogo
-ainda não saiu na App Store nem no Google Play.
+A versão para Android está no Google Play.

@@ -36,5 +36,4 @@ Fantasy & sci-fi, Nature & realism, Luxury) are sold individually as one-time
 in-app purchases, or all at once. Nothing you can buy gives you an advantage in
 the game.
 
-For now this is a test build. An APK is available for Android; the game isn't
-out on the App Store or Google Play yet.
+The Android version is on Google Play.

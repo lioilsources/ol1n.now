@@ -34,9 +34,7 @@ A szerkesztő, a beépített presetek, a PNG- és GIF-export, az emojik és a k�
 betűk ingyenesek. Fizetni az extra tartalomért kell majd — tematikus
 betűcsomagokért saját presetekkel (Kézírások, Kalligráfia, Plakátok és
 feliratok, Gyerekeknek, Anyagok) — és a saját presetek mentéséért. Egy zárolt
-készletet kipróbálhatsz a szerkesztőben, fizetni csak mentéskor kell. A
-csomagokat az App Store-ban és a Google Playen lehet majd megvenni, ahol az app
-még nem érhető el. A Windows- és Linux-verzióban minden fel van oldva.
+készletet kipróbálhatsz a szerkesztőben, fizetni csak mentéskor kell. Az androidos változat elérhető a Google Playen. A Windows- és Linux-verzióban minden fel van oldva.
 
 Két rész: egy Go-eszköz, amely a sablon szkenjéből vagy egy betűtípusból
 karakterkészletet készít, és egy Flutter-app, amely ezekből rakja össze a

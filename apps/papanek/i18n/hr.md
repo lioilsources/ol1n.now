@@ -29,4 +29,4 @@ Besplatno je 50 recepata iz raznih kuhinja: češke, talijanske, vijetnamske, az
 
 Papánek ne treba internet ni registraciju i nema oglase ni analitiku trećih strana. Na vlastiti poslužitelj razvijatelja šalje se samo anonimna statistika korištenja bez identifikatora, a možeš je isključiti u Postavkama. Ne prolazi kroz nikakav SDK trećih strana, tvoja IP adresa se ne sprema i ne može se povezati s tobom. Sirovi zapisi brišu se nakon 365 dana, a ostaju samo dnevni zbrojevi. Recepti i slike su izravno u aplikaciji. Aplikacija je na češkom i engleskom.
 
-Još u razvoju: prva testna verzija 0.1 je u TestFlightu za iPhone i kao APK za Android u odjeljku **Preuzimanja**.
+Verzija za Android je na Google Playu.

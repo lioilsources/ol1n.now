@@ -27,4 +27,4 @@ De arena's zijn Metropolis, MistyPeaks, DuneSea, Volcano en Orbit. Het terrein o
 
 Op de computer pijltjestoetsen en spatie, of een gamepad (Xbox, DualShock). Op de telefoon een virtuele stick en vuurknoppen; sturen door de telefoon te kantelen kun je aanzetten in de instellingen.
 
-Geen advertenties, geen in-app-aankopen, er worden geen gegevens verzameld. Desktop en Android zijn te downloaden, iOS staat voorlopig alleen op TestFlight.
+Geen advertenties, geen in-app-aankopen, er worden geen gegevens verzameld. De app staat in de App Store en op Google Play.

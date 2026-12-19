@@ -29,4 +29,4 @@ Farklı mutfaklardan 50 tarif ücretsiz: Çek, İtalyan, Vietnam, Asya, Meksika 
 
 Papánek internet ya da kayıt gerektirmez; reklam ya da üçüncü taraf analitik içermez. Geliştiricinin kendi sunucusuna yalnızca tanımlayıcı içermeyen anonim kullanım istatistikleri gider ve bunları Ayarlar'dan kapatabilirsin. Hiçbir üçüncü taraf SDK kullanılmaz, IP adresin saklanmaz ve istatistikler seninle ilişkilendirilemez. Ham kayıtlar 365 gün sonra silinir; yalnızca günlük toplamlar kalır. Tarifler ve görseller doğrudan uygulamanın içinde. Uygulama Çekçe ve İngilizcedir.
 
-Hâlâ geliştirme aşamasında: ilk test sürümü 0.1, iPhone için TestFlight'ta, Android için de **İndirmeler** bölümünde APK olarak mevcut.
+Android sürümü Google Play'de.

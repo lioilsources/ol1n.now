@@ -32,8 +32,7 @@ Editor, vstavané presety, export PNG aj GIF, emoji a spájanie písmen sú zada
 Platiť sa bude za obsah navyše, tematické balíčky písiem s vlastnými presetmi
 (Rukopisy, Kaligrafia, Plagát a nápisy, Pre deti, Materiály), a za ukladanie
 vlastných presetov. Zamknutú sadu si môžeš v editore vyskúšať, platenie príde na
-rad až pri uložení. Balíčky sa budú kupovať v App Store a Google Play, kde
-aplikácia zatiaľ nie je. Vo verzii pre Windows a Linux je odomknuté všetko.
+rad až pri uložení. Verzia pre Android je na Google Play. Vo verzii pre Windows a Linux je odomknuté všetko.
 
 Dve časti: nástroj v Go, ktorý zo skenu šablóny alebo z fontu vyrobí sadu
 znakov, a aplikácia vo Flutteri, ktorá z nich skladá text (repo

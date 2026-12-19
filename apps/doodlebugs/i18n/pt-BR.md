@@ -27,4 +27,4 @@ As arenas são Metropolis, MistyPeaks, DuneSea, Volcano e Orbit. O terreno em pr
 
 No computador, setas e barra de espaço, ou um controle (Xbox, DualShock). No celular, um direcional virtual e gatilhos de tiro; pilotar inclinando o celular é opcional nas configurações.
 
-Sem anúncios, sem compras no app, nenhum dado é coletado. As versões para computador e Android estão disponíveis para download; o iOS, por enquanto, só no TestFlight.
+Sem anúncios, sem compras no app, nenhum dado é coletado. O app está na App Store e no Google Play.

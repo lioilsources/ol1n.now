@@ -35,5 +35,4 @@ Fantasy og sci-fi, Natur og realisme, Luksus) kjøpes enkeltvis med et
 engangskjøp i butikken, eller alle på én gang. Ingenting du kan kjøpe for
 penger, gir deg en fordel i spillet.
 
-Foreløpig er dette en testversjon. For Android finnes en APK til nedlasting;
-spillet er ennå ikke ute i App Store eller Google Play.
+Android-versjonen er på Google Play.

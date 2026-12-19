@@ -27,4 +27,4 @@ Arene so Metropolis, MistyPeaks, DuneSea, Volcano in Orbit. Teren v ospredju se 
 
 Na računalniku puščice in preslednica ali igralni plošček (Xbox, DualShock). Na telefonu navidezna palica in sprožilci za streljanje; upravljanje z nagibanjem telefona je izbirno v nastavitvah.
 
-Brez oglasov, brez nakupov v aplikaciji, ne zbira nobenih podatkov. Različici za računalnik in Android sta na voljo za prenos, iOS je zaenkrat samo v TestFlightu.
+Brez oglasov, brez nakupov v aplikaciji, ne zbira nobenih podatkov. Aplikacija je v App Storeu in na Google Playu.

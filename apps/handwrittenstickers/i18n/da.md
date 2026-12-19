@@ -33,8 +33,7 @@ Editoren, de indbyggede presets, eksport til PNG og GIF, emoji og sammenhængend
 bogstaver er gratis. Der skal betales for ekstra indhold — tematiske skriftpakker
 med egne presets (Håndskrifter, Kalligrafi, Plakater og skilte, Til børn,
 Materialer) — og for at gemme egne presets. Et låst sæt kan du prøve i editoren;
-betalingen kommer først, når du gemmer. Pakkerne skal sælges i App Store og
-Google Play, hvor appen ikke er endnu. I versionen til Windows og Linux er alt
+betalingen kommer først, når du gemmer. Android-versionen er på Google Play. I versionen til Windows og Linux er alt
 låst op.
 
 To dele: et værktøj i Go, der laver et tegnsæt ud fra en scanning af skabelonen

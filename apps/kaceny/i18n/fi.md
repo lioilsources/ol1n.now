@@ -35,5 +35,4 @@ vuodenajat, Maailman kansantaide, Fantasia ja scifi, Luonto ja realismi,
 Luksus) ostetaan yksitellen kertaostoksena kaupassa tai kaikki kerralla.
 Rahalla ei voi ostaa mitään, mikä auttaisi pelissä.
 
-Toistaiseksi kyseessä on testiversio. Androidille on ladattavissa APK; App
-Storeen tai Google Playhin peli ei ole vielä tullut.
+Android-versio on Google Playssa.

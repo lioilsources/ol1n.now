@@ -27,4 +27,4 @@ Arenalar: Metropolis, MistyPeaks, DuneSea, Volcano ve Orbit. Ön plandaki arazi 
 
 Bilgisayarda ok tuşları ve boşluk ya da oyun kumandası (Xbox, DualShock). Telefonda sanal bir çubuk ve ateş tetikleri; telefonu eğerek yönlendirme ayarlardan isteğe bağlı açılır.
 
-Reklam yok, uygulama içi satın alma yok, hiçbir veri toplanmaz. Masaüstü ve Android sürümleri indirilebilir, iOS şimdilik yalnızca TestFlight'ta.
+Reklam yok, uygulama içi satın alma yok, hiçbir veri toplanmaz. Uygulama App Store'da ve Google Play'de.

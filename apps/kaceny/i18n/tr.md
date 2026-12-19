@@ -35,5 +35,4 @@ Dünya halk sanatı, Fantastik ve bilimkurgu, Doğa ve gerçekçilik, Lüks) ma�
 tek seferlik satın alma ile ayrı ayrı ya da hepsi bir arada alınır. Parayla
 oyunda avantaj sağlayan hiçbir şey satın alınamaz.
 
-Şimdilik bu bir test sürümü. Android için indirilebilir bir APK var; oyun
-henüz App Store'da ya da Google Play'de yayımlanmadı.
+Android sürümü Google Play'de.

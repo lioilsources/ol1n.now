@@ -34,8 +34,7 @@ El editor, los presets incluidos, la exportación a PNG y GIF, los emoji y las
 letras ligadas son gratis. Se pagará por el contenido extra — paquetes temáticos
 de letras con sus propios presets (Manuscritas, Caligrafía, Carteles y rótulos,
 Para niños, Materiales) — y por guardar presets propios. Puedes probar un juego
-bloqueado en el editor; el pago solo llega al guardar. Los paquetes se venderán
-en App Store y Google Play, donde la app aún no está. En la versión para Windows
+bloqueado en el editor; el pago solo llega al guardar. La versión para Android está en Google Play. En la versión para Windows
 y Linux todo está desbloqueado.
 
 Dos partes: una herramienta en Go que convierte el escaneo de la plantilla o una

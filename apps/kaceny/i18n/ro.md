@@ -36,5 +36,4 @@ anotimpuri, Artă populară din lume, Fantasy și SF, Natură și realism, Lux) 
 cumpără separat, printr-o achiziție unică în magazin, sau toate odată. Pe bani
 nu poți cumpăra nimic care să te ajute în joc.
 
-Deocamdată este o versiune de test. Pentru Android există un APK de
-descărcat; jocul nu a apărut încă în App Store sau Google Play.
+Versiunea pentru Android este în Google Play.

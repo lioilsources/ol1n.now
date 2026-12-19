@@ -27,4 +27,4 @@ DoodlebugsRevival 是一款街機風格的空戰射擊遊戲，適合同一個�
 
 電腦上用方向鍵和空白鍵，或使用手把（Xbox、DualShock）。手機上用虛擬搖桿和射擊按鍵，傾斜手機操控可在設定中選擇開啟。
 
-沒有廣告，沒有 App 內購買，不收集任何資料。桌面版和 Android 版可以下載，iOS 版目前僅在 TestFlight 提供。
+沒有廣告，沒有 App 內購買，不收集任何資料。應用程式已在 App Store 和 Google Play 上架。

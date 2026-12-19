@@ -47,8 +47,7 @@ Lidové umění světa, Fantasy & sci-fi, Příroda, Luxus) se kupuje jednotliv�
 jednorázovým nákupem v obchodě, nebo všechny najednou. Za peníze se nedá
 koupit nic, co by pomohlo ve hře.
 
-Zatím jde o testovací build. Pro Android je ke stažení APK, do App Store ani
-Google Play ještě nevyšel.
+Verze pro Android je na Google Play.
 
 Webová verze se hraje rovnou v prohlížeči. Zatím je to jen základní kolo
 bez menu, skinů a zvuku, další části přibývají.

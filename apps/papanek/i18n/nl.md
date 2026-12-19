@@ -29,4 +29,4 @@ Gratis zijn 50 recepten uit verschillende keukens: Tsjechisch, Italiaans, Vietna
 
 Papánek heeft geen internet of registratie nodig en heeft geen advertenties of analytics van derden. Alleen anonieme gebruiksstatistieken zonder identificatoren gaan naar de eigen server van de ontwikkelaar, en je kunt ze uitzetten in Instellingen. Er komt geen SDK van derden aan te pas, je IP-adres wordt niet opgeslagen en de statistieken zijn niet aan jou te koppelen. Ruwe gegevens worden na 365 dagen gewist; alleen dagtotalen blijven bewaard. Recepten en afbeeldingen zitten gewoon in de app. De app is in het Tsjechisch en Engels.
 
-Nog in ontwikkeling: de eerste testversie 0.1 staat in TestFlight voor iPhone en als APK voor Android in de sectie **Downloads**.
+De Android-versie staat op Google Play.

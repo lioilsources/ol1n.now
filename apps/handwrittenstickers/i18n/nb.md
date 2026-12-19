@@ -34,8 +34,7 @@ GIF, emoji og sammenhengende bokstaver er gratis. Det som skal koste penger, er
 ekstra innhold — tematiske skriftpakker med egne forhåndsinnstillinger
 (Håndskrifter, Kalligrafi, Plakater og skilt, For barn, Materialer) — og å lagre
 egne forhåndsinnstillinger. Et låst sett kan du prøve i redigeringsverktøyet;
-betalingen kommer først når du lagrer. Pakkene skal selges i App Store og Google
-Play, der appen ikke er ennå. I versjonen for Windows og Linux er alt låst opp.
+betalingen kommer først når du lagrer. Android-versjonen er på Google Play. I versjonen for Windows og Linux er alt låst opp.
 
 To deler: et verktøy i Go som lager et tegnsett av en skanning av malen eller av
 en skrifttype, og en app i Flutter som setter sammen tekst av det (repo

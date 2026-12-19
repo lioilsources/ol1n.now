@@ -29,4 +29,4 @@ Ingredienser lägger du till genom att skriva, med förslag som förstår tjecki
 
 Papánek behöver varken internet eller registrering och har varken reklam eller tredjepartsanalys. Bara anonym användningsstatistik utan identifierare skickas till utvecklarens egen server, och du kan stänga av den i Inställningar. Inget tredjeparts-SDK är inblandat, din IP-adress sparas inte och statistiken kan inte kopplas till dig. Rådata raderas efter 365 dagar; bara dagliga summor sparas. Recepten och bilderna finns direkt i appen. Appen finns på tjeckiska och engelska.
 
-Fortfarande under utveckling: den första testversionen 0.1 finns i TestFlight för iPhone och som APK för Android i avsnittet **Nedladdningar**.
+Android-versionen finns på Google Play.

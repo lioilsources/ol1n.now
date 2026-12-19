@@ -60,5 +60,5 @@ Na počítači šipky a mezerník, nebo gamepad (Xbox, DualShock). Na telefonu
 virtuální páčka a spouště na střelbu, náklon telefonem je volitelný v
 nastavení.
 
-Bez reklam, bez nákupů v aplikaci, žádná data se nesbírají. Desktop a
-Android jsou ke stažení, iOS zatím jen v TestFlightu.
+Bez reklam, bez nákupů v aplikaci, žádná data se nesbírají. Appka je
+v App Storu i na Google Play.

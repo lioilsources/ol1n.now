@@ -29,4 +29,4 @@ São 50 receitas grátis de várias cozinhas: tcheca, italiana, vietnamita, asi�
 
 Papánek não precisa de internet nem de cadastro, e não tem anúncios nem analytics de terceiros. Só estatísticas de uso anônimas, sem identificadores, vão para o servidor próprio do desenvolvedor, e você pode desativá-las em Ajustes. Nenhum SDK de terceiros está envolvido, seu endereço IP não é guardado e nada nas estatísticas pode ser ligado a você. Os registros brutos são apagados após 365 dias; ficam só os totais diários. As receitas e as imagens ficam dentro do app. O app está em tcheco e inglês.
 
-Ainda em desenvolvimento: a primeira versão de teste 0.1 está no TestFlight para iPhone e como APK para Android na seção **Downloads**.
+A versão para Android está no Google Play.

@@ -61,6 +61,6 @@ Ein Stil ist ein benanntes Preset: Checkpoint, Sampler, Schrittzahl, CFG und äs
 
 ### Stand
 
-Toonfork ist in der Alpha: die Android-Version gibt es bei Google Play, den Build für macOS auf GitHub zum Download, der App Store ist in Vorbereitung. Das Studio läuft nur gegen das eigene Backend (Go mit einer Job-Queue in Postgres) und ist nicht öffentlich zugänglich. Bilder und Texte entstehen auf einem eigenen GPU-Server.
+Die App gibt es im App Store und bei Google Play. Das Studio läuft nur gegen das eigene Backend (Go mit einer Job-Queue in Postgres) und ist nicht öffentlich zugänglich. Bilder und Texte entstehen auf einem eigenen GPU-Server.
 
 Die Screenshots stammen aus der Web-Version des Studios in Handybreite gegen ein lokales Backend. Folge 2 hat darauf nur ein Drehbuch, die Panels warten noch aufs Zeichnen. Der Quellcode liegt auf [github.com/lioilsources/Webtoon](https://github.com/lioilsources/Webtoon).

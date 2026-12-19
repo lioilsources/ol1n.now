@@ -27,4 +27,4 @@ Les arenes són Metropolis, MistyPeaks, DuneSea, Volcano i Orbit. El terreny en 
 
 A l'ordinador, fletxes i espai, o un comandament (Xbox, DualShock). Al mòbil, un joystick virtual i gallets per disparar; pilotar inclinant el mòbil és opcional a la configuració.
 
-Sense anuncis, sense compres dins l'app i sense recollir dades. Les versions d'ordinador i Android es poden baixar; iOS, de moment, només a TestFlight.
+Sense anuncis, sense compres dins l'app i sense recollir dades. L'app és a l'App Store i a Google Play.

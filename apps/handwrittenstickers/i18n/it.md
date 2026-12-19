@@ -36,8 +36,7 @@ legate sono gratis. Si pagherà per i contenuti extra — pacchetti tematici di
 scritture con i propri preset (Scritture a mano, Calligrafia, Poster e scritte,
 Per bambini, Materiali) — e per il salvataggio dei preset personali. Un set
 bloccato si può provare nell'editor; il pagamento arriva solo al momento del
-salvataggio. I pacchetti si compreranno su App Store e Google Play, dove l'app
-non è ancora disponibile. Nella versione per Windows e Linux è tutto sbloccato.
+salvataggio. La versione per Android è su Google Play. Nella versione per Windows e Linux è tutto sbloccato.
 
 Due parti: uno strumento in Go che dalla scansione del modello o da un font crea
 un set di caratteri, e un'app in Flutter che con quei caratteri compone il testo

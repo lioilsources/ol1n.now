@@ -35,8 +35,7 @@ ovat ilmaisia. Maksullista tulee olemaan lisäsisältö — teemalliset
 fonttipaketit omine esiasetuksineen (Käsialat, Kalligrafia, Julisteet ja
 kyltit, Lapsille, Materiaalit) — sekä omien esiasetusten tallentaminen.
 Lukittua sarjaa voit kokeilla editorissa; maksu tulee vastaan vasta
-tallennettaessa. Paketteja myydään App Storessa ja Google Playssa, joissa
-sovellusta ei vielä ole. Windowsin ja Linuxin versiossa kaikki on avattu.
+tallennettaessa. Android-versio on Google Playssa. Windowsin ja Linuxin versiossa kaikki on avattu.
 
 Kaksi osaa: Go-työkalu, joka tekee pohjan skannauksesta tai fontista
 merkkisarjan, ja Flutter-sovellus, joka kokoaa niistä tekstiä (repo

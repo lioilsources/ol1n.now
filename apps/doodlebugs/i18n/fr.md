@@ -27,4 +27,4 @@ Les arènes sont Metropolis, MistyPeaks, DuneSea, Volcano et Orbit. Le terrain a
 
 Sur ordinateur, les flèches et la barre d'espace, ou une manette (Xbox, DualShock). Sur téléphone, un stick virtuel et des gâchettes de tir ; le pilotage par inclinaison est optionnel dans les réglages.
 
-Pas de pub, pas d'achats intégrés, aucune donnée collectée. Les versions ordinateur et Android sont téléchargeables, iOS est pour l'instant uniquement sur TestFlight.
+Pas de pub, pas d'achats intégrés, aucune donnée collectée. L'application est sur l'App Store et sur Google Play.

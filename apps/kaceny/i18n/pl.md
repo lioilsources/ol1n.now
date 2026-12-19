@@ -35,5 +35,4 @@ roku, Sztuka ludowa, Fantasy i sci-fi, Natura i realizm, Luksus) kupuje się
 osobno jednorazowym zakupem w sklepie albo wszystkie naraz. Za pieniądze nie
 da się kupić niczego, co pomaga w grze.
 
-Na razie to wersja testowa. Na Androida jest do pobrania APK, w App Store ani
-w Google Play gra jeszcze się nie ukazała.
+Wersja na Androida jest w Google Play.
