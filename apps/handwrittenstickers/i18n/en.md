@@ -33,8 +33,7 @@ The editor, built-in presets, PNG and GIF export, emoji and joined letters are
 free. What will cost money is extra content — themed font packs with their own
 presets (Handwriting, Calligraphy, Posters & Lettering, For Kids, Materials) —
 and saving your own presets. You can try a locked set in the editor; payment
-only comes up when you save. The packs will be sold on the App Store and Google
-Play, where the app isn't available yet. In the Windows and Linux version
+only comes up when you save. The Android version is on Google Play. In the Windows and Linux version
 everything is unlocked.
 
 Two parts: a Go tool that turns a template scan or a font into a character set,

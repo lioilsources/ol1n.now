@@ -36,5 +36,4 @@ Volkskunst van de wereld, Fantasy & sci-fi, Natuur & realisme, Luxe) koop je
 los met een eenmalige aankoop in de winkel, of allemaal tegelijk. Met geld kun
 je niets kopen wat je in het spel helpt.
 
-Voorlopig is dit een testbuild. Voor Android is er een APK om te downloaden;
-in de App Store en Google Play is het spel nog niet verschenen.
+De Android-versie staat op Google Play.

@@ -34,8 +34,7 @@ sammanbundna bokstäver är gratis. Det som kommer att kosta är extra innehåll
 tematiska typsnittspaket med egna förinställningar (Handstilar, Kalligrafi,
 Affischer och skyltar, För barn, Material) — och att spara egna
 förinställningar. En låst uppsättning kan du prova i redigeraren; betalningen
-kommer först när du sparar. Paketen ska säljas i App Store och Google Play, där
-appen inte finns än. I versionen för Windows och Linux är allt upplåst.
+kommer först när du sparar. Android-versionen finns på Google Play. I versionen för Windows och Linux är allt upplåst.
 
 Två delar: ett verktyg i Go som gör en teckenuppsättning av en skanning av mallen
 eller av ett typsnitt, och en app i Flutter som sätter ihop text av den (repo

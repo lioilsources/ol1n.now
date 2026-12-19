@@ -127,8 +127,7 @@ stejný díl v obou stylech vedle sebe.
 
 ### Stav
 
-Toonfork je v alfa verzi: Android verze je na Google Play, build pro macOS je
-ke stažení na GitHubu, App Store se připravuje. Studio běží jen proti
+Appka je v App Storu i na Google Play. Studio běží jen proti
 vlastnímu backendu (Go s frontou úloh v Postgresu), veřejně dostupné není.
 Obrázky i texty vznikají na vlastním GPU serveru.
 

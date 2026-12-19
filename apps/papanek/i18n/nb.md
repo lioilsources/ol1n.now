@@ -29,4 +29,4 @@ Ingredienser legger du til ved å skrive, med forslag som forstår tsjekkisk med
 
 Papánek trenger verken internett eller registrering og har verken reklame eller tredjepartsanalyse. Bare anonym bruksstatistikk uten identifikatorer sendes til utviklerens egen server, og du kan slå den av i Innstillinger. Ingen tredjeparts-SDK er involvert, IP-adressen din lagres ikke, og statistikken kan ikke kobles til deg. Rådata slettes etter 365 dager; bare daglige summer blir liggende. Oppskrifter og bilder ligger rett i appen. Appen er på tsjekkisk og engelsk.
 
-Fortsatt under utvikling: den første testversjonen 0.1 ligger i TestFlight for iPhone og som APK for Android i delen **Nedlastinger**.
+Android-versjonen er på Google Play.

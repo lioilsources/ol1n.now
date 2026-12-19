@@ -34,8 +34,7 @@ Edytor, wbudowane presety, eksport PNG i GIF, emoji oraz łączenie liter są za
 darmo. Płacić będzie się za dodatkowe treści — tematyczne pakiety pism z
 własnymi presetami (Pisma odręczne, Kaligrafia, Plakaty i napisy, Dla dzieci,
 Materiały) — oraz za zapisywanie własnych presetów. Zablokowany zestaw możesz
-wypróbować w edytorze, płatność pojawia się dopiero przy zapisie. Pakiety będą
-do kupienia w App Store i Google Play, gdzie aplikacji jeszcze nie ma. W wersji
+wypróbować w edytorze, płatność pojawia się dopiero przy zapisie. Wersja na Androida jest w Google Play. W wersji
 na Windows i Linuksa wszystko jest odblokowane.
 
 Dwie części: narzędzie w Go, które ze skanu szablonu albo z fontu robi zestaw

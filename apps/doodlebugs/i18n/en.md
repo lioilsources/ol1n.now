@@ -27,4 +27,4 @@ The arenas are Metropolis, MistyPeaks, DuneSea, Volcano and Orbit. The foregroun
 
 On a computer, arrow keys and space, or a gamepad (Xbox, DualShock). On a phone, a virtual stick and fire triggers; tilt steering is optional in the settings.
 
-No ads, no in-app purchases, no data collected. Desktop and Android are available to download; iOS is in TestFlight only for now.
+No ads, no in-app purchases, no data collected. The app is on the App Store and Google Play.

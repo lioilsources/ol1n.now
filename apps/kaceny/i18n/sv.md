@@ -35,5 +35,4 @@ Fantasy & sci-fi, Natur & realism, Lyx) köps ett och ett med ett engångsköp i
 butiken, eller alla på en gång. Inget som går att köpa för pengar hjälper i
 spelet.
 
-Än så länge är det ett testbygge. För Android finns en APK att ladda ner;
-spelet har ännu inte kommit ut på App Store eller Google Play.
+Android-versionen finns på Google Play.

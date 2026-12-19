@@ -33,8 +33,7 @@ Uređivač, ugrađeni predlošci, izvoz u PNG i GIF, emoji i povezivanje slova s
 besplatni. Plaćat će se dodatni sadržaj — tematski paketi pisama s vlastitim
 predlošcima (Rukopisi, Kaligrafija, Plakati i natpisi, Za djecu, Materijali) — i
 spremanje vlastitih predložaka. Zaključani set možeš isprobati u uređivaču, a
-plaćanje dolazi na red tek pri spremanju. Paketi će se kupovati u App Storeu i na
-Google Playu, gdje aplikacije još nema. U verziji za Windows i Linux sve je
+plaćanje dolazi na red tek pri spremanju. Verzija za Android je na Google Playu. U verziji za Windows i Linux sve je
 otključano.
 
 Dva dijela: alat u Go-u koji od skena predloška ili od fonta napravi set znakova,

@@ -27,4 +27,4 @@ Arenanya adalah Metropolis, MistyPeaks, DuneSea, Volcano, dan Orbit. Medan di la
 
 Di komputer, tombol panah dan spasi, atau gamepad (Xbox, DualShock). Di ponsel, stik virtual dan pemicu tembak; kemudi dengan memiringkan ponsel bisa diaktifkan di pengaturan.
 
-Tanpa iklan, tanpa pembelian dalam aplikasi, tidak ada data yang dikumpulkan. Versi desktop dan Android bisa diunduh, iOS untuk saat ini hanya di TestFlight.
+Tanpa iklan, tanpa pembelian dalam aplikasi, tidak ada data yang dikumpulkan. Aplikasi ini tersedia di App Store dan Google Play.

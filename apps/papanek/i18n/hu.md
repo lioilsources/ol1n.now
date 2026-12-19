@@ -29,4 +29,4 @@ Ingyen 50 recept jár többféle konyhából: cseh, olasz, vietnámi, ázsiai, m
 
 A Papáneknek nem kell se internet, se regisztráció, és nincs benne se reklám, se harmadik féltől származó analitika. A fejlesztő saját szerverére csak névtelen, azonosítók nélküli használati statisztikák mennek, és ezeket a Beállításokban kikapcsolhatod. Nincs benne harmadik féltől származó SDK, az IP-címedet nem tárolják, és a statisztikák nem köthetők hozzád. A nyers eseményeket 365 nap után törlik, csak a napi összesítések maradnak meg. A receptek és a képek közvetlenül az appban vannak. Az app cseh és angol nyelvű.
 
-Még fejlesztés alatt: az első, 0.1-es tesztverzió TestFlightban érhető el iPhone-ra, Androidra pedig APK-ként a **Letöltések** részben.
+Az androidos változat elérhető a Google Playen.

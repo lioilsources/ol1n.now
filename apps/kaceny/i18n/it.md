@@ -36,5 +36,4 @@ Arte popolare, Fantasy e sci-fi, Natura e realismo, Lusso) si comprano
 singolarmente con un acquisto una tantum nello store, oppure tutti insieme.
 Con i soldi non si può comprare nulla che dia un vantaggio nel gioco.
 
-Per ora è una build di prova. Per Android c’è un APK da scaricare; il gioco non
-è ancora uscito su App Store né su Google Play.
+La versione per Android è su Google Play.

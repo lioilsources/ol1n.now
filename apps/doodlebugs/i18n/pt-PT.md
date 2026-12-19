@@ -27,4 +27,4 @@ As arenas são Metropolis, MistyPeaks, DuneSea, Volcano e Orbit. O terreno em pr
 
 No computador, setas e barra de espaços, ou um comando (Xbox, DualShock). No telemóvel, um joystick virtual e gatilhos para disparar; pilotar inclinando o telemóvel é opcional nas definições.
 
-Sem anúncios, sem compras na aplicação, não são recolhidos dados. As versões para computador e Android estão disponíveis para transferir; o iOS, para já, só no TestFlight.
+Sem anúncios, sem compras na aplicação, não são recolhidos dados. A aplicação está na App Store e no Google Play.

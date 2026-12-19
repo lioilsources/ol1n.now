@@ -37,5 +37,4 @@ Fantasi & sci-fi, Alam & realisme, Mewah) dibeli secara berasingan melalui
 pembelian sekali di kedai, atau semuanya sekali gus. Tiada apa-apa yang boleh
 dibeli dengan wang yang membantu dalam permainan.
 
-Buat masa ini ia masih binaan percubaan. Untuk Android ada APK untuk dimuat
-turun; permainan ini belum dikeluarkan di App Store atau Google Play.
+Versi Android ada di Google Play.

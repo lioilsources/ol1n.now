@@ -36,9 +36,7 @@ lettres liées sont gratuits. Seront payants les contenus en plus — des packs
 thématiques d'écritures avec leurs propres préréglages (Écritures manuscrites,
 Calligraphie, Affiches et lettrage, Pour les enfants, Matières) — et
 l'enregistrement de préréglages personnels. Tu peux essayer un jeu verrouillé
-dans l'éditeur ; le paiement n'arrive qu'au moment d'enregistrer. Les packs
-seront vendus sur l'App Store et Google Play, où l'app n'est pas encore
-disponible. Dans la version Windows et Linux, tout est débloqué.
+dans l'éditeur ; le paiement n'arrive qu'au moment d'enregistrer. La version Android est sur Google Play. Dans la version Windows et Linux, tout est débloqué.
 
 Deux parties : un outil en Go qui transforme le scan du modèle ou une police en
 jeu de caractères, et une app Flutter qui compose le texte à partir de celui-ci

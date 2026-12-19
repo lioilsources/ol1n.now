@@ -27,4 +27,4 @@ Arenanya ialah Metropolis, MistyPeaks, DuneSea, Volcano dan Orbit. Rupa bumi di 
 
 Pada komputer, kekunci anak panah dan bar ruang, atau gamepad (Xbox, DualShock). Pada telefon, kayu bedik maya dan picu tembakan; kawalan dengan mencondongkan telefon boleh dihidupkan dalam tetapan.
 
-Tiada iklan, tiada pembelian dalam aplikasi, tiada data dikumpul. Versi desktop dan Android boleh dimuat turun, iOS buat masa ini hanya dalam TestFlight.
+Tiada iklan, tiada pembelian dalam aplikasi, tiada data dikumpul. Aplikasi ini ada di App Store dan Google Play.

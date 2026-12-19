@@ -34,5 +34,4 @@ godišnja doba, Narodna umjetnost svijeta, Fantasy i sci-fi, Priroda i
 realizam, Luksuz) kupuje se pojedinačno jednokratnom kupnjom u trgovini ili
 svi odjednom. Za novac se ne može kupiti ništa što bi pomoglo u igri.
 
-Zasad je ovo testna verzija. Za Android je dostupan APK za preuzimanje, a u
-App Store i Google Play igra još nije stigla.
+Verzija za Android je na Google Playu.

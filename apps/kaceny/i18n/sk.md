@@ -33,5 +33,4 @@ herňa, Galéria umenia, Roztomilé, Materiály, Neón a noc, Sviatky a sezóny,
 jednotlivo jednorazovým nákupom v obchode alebo všetky naraz. Za peniaze sa
 nedá kúpiť nič, čo by pomohlo v hre.
 
-Zatiaľ ide o testovací build. Pre Android je na stiahnutie APK, do App Store
-ani Google Play ešte nevyšiel.
+Verzia pre Android je na Google Play.

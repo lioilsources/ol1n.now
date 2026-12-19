@@ -27,4 +27,4 @@ Die Arenen heißen Metropolis, MistyPeaks, DuneSea, Volcano und Orbit. Das Gelä
 
 Am Computer Pfeiltasten und Leertaste oder ein Gamepad (Xbox, DualShock). Am Handy ein virtueller Stick und Feuertasten, Steuern durch Neigen ist in den Einstellungen optional.
 
-Keine Werbung, keine In-App-Käufe, es werden keine Daten gesammelt. Desktop und Android stehen zum Download bereit, iOS gibt es vorerst nur in TestFlight.
+Keine Werbung, keine In-App-Käufe, es werden keine Daten gesammelt. Die App gibt es im App Store und bei Google Play.

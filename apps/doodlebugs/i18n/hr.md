@@ -27,4 +27,4 @@ Arene su Metropolis, MistyPeaks, DuneSea, Volcano i Orbit. Teren u prvom planu m
 
 Na računalu strelice i razmaknica ili gamepad (Xbox, DualShock). Na mobitelu virtualna palica i okidači za pucanje; upravljanje naginjanjem mobitela uključuje se po želji u postavkama.
 
-Bez oglasa, bez kupnji unutar aplikacije, ne prikupljaju se nikakvi podaci. Verzije za računalo i Android mogu se preuzeti, iOS je zasad samo u TestFlightu.
+Bez oglasa, bez kupnji unutar aplikacije, ne prikupljaju se nikakvi podaci. Aplikacija je u App Storeu i na Google Playu.

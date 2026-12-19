@@ -36,5 +36,4 @@ világ népművészete, Fantasy és sci-fi, Természet és realizmus, Luxus)
 egyenként, egyszeri vásárlással vehető meg az áruházban, vagy mind egyszerre.
 Pénzért semmi olyat nem lehet venni, ami segítene a játékban.
 
-Egyelőre ez egy tesztverzió. Androidra letölthető APK van, az App Store-ban és
-a Google Playen még nem jelent meg.
+Az androidos változat elérhető a Google Playen.

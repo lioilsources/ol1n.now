@@ -37,5 +37,4 @@ populaires, Fantasy & SF, Nature & réalisme, Luxe) s’achètent séparément, 
 achat unique dans la boutique, ou tous d’un coup. Rien de ce qui s’achète ne
 donne d’avantage dans le jeu.
 
-Pour l’instant, c’est une version de test. Un APK est disponible pour Android ;
-le jeu n’est pas encore sorti sur l’App Store ni sur Google Play.
+La version Android est sur Google Play.

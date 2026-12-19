@@ -36,8 +36,7 @@ Editor, praset terbina dalam, eksport PNG dan GIF, emoji dan huruf bersambung
 adalah percuma. Yang akan berbayar ialah kandungan tambahan — pek huruf bertema
 dengan praset sendiri (Tulisan Tangan, Kaligrafi, Poster & Tulisan, Untuk
 Kanak-kanak, Bahan) — dan menyimpan praset sendiri. Anda boleh mencuba set yang
-dikunci dalam editor; bayaran hanya diminta semasa menyimpan. Pek akan dijual di
-App Store dan Google Play, tempat aplikasi ini belum tersedia. Dalam versi
+dikunci dalam editor; bayaran hanya diminta semasa menyimpan. Versi Android ada di Google Play. Dalam versi
 Windows dan Linux, semuanya dibuka.
 
 Dua bahagian: alat dalam Go yang menghasilkan set aksara daripada imbasan

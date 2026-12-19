@@ -27,4 +27,4 @@ Az arénák: Metropolis, MistyPeaks, DuneSea, Volcano és Orbit. Az előtérben 
 
 Számítógépen nyilak és szóköz, vagy kontroller (Xbox, DualShock). Telefonon virtuális kar és tűzgombok; a telefon döntésével való irányítás a beállításokban kapcsolható be.
 
-Nincs reklám, nincs alkalmazáson belüli vásárlás, semmilyen adatot nem gyűjt. Az asztali és az androidos változat letölthető, az iOS egyelőre csak TestFlightban érhető el.
+Nincs reklám, nincs alkalmazáson belüli vásárlás, semmilyen adatot nem gyűjt. Az alkalmazás elérhető az App Store-ban és a Google Playen.

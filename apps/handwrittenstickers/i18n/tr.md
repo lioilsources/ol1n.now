@@ -33,8 +33,7 @@ Editör, yerleşik ön ayarlar, PNG ve GIF dışa aktarma, emojiler ve bitişik 
 ücretsiz. Ücretli olacak olanlar ekstra içerik — kendi ön ayarlarıyla gelen
 temalı yazı paketleri (El Yazıları, Kaligrafi, Afiş ve Yazılar, Çocuklar İçin,
 Malzemeler) — ve kendi ön ayarlarını kaydetmek. Kilitli bir seti editörde
-deneyebilirsin; ödeme ancak kaydederken gündeme gelir. Paketler, uygulamanın
-henüz bulunmadığı App Store ve Google Play'de satılacak. Windows ve Linux
+deneyebilirsin; ödeme ancak kaydederken gündeme gelir. Android sürümü Google Play'de. Windows ve Linux
 sürümünde her şey açık.
 
 İki parça: şablon taramasından veya bir yazı tipinden karakter seti üreten Go ile

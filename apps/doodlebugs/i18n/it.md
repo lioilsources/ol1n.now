@@ -27,4 +27,4 @@ Le arene sono Metropolis, MistyPeaks, DuneSea, Volcano e Orbit. Il terreno in pr
 
 Sul computer frecce e barra spaziatrice, oppure un gamepad (Xbox, DualShock). Sul telefono una levetta virtuale e grilletti per sparare; il controllo inclinando il telefono è opzionale nelle impostazioni.
 
-Niente pubblicità, niente acquisti in-app, nessun dato raccolto. Desktop e Android si possono scaricare, iOS per ora è solo su TestFlight.
+Niente pubblicità, niente acquisti in-app, nessun dato raccolto. L'app è su App Store e su Google Play.

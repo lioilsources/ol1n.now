@@ -104,7 +104,6 @@ PDF.
 
 Astro je ve vývoji. Výpočet i obrazovky jsou hotové a české texty
 výkladu jsou napsané všechny, přes 2 200. Vygeneroval je jazykový model
-podle pravidel projektu a prošly automatickou kontrolou. Android APK je
-ke stažení z vydání na GitHubu, v App Storu ani na Google Play appka
-zatím není. Zdrojový kód je na
+podle pravidel projektu a prošly automatickou kontrolou. Verze pro Android je
+na Google Play. Zdrojový kód je na
 [github.com/lioilsources/Astro](https://github.com/lioilsources/Astro).

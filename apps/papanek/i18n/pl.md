@@ -29,4 +29,4 @@ Za darmo jest 50 przepisów z różnych kuchni: czeskiej, włoskiej, wietnamskie
 
 Papánek nie potrzebuje internetu ani rejestracji i nie ma reklam ani analityki firm trzecich. Na własny serwer twórcy trafiają tylko anonimowe statystyki użytkowania bez identyfikatorów, a możesz je wyłączyć w Ustawieniach. Nie biorą w tym udziału żadne SDK firm trzecich, twój adres IP nie jest zapisywany, a statystyk nie da się z tobą powiązać. Surowe zdarzenia są usuwane po 365 dniach; zostają tylko dzienne sumy. Przepisy i zdjęcia są w samej aplikacji. Aplikacja jest po czesku i po angielsku.
 
-Wciąż w rozwoju: pierwsza wersja testowa 0.1 jest w TestFlight na iPhone'a oraz jako APK na Androida w sekcji **Do pobrania**.
+Wersja na Androida jest w Google Play.

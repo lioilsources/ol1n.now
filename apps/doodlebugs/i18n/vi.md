@@ -27,4 +27,4 @@ Các đấu trường gồm Metropolis, MistyPeaks, DuneSea, Volcano và Orbit. 
 
 Trên máy tính dùng phím mũi tên và phím cách, hoặc tay cầm (Xbox, DualShock). Trên điện thoại có cần điều khiển ảo và nút bắn; điều khiển bằng cách nghiêng điện thoại là tùy chọn trong cài đặt.
 
-Không quảng cáo, không mua hàng trong ứng dụng, không thu thập dữ liệu. Bản desktop và Android có thể tải về, iOS hiện mới chỉ có trên TestFlight.
+Không quảng cáo, không mua hàng trong ứng dụng, không thu thập dữ liệu. Ứng dụng có trên App Store và Google Play.

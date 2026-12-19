@@ -34,8 +34,7 @@ L'editor, els presets integrats, l'exportació a PNG i GIF, els emoji i les
 lletres lligades són gratis. Es pagarà pel contingut extra — paquets temàtics de
 lletres amb presets propis (Manuscrites, Cal·ligrafia, Cartells i rètols, Per a
 infants, Materials) — i per desar presets propis. Pots provar un joc bloquejat a
-l'editor; el pagament només arriba en desar. Els paquets es vendran a l'App Store
-i a Google Play, on l'app encara no és. A la versió per a Windows i Linux tot
+l'editor; el pagament només arriba en desar. La versió per a Android és a Google Play. A la versió per a Windows i Linux tot
 està desbloquejat.
 
 Dues parts: una eina en Go que converteix l'escaneig de la plantilla o una font

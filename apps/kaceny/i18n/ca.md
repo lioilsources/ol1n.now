@@ -35,5 +35,4 @@ del món, Fantasia i ciència-ficció, Natura i realisme, Luxe) es compren per
 separat amb una compra única a la botiga, o tots alhora. Amb diners no es pot
 comprar res que doni avantatge en el joc.
 
-De moment és una versió de prova. Per a Android hi ha un APK per baixar; el
-joc encara no ha sortit a l’App Store ni a Google Play.
+La versió per a Android és a Google Play.

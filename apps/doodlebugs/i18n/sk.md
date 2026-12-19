@@ -27,4 +27,4 @@ Arény sú Metropolis, MistyPeaks, DuneSea, Volcano a Orbit. Terén v popredí s
 
 Na počítači šípky a medzerník alebo gamepad (Xbox, DualShock). Na telefóne virtuálna páčka a spúšte na streľbu, náklon telefónom je voliteľný v nastaveniach.
 
-Bez reklám, bez nákupov v aplikácii, nezbierajú sa žiadne dáta. Desktop a Android sú na stiahnutie, iOS zatiaľ iba v TestFlighte.
+Bez reklám, bez nákupov v aplikácii, nezbierajú sa žiadne dáta. Appka je v App Store aj na Google Play.

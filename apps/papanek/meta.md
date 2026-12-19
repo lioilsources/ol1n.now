@@ -63,5 +63,4 @@ stran, IP adresa se neukládá a nedají se spojit s tebou. Syrové záznamy se 
 dnech mažou a zůstanou z nich jen denní součty.
 Recepty i obrázky jsou přímo v appce. Appka je česky i anglicky.
 
-Zatím ve vývoji: první testovací verze 0.1 je v TestFlightu pro iPhone
-a jako APK pro Android v sekci **Ke stažení**.
+Verze pro Android je na Google Play.

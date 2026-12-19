@@ -27,4 +27,4 @@ Arenaerne er Metropolis, MistyPeaks, DuneSea, Volcano og Orbit. Terrænet i forg
 
 På computeren piletaster og mellemrum eller en gamepad (Xbox, DualShock). På telefonen en virtuel stick og skydeknapper; styring ved at vippe telefonen kan slås til i indstillingerne.
 
-Ingen reklamer, ingen køb i appen, ingen data indsamles. Desktop og Android kan downloades, iOS findes indtil videre kun i TestFlight.
+Ingen reklamer, ingen køb i appen, ingen data indsamles. Appen er i App Store og på Google Play.

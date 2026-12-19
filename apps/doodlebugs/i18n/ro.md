@@ -27,4 +27,4 @@ Arenele sunt Metropolis, MistyPeaks, DuneSea, Volcano și Orbit. Terenul din pri
 
 Pe calculator, săgeți și bara de spațiu sau un gamepad (Xbox, DualShock). Pe telefon, un joystick virtual și trăgaci pentru foc; pilotarea prin înclinarea telefonului e opțională în setări.
 
-Fără reclame, fără achiziții în aplicație, nu se colectează date. Versiunile pentru calculator și Android se pot descărca, iOS deocamdată doar în TestFlight.
+Fără reclame, fără achiziții în aplicație, nu se colectează date. Aplicația este în App Store și în Google Play.

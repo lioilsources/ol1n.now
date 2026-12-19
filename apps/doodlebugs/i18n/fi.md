@@ -27,4 +27,4 @@ Areenat ovat Metropolis, MistyPeaks, DuneSea, Volcano ja Orbit. Etualan maaston 
 
 Tietokoneella nuolinäppäimet ja välilyönti tai peliohjain (Xbox, DualShock). Puhelimella virtuaalinen sauva ja laukaisimet ampumiseen; ohjaus puhelinta kallistamalla on valinnainen asetuksissa.
 
-Ei mainoksia, ei sovelluksen sisäisiä ostoja, mitään tietoja ei kerätä. Tietokone- ja Android-versiot voi ladata, iOS on toistaiseksi vain TestFlightissa.
+Ei mainoksia, ei sovelluksen sisäisiä ostoja, mitään tietoja ei kerätä. Sovellus on App Storessa ja Google Playssa.

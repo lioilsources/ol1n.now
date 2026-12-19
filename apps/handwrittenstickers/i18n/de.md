@@ -37,9 +37,7 @@ Editor, eingebaute Presets, PNG- und GIF-Export, Emoji und verbundene Buchstaben
 sind kostenlos. Bezahlt wird für zusätzliche Inhalte — thematische Schriftpakete
 mit eigenen Presets (Handschriften, Kalligrafie, Plakate und Schriftzüge, Für
 Kinder, Materialien) — und für das Speichern eigener Presets. Ein gesperrtes Set
-kannst du im Editor ausprobieren, bezahlt wird erst beim Speichern. Die Pakete
-gibt es dann im App Store und bei Google Play, wo die App noch nicht erhältlich
-ist. In der Version für Windows und Linux ist alles freigeschaltet.
+kannst du im Editor ausprobieren, bezahlt wird erst beim Speichern. Die Android-Version gibt es bei Google Play. In der Version für Windows und Linux ist alles freigeschaltet.
 
 Zwei Teile: ein Tool in Go, das aus dem Scan einer Vorlage oder aus einer Schrift
 ein Zeichen-Set macht, und eine App in Flutter, die daraus Text zusammensetzt

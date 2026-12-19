@@ -27,4 +27,4 @@ Areny to Metropolis, MistyPeaks, DuneSea, Volcano i Orbit. Teren na pierwszym pl
 
 Na komputerze strzałki i spacja albo gamepad (Xbox, DualShock). Na telefonie wirtualny drążek i spusty do strzelania; sterowanie przechylaniem telefonu można włączyć w ustawieniach.
 
-Bez reklam, bez zakupów w aplikacji, żadne dane nie są zbierane. Wersje na komputer i Androida są do pobrania, iOS na razie tylko w TestFlight.
+Bez reklam, bez zakupów w aplikacji, żadne dane nie są zbierane. Aplikacja jest w App Store i w Google Play.

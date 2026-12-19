@@ -29,4 +29,4 @@ Tu ajoutes les ingrédients en tapant, avec des suggestions qui comprennent le t
 
 Papánek n'a besoin ni d'internet ni d'inscription, et n'a ni publicité ni outils d'analyse tiers. Seules des statistiques d'utilisation anonymes, sans identifiant, partent vers le propre serveur du développeur, et tu peux les désactiver dans les Réglages. Aucun SDK tiers n'intervient, ton adresse IP n'est pas conservée et rien ne peut être relié à toi. Les données brutes sont supprimées au bout de 365 jours ; seuls des totaux quotidiens sont conservés. Les recettes et les images sont directement dans l'appli. L'appli est en tchèque et en anglais.
 
-Encore en développement : la première version de test 0.1 est disponible sur TestFlight pour iPhone et en APK pour Android dans la section **Téléchargements**.
+La version Android est sur Google Play.

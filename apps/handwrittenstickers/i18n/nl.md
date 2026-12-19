@@ -35,8 +35,7 @@ zijn gratis. Betalen doe je straks voor extra inhoud — thematische
 letterpakketten met eigen presets (Handschriften, Kalligrafie, Posters en
 belettering, Voor kinderen, Materialen) — en voor het opslaan van eigen presets.
 Een vergrendelde set kun je in de editor uitproberen; betalen komt pas bij het
-opslaan. De pakketten worden verkocht in de App Store en Google Play, waar de app
-nog niet staat. In de versie voor Windows en Linux is alles ontgrendeld.
+opslaan. De Android-versie staat op Google Play. In de versie voor Windows en Linux is alles ontgrendeld.
 
 Twee delen: een tool in Go die van een scan van het sjabloon of van een lettertype
 een tekenset maakt, en een app in Flutter die daar tekst mee samenstelt (repo

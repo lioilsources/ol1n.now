@@ -35,5 +35,4 @@ popular, Fantasía y sci-fi, Realismo natural, Lujo) se compran por separado
 con una compra única en la tienda, o todos a la vez. Con dinero no se puede
 comprar nada que dé ventaja en el juego.
 
-Por ahora es una versión de prueba. Para Android hay un APK para descargar; el
-juego todavía no ha salido en App Store ni en Google Play.
+La versión para Android está en Google Play.

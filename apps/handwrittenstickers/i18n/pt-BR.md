@@ -35,9 +35,7 @@ O editor, os presets que já vêm com o app, a exportação em PNG e GIF, os emo
 as letras ligadas são grátis. Vai ser pago o conteúdo extra — pacotes temáticos
 de letras com presets próprios (Manuscritas, Caligrafia, Cartazes e letreiros,
 Para crianças, Materiais) — e salvar presets próprios. Você pode testar um
-conjunto bloqueado no editor; o pagamento só aparece na hora de salvar. Os
-pacotes vão ser vendidos na App Store e no Google Play, onde o app ainda não
-está. Na versão para Windows e Linux, tudo está desbloqueado.
+conjunto bloqueado no editor; o pagamento só aparece na hora de salvar. A versão para Android está no Google Play. Na versão para Windows e Linux, tudo está desbloqueado.
 
 Duas partes: uma ferramenta em Go que transforma o escaneamento do modelo ou uma
 fonte num conjunto de caracteres, e um app em Flutter que monta o texto com eles

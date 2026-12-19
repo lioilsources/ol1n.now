@@ -35,8 +35,7 @@ Editor, preset bawaan, ekspor PNG dan GIF, emoji, dan huruf sambung itu gratis.
 Yang berbayar nanti adalah konten tambahan — paket huruf bertema dengan preset
 sendiri (Tulisan Tangan, Kaligrafi, Poster & Tulisan, Untuk Anak, Bahan) — dan
 menyimpan preset sendiri. Set yang terkunci bisa kamu coba di editor;
-pembayaran baru muncul saat menyimpan. Paket akan dijual di App Store dan Google
-Play, tempat aplikasi ini belum tersedia. Di versi Windows dan Linux semuanya
+pembayaran baru muncul saat menyimpan. Versi Android tersedia di Google Play. Di versi Windows dan Linux semuanya
 terbuka.
 
 Dua bagian: alat berbasis Go yang membuat set karakter dari pindaian templat

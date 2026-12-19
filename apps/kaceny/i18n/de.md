@@ -36,5 +36,4 @@ Volkskunst, Fantasy & Sci-Fi, Natur & Realismus, Luxus) kaufst du einzeln per
 einmaligem In-App-Kauf oder alle auf einmal. Für Geld gibt es nichts, was dir
 im Spiel einen Vorteil verschafft.
 
-Noch ist das ein Testbuild. Für Android gibt es eine APK zum Download, im App
-Store und bei Google Play ist das Spiel noch nicht erschienen.
+Die Android-Version gibt es bei Google Play.

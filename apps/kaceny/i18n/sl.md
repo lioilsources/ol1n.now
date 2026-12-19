@@ -33,5 +33,4 @@ letni časi, Ljudska umetnost sveta, Fantazija in znanstvena fantastika, Narava
 in realizem, Razkošje) kupiš posamično z enkratnim nakupom v trgovini ali vse
 naenkrat. Za denar ni mogoče kupiti ničesar, kar bi pomagalo v igri.
 
-Zaenkrat gre za testno različico. Za Android je na voljo APK za prenos, v App
-Store in Google Play pa igra še ni izšla.
+Različica za Android je na Google Playu.

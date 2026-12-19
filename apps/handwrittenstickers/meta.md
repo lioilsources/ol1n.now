@@ -44,8 +44,8 @@ Editor, vestavěné presety, export PNG i GIF, emoji a navazování písmen jsou
 zdarma. Platit se bude za obsah navíc, tematické balíčky písem s vlastními
 presety (Rukopisy, Kaligrafie, Plakát a nápisy, Pro děti, Materiály), a za
 ukládání vlastních presetů. Zamčenou sadu jde v editoru
-vyzkoušet, placení přijde na řadu až při uložení. Balíčky se budou kupovat
-v App Store a Google Play, kde aplikace zatím není. Ve verzi pro Windows
+vyzkoušet, placení přijde na řadu až při uložení. Verze pro Android
+je na Google Play. Ve verzi pro Windows
 a Linux je odemčené všechno.
 
 Dvě části: nástroj v Go, který ze skenu šablony nebo z fontu vyrobí sadu
