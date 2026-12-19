@@ -10,7 +10,7 @@ desktop: macos
 mobile: android
 artifacts: macos
 visuals: {n} obrázků — panely pěti dětských příběhů, srovnání dvou stylů a character sheety.
-appstore:
+appstore: https://apps.apple.com/app/id6825365010
 playstore: https://play.google.com/store/apps/details?id=com.ol1n.webtoon
 testflight:
 ---

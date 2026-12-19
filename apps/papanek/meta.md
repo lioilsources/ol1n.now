@@ -10,7 +10,7 @@ desktop:
 mobile: android,ios
 artifacts: android
 appstore:
-playstore:
+playstore: https://play.google.com/store/apps/details?id=com.ol1n.papanek
 testflight:
 ---
 Papánek je kuchařka pro lidi, kteří vaří málo nebo vůbec. Napíšeš, co máš

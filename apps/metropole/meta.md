@@ -10,7 +10,7 @@ mobile: android,ios,web
 artifacts: none
 visuals: {n} pohlednic z Pasu — ke každé památce jedna, v ilustrovaném stylu svého města.
 appstore:
-playstore:
+playstore: https://play.google.com/store/apps/details?id=com.ol1n.metropole
 testflight:
 play: https://lioilsources.github.io/GTT/
 ---

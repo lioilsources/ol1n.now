@@ -9,8 +9,8 @@ desktop: windows,macos,linux
 mobile: android,ios
 langs: cs,en,ar,bn,ca,da,de,el,es,fi,fr,gu,he,hi,hr,hu,id,it,ja,kn,ko,ml,mr,ms,nb,nl,or,pa,pl,pt-BR,pt-PT,ro,ru,sk,sl,sv,ta,te,th,tr,uk,ur,vi,zh-Hans,zh-Hant
 visuals: {n} kusů artworku — trupy, kamufláže, arény a parallax terén.
-appstore:
-playstore:
+appstore: https://apps.apple.com/app/id6785406119
+playstore: https://play.google.com/store/apps/details?id=com.ol1n.doodlebugsRevival
 testflight:
 ---
 DoodlebugsRevival je arkádová letecká střílečka pro víc hráčů, kteří sedí
