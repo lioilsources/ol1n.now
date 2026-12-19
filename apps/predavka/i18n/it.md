@@ -3,7 +3,7 @@ tagline: Una cucina tranquilla nell'ora di punta: i cuochi sentono le comande, l
 ---
 Nell'ora di punta, al ristorante si perde tempo tra la cucina e la sala. Le comande si accumulano sulla linea, i camerieri entrano in cucina per chiedere quando esce il tavolo sette, e i piatti già pronti si raffreddano al pass perché nessuno se n'è accorto. Předávka risolve tutto questo senza costringere nessuno a guardare altri schermi: **i cuochi sentono le comande**, **la sala vede su un unico display tra quanti minuti arriva cosa e a quale tavolo**, e il piatto pronto al pass, dopo qualche minuto, chiede da solo di essere ritirato.
 
-Tutto gira nel ristorante su un solo piccolo computer: niente cloud, niente canone mensile per i server, e in ceco. Se cade internet, il servizio va avanti.
+Tutto gira nel ristorante su un solo piccolo computer: niente cloud, niente canone mensile per i server, e in ceco. Se cade internet, il servizio va avanti. Ogni mese si pagano solo gestione e manutenzione (aggiornamenti e modifiche); il prezzo è nell'[offerta per i ristoranti](business.it.html#gastro).
 
 ### La cucina ascolta, non deve leggere
 

@@ -3,7 +3,7 @@ tagline: Mirna kuhinja v konici — kuharji slišijo naročila, strežba vidi, �
 ---
 V konici restavracija izgublja čas med kuhinjo in strežnim prostorom. Boni se kopičijo na liniji, natakarji hodijo v kuhinjo spraševat, kdaj bo miza sedem, hrana, ki je že gotova, pa se hladi na pultu za izdajo, ker je nihče ni opazil. Předávka to rešuje brez dodatnega gledanja v zaslone: **kuharji naročila slišijo**, **strežba na enem zaslonu vidi, čez koliko minut kaj pride in na katero mizo**, gotova hrana na pultu pa se po nekaj minutah sama oglasi, naj jo kdo odnese.
 
-Vse teče v restavraciji na enem majhnem računalniku: brez oblaka, brez mesečne naročnine za strežnike in v češčini. Če zmanjka interneta, storitev deluje naprej.
+Vse teče v restavraciji na enem majhnem računalniku: brez oblaka, brez mesečne naročnine za strežnike in v češčini. Če zmanjka interneta, storitev deluje naprej. Mesečno se plačujeta le delovanje in vzdrževanje (posodobitve in prilagoditve); cena je v [ponudbi za restavracije](business.en.html#gastro).
 
 ### Kuhinja sliši, ni ji treba brati
 

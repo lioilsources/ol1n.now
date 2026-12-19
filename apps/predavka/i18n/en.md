@@ -3,7 +3,7 @@ tagline: A calm kitchen at rush hour — cooks hear the orders, servers see how 
 ---
 At rush hour, a restaurant loses time between the kitchen and the floor. Tickets pile up on the line, servers walk into the kitchen to find out when table seven will be ready, and food that's done goes cold on the pass because nobody noticed it. Předávka fixes this without anyone staring at more screens: **cooks hear the orders**, **servers see on one display how many minutes until what arrives and for which table**, and finished food on the pass asks to be picked up on its own after a few minutes.
 
-Everything runs in the restaurant on one small computer: no cloud, no monthly server fees, and in Czech. If the internet goes down, service carries on.
+Everything runs in the restaurant on one small computer: no cloud, no monthly server fees, and in Czech. If the internet goes down, service carries on. The only monthly charge is for operation and maintenance (updates and adjustments); the price is in the [offer for restaurants](business.en.html#gastro).
 
 ### The kitchen listens, no reading needed
 

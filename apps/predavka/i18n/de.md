@@ -3,7 +3,7 @@ tagline: Ruhige Küche zur Stoßzeit — die Köche hören die Bestellungen, der
 ---
 Zur Stoßzeit geht im Restaurant Zeit zwischen Küche und Gastraum verloren. Die Bons stapeln sich am Posten, der Service läuft in die Küche, um zu fragen, wann Tisch sieben fertig ist, und fertige Gerichte werden am Pass kalt, weil sie niemand bemerkt hat. Předávka löst das, ohne dass jemand noch mehr auf Bildschirme schauen muss: **Die Köche hören die Bestellungen**, **der Service sieht auf einem Display, in wie vielen Minuten was an welchen Tisch kommt**, und fertiges Essen am Pass meldet sich nach ein paar Minuten von selbst zur Abholung.
 
-Alles läuft im Restaurant auf einem einzigen kleinen Computer: ohne Cloud, ohne monatliche Servergebühren und auf Tschechisch. Fällt das Internet aus, läuft der Service weiter.
+Alles läuft im Restaurant auf einem einzigen kleinen Computer: ohne Cloud, ohne monatliche Servergebühren und auf Tschechisch. Fällt das Internet aus, läuft der Service weiter. Monatlich fallen nur Betrieb und Wartung an (Updates und Anpassungen); den Preis nennt das [Angebot für Restaurants](business.de.html#gastro).
 
 ### Die Küche hört zu, statt zu lesen
 

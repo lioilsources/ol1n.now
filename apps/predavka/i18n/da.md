@@ -3,7 +3,7 @@ tagline: Et roligt køkken i myldretiden — kokkene hører bestillingerne, tjen
 ---
 I myldretiden taber en restaurant tid mellem køkkenet og salen. Bonerne hober sig op ved linjen, tjenerne går ud i køkkenet for at spørge, hvornår bord syv er klar, og mad, der er færdig, bliver kold på pas'en, fordi ingen har set den. Předávka løser det, uden at nogen skal kigge på flere skærme: **kokkene hører bestillingerne**, **tjenerne ser på én skærm, om hvor mange minutter hvad kommer, og til hvilket bord**, og færdig mad på pas'en melder sig selv efter et par minutter til afhentning.
 
-Alt kører i restauranten på én lille computer: uden cloud, uden månedligt gebyr for servere og på tjekkisk. Går internettet ned, kører servicen videre.
+Alt kører i restauranten på én lille computer: uden cloud, uden månedligt gebyr for servere og på tjekkisk. Går internettet ned, kører servicen videre. Det eneste, der betales månedligt, er drift og vedligeholdelse (opdateringer og tilpasninger); prisen står i [tilbuddet til restauranter](business.en.html#gastro).
 
 ### Køkkenet lytter, behøver ikke læse
 

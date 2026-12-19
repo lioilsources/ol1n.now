@@ -3,7 +3,7 @@ tagline: Mirna kuhinja u špici — kuhari čuju narudžbe, konobari vide za kol
 ---
 U špici restoran gubi vrijeme između kuhinje i sale. Bonovi se gomilaju na liniji, konobari ulaze u kuhinju pitati kad će stol sedam, a hrana koja je gotova hladi se na pultu za izdavanje jer je nitko nije primijetio. Předávka to rješava bez dodatnog gledanja u ekrane: **kuhari čuju narudžbe**, **konobari na jednom zaslonu vide za koliko minuta što stiže i na koji stol**, a gotova hrana na pultu nakon nekoliko minuta sama traži da je netko odnese.
 
-Sve radi u restoranu na jednom malom računalu: bez oblaka, bez mjesečne naknade za servere i na češkom. Ako nestane interneta, usluga radi dalje.
+Sve radi u restoranu na jednom malom računalu: bez oblaka, bez mjesečne naknade za servere i na češkom. Ako nestane interneta, usluga radi dalje. Mjesečno se plaćaju samo rad i održavanje (ažuriranja i prilagodbe); cijena je u [ponudi za restorane](business.en.html#gastro).
 
 ### Kuhinja čuje, ne mora čitati
 

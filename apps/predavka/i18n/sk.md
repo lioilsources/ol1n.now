@@ -3,7 +3,7 @@ tagline: Pokojná kuchyňa v špičke — kuchári počujú objednávky, obsluha
 ---
 V špičke sa v reštaurácii stráca čas medzi kuchyňou a sálou. Bloky sa kopia na linke, obsluha chodí do kuchyne zisťovať, kedy bude stôl sedem, a jedlo, ktoré je hotové, chladne na výdaji, pretože si ho nikto nevšimol. Předávka to rieši bez ďalšieho pozerania do obrazoviek: **kuchári objednávky počujú**, **obsluha na jednom displeji vidí, o koľko minút čo príde a na ktorý stôl**, a hotové jedlo sa po pár minútach na výdaji samo prihlási o vyzdvihnutie.
 
-Všetko beží v reštaurácii na jednom malom počítači: bez cloudu, bez mesačného poplatku za servery a po česky. Pri výpadku internetu služba beží ďalej.
+Všetko beží v reštaurácii na jednom malom počítači: bez cloudu, bez mesačného poplatku za servery a po česky. Pri výpadku internetu služba beží ďalej. Mesačne sa platí len prevádzka a údržba (aktualizácie a úpravy); cenu nájdete v [ponuke pre reštaurácie](business.en.html#gastro).
 
 ### Kuchyňa počuje, nemusí čítať
 

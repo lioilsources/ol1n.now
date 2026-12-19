@@ -3,7 +3,7 @@ tagline: Dapur yang tenang pada waktu puncak — tukang masak mendengar pesanan,
 ---
 Pada waktu puncak, restoran kehilangan masa antara dapur dan ruang makan. Resit pesanan bertimbun di barisan, pelayan masuk ke dapur bertanya bila meja tujuh siap, dan makanan yang sudah siap menjadi sejuk di kaunter hidangan kerana tiada siapa perasan. Předávka menyelesaikannya tanpa perlu sesiapa merenung lebih banyak skrin: **tukang masak mendengar pesanan**, **pelayan nampak pada satu paparan berapa minit lagi apa yang tiba dan ke meja mana**, dan makanan siap di kaunter hidangan akan meminta untuk diambil sendiri selepas beberapa minit.
 
-Semuanya berjalan di restoran pada satu komputer kecil: tanpa awan, tanpa yuran bulanan untuk pelayan, dan dalam bahasa Czech. Jika internet terputus, perkhidmatan terus berjalan.
+Semuanya berjalan di restoran pada satu komputer kecil: tanpa awan, tanpa yuran bulanan untuk pelayan, dan dalam bahasa Czech. Jika internet terputus, perkhidmatan terus berjalan. Bayaran bulanan hanyalah untuk operasi dan penyelenggaraan (kemas kini dan pelarasan); harganya ada dalam [tawaran untuk restoran](business.en.html#gastro).
 
 ### Dapur mendengar, tak perlu membaca
 

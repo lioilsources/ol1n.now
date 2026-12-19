@@ -3,7 +3,7 @@ tagline: Yoğun saatte sakin bir mutfak — aşçılar siparişleri duyar, servi
 ---
 Yoğun saatlerde restoranda mutfakla salon arasında zaman kaybolur. Fişler hatta birikir, garsonlar yedi numaralı masanın ne zaman çıkacağını sormak için mutfağa girer ve hazır olan yemek kimse fark etmediği için servis tezgâhında soğur. Předávka bunu kimsenin daha fazla ekrana bakmasına gerek kalmadan çözer: **aşçılar siparişleri duyar**, **servis tek bir ekranda neyin kaç dakika sonra ve hangi masaya geleceğini görür**, servis tezgâhındaki hazır yemek de birkaç dakika sonra alınması için kendiliğinden haber verir.
 
-Her şey restoranda tek bir küçük bilgisayarda çalışır: bulut yok, sunucular için aylık ücret yok, dil Çekçe. İnternet kesilse de servis devam eder.
+Her şey restoranda tek bir küçük bilgisayarda çalışır: bulut yok, sunucular için aylık ücret yok, dil Çekçe. İnternet kesilse de servis devam eder. Aylık olarak yalnızca işletim ve bakım (güncellemeler ve düzenlemeler) için ödeme yapılır; fiyat [restoranlara yönelik teklifte](business.en.html#gastro) yer alır.
 
 ### Mutfak duyar, okuması gerekmez
 

@@ -3,7 +3,7 @@ tagline: Dapur yang tenang saat jam sibuk — koki mendengar pesanan, pramusaji 
 ---
 Saat jam sibuk, restoran kehilangan waktu di antara dapur dan ruang makan. Struk pesanan menumpuk di lini, pramusaji masuk ke dapur menanyakan kapan meja tujuh siap, dan makanan yang sudah jadi mendingin di meja saji karena tidak ada yang melihatnya. Předávka mengatasinya tanpa membuat siapa pun menatap lebih banyak layar: **koki mendengar pesanan**, **pramusaji melihat di satu layar berapa menit lagi apa yang datang dan ke meja mana**, dan makanan yang sudah siap di meja saji akan minta diambil sendiri setelah beberapa menit.
 
-Semuanya berjalan di restoran pada satu komputer kecil: tanpa cloud, tanpa biaya server bulanan, dan dalam bahasa Ceko. Kalau internet mati, layanan tetap berjalan.
+Semuanya berjalan di restoran pada satu komputer kecil: tanpa cloud, tanpa biaya server bulanan, dan dalam bahasa Ceko. Kalau internet mati, layanan tetap berjalan. Yang dibayar tiap bulan hanya operasional dan pemeliharaan (pembaruan dan penyesuaian); harganya ada di [penawaran untuk restoran](business.en.html#gastro).
 
 ### Dapur mendengar, tak perlu membaca
 
