@@ -18,7 +18,7 @@
   <ul class="biz-rules">
     <li><b>I dati restano da voi</b>Dove possibile, tutto gira sulla vostra macchina o sul vostro account.</li>
     <li><b>Prezzo fisso</b>Niente crediti né costi per utente. Il listino è su questa pagina.</li>
-    <li><b>Prima un piccolo pilota</b>Un test a pagamento sulle vostre richieste reali. Se non ha senso, ve lo dico.</li>
+    <li><b>Prima un piccolo pilota</b>Un test sulle vostre richieste reali. Se non ha senso, ve lo dico.</li>
   </ul>
 </header>
 
@@ -280,15 +280,15 @@
         <div class="straight">
           <h3>In tutta franchezza</h3>
           <ul>
-            <li>Per ora non è in uso in nessuna azienda. Il primo cliente fa da pilota e per questo paga meno.</li>
-            <li>Senza segnale l'app per ora non registra. La modalità offline è pronta, ma non attiva.</li>
+            <li>Per ora non è in uso in nessuna azienda. Il primo cliente fa da pilota e per questo il pilota è gratis.</li>
+            <li>Senza segnale l'app per ora non registra. La modalità offline non c'è ancora.</li>
             <li>Il registro chilometrico nell'app non c'è. Posso aggiungere la registrazione manuale dei viaggi, senza tracciare la posizione.</li>
             <li>Non c'è integrazione con Pohoda o Money S3 (software di contabilità cechi). Ricevete un CSV.</li>
           </ul>
         </div>
         <h3>Prezzi</h3>
         <table class="price">
-          <tr><th>Pilota: una squadra fino a 10 persone, 4 settimane</th><td>12.000 CZK<span class="sub">detratto dall'implementazione</span></td></tr>
+          <tr><th>Pilota: una squadra fino a 10 persone, 4 settimane</th><td>gratis</td></tr>
           <tr><th>Implementazione: commesse, ruoli, esportazione per le paghe, formazione</th><td>45.000 CZK</td></tr>
           <tr><th>Gestione e manutenzione</th><td>120 CZK per utente al mese<span class="sub">minimo 2.500 CZK</span></td></tr>
           <tr><th>Registro chilometrico manuale</th><td>da 30.000 CZK</td></tr>
@@ -494,7 +494,7 @@
         </div>
         <h3>Prezzi</h3>
         <table class="price">
-          <tr><th>Pilota: i vostri appartamenti su un'installazione non pubblica, 6 settimane</th><td>25.000 CZK<span class="sub">detratto dall'implementazione</span></td></tr>
+          <tr><th>Pilota: i vostri appartamenti su un'installazione non pubblica, 6 settimane</th><td>gratis</td></tr>
           <tr><th>Implementazione con il vostro marchio: dominio, modelli di contratto, collegamento bancario, formazione</th><td>140.000 CZK</td></tr>
           <tr><th>Gestione e manutenzione, server nell'UE inclusi</th><td>150 CZK per appartamento al mese<span class="sub">minimo 6.000 CZK</span></td></tr>
           <tr><th>Solo gestione degli affitti: contratti, pagamenti e portafoglio, senza annunci</th><td>da 60.000 CZK</td></tr>
@@ -567,16 +567,16 @@
         <div class="straight">
           <h3>In tutta franchezza</h3>
           <ul>
-            <li>È un prototipo completo, provato in una simulazione del servizio. In un ristorante vero non ha ancora girato. Il primo cliente fa da pilota e per questo paga meno.</li>
+            <li>È un prototipo completo, provato in una simulazione del servizio. In un ristorante vero non ha ancora girato. Il primo cliente fa da pilota e per questo il pilota è gratis.</li>
             <li>Quanto la voce sia comprensibile nel rumore della cappa lo verificheremo da voi. Potrebbero servire più altoparlanti.</li>
-            <li>Computer, altoparlanti, tablet e TV non sono compresi nel prezzo. Vi consiglierò modelli precisi.</li>
+            <li>L'hardware per il pilota lo fornisco io. Computer, altoparlanti, tablet e TV non sono compresi nel prezzo dell'implementazione. Vi consiglierò modelli precisi.</li>
             <li>La lettura delle comande presuppone una stampante collegata in rete.</li>
             <li>Voce e display per ora sono solo in ceco.</li>
           </ul>
         </div>
         <h3>Prezzi</h3>
         <table class="price">
-          <tr><th>Pilota: una cucina, 4 settimane</th><td>15.000 CZK<span class="sub">detratto dall'implementazione</span></td></tr>
+          <tr><th>Pilota: una cucina, 4 settimane</th><td>gratis<span class="sub">l'hardware per il pilota lo fornisco io</span></td></tr>
           <tr><th>Implementazione: installazione, menu e tempi dei piatti, collegamento della stampante, formazione</th><td>45.000 CZK</td></tr>
           <tr><th>Gestione e manutenzione</th><td>2.500 CZK al mese<span class="sub">minimo 12 mesi</span></td></tr>
           <tr><th>Un altro locale</th><td>da 25.000 CZK</td></tr>
@@ -593,7 +593,7 @@
       <h3>Tecnologie</h3>
       <dl>
         <div><dt>Server</dt><dd>Go, un solo binario su un mini PC nel ristorante, SQLite con un registro immutabile degli eventi, funziona anche senza internet</dd></div>
-        <div><dt>Voce</dt><dd>Piper con voce ceca direttamente nel ristorante, annunci con declinazione e ordine per importanza, Snapcast per più altoparlanti</dd></div>
+        <div><dt>Voce</dt><dd>Piper con voce ceca direttamente nel ristorante, annunci con declinazione e ordine per importanza</dd></div>
         <div><dt>Cassa</dt><dd>proxy tra la cassa e la stampante delle comande, lettura delle comande ESC/POS nelle codifiche CP852 e CP1250</dd></div>
         <div><dt>Display</dt><dd>Flutter per Android TV e tablet, versione per browser, aggiornamenti via WebSocket</dd></div>
         <div><dt>Stime</dt><dd>tempo di preparazione appreso dalle ultime 50 preparazioni, coda e numero di cuochi per postazione, uscita delle portate a tempo</dd></div>
@@ -644,7 +644,7 @@
         <div class="straight">
           <h3>In tutta franchezza</h3>
           <ul>
-            <li>L'app non esiste ancora. Cerco tre coordinatori con cui costruire la prima versione sulle loro commesse reali.</li>
+            <li>L'app è in test chiuso. Cerco tre coordinatori che la provino sulle loro commesse reali.</li>
             <li>Non sostituisce il giornale dei lavori ufficiale.</li>
           </ul>
         </div>
@@ -831,7 +831,7 @@
   <h2>Come funziona</h2>
   <ol>
     <li><b>Una telefonata di mezz'ora</b>Capisco cosa fate oggi, quanto vi costa e se posso aiutarvi. Non vendo niente.</li>
-    <li><b>Un primo passo piccolo, a pagamento</b>Un pilota, un pacchetto o una verifica della traccia su una vostra richiesta reale. Prezzo fisso, durata definita.</li>
+    <li><b>Un primo passo piccolo</b>Un pilota, un pacchetto o una verifica della traccia su una vostra richiesta reale. Prezzo fisso, durata definita.</li>
     <li><b>Valutazione</b>Mettiamo il risultato accanto a quello che usate adesso. Vi dico anche cosa non ha funzionato. Poi decidete voi.</li>
     <li><b>Implementazione e manutenzione</b>Installazione, formazione, documentazione. Poi aggiornamenti e modifiche, con risposta entro il giorno lavorativo successivo.</li>
   </ol>
@@ -866,7 +866,7 @@
   "url": "__URL__",
   "inLanguage": "__LANG__",
   "image": "__OGIMAGE__",
-  "description": "Studio IA privato per agenzie e game studio, consulente per e-commerce, piattaforma per l'affitto di appartamenti, cucina tranquilla per ristoranti, presenze per squadre sul campo, party show per feste aziendali, flashcard per scuole, albero genealogico dai registri parrocchiali e IA su un server GPU proprio. Prezzi fissi, prima un piccolo pilota a pagamento.",
+  "description": "Studio IA privato per agenzie e game studio, consulente per e-commerce, piattaforma per l'affitto di appartamenti, cucina tranquilla per ristoranti, presenze per squadre sul campo, party show per feste aziendali, flashcard per scuole, albero genealogico dai registri parrocchiali e IA su un server GPU proprio. Prezzi fissi, prima un piccolo pilota.",
   "founder": { "@type": "Person", "name": "Olin Vořechovský" },
   "priceRange": "1.900–140.000 CZK",
   "hasOfferCatalog": {
@@ -876,11 +876,11 @@
       { "@type": "Offer", "name": "Pilota dello studio IA privato per agenzie", "price": "20000", "priceCurrency": "CZK" },
       { "@type": "Offer", "name": "Pacchetto audio per studi di videogiochi", "price": "9000", "priceCurrency": "CZK" },
       { "@type": "Offer", "name": "Pilota del consulente sul catalogo di un e-commerce", "price": "15000", "priceCurrency": "CZK" },
-      { "@type": "Offer", "name": "Pilota delle presenze sulle commesse", "price": "12000", "priceCurrency": "CZK" },
+      { "@type": "Offer", "name": "Pilota delle presenze sulle commesse", "price": "0", "priceCurrency": "CZK" },
       { "@type": "Offer", "name": "Mazzo di flashcard su misura per le scuole", "price": "3500", "priceCurrency": "CZK" },
       { "@type": "Offer", "name": "Albero genealogico: una linea, 4 generazioni", "price": "12900", "priceCurrency": "CZK" },
-      { "@type": "Offer", "name": "Pilota della piattaforma per l'affitto di appartamenti", "price": "25000", "priceCurrency": "CZK" },
-      { "@type": "Offer", "name": "Pilota di Předávka per ristoranti", "price": "15000", "priceCurrency": "CZK" },
+      { "@type": "Offer", "name": "Pilota della piattaforma per l'affitto di appartamenti", "price": "0", "priceCurrency": "CZK" },
+      { "@type": "Offer", "name": "Pilota di Předávka per ristoranti", "price": "0", "priceCurrency": "CZK" },
       { "@type": "Offer", "name": "Pilota di MegaJob per coordinatori di ristrutturazioni", "price": "0", "priceCurrency": "CZK" },
       { "@type": "Offer", "name": "Party show PartyCockpit per una festa aziendale", "price": "24000", "priceCurrency": "CZK" },
       { "@type": "Offer", "name": "Benchmark di un'attività di IA su un server GPU proprio", "price": "25000", "priceCurrency": "CZK" }
