@@ -13,7 +13,7 @@ Un membro del team registra il tempo sulle commesse a cui è assegnato. Un respo
 
 ### Stato
 
-È un MVP: ci sono il modello dei dati, i ruoli, la verifica del geofence e le schermate di accesso, misurazione, commesse, pianificazione, report e amministrazione. La modalità offline per i cantieri senza segnale è pronta ma non ancora attiva, e l'app non è ancora in uso presso nessuna azienda. Per accedere ti serve un account fornito dal tuo datore di lavoro.
+È un MVP: ci sono il modello dei dati, i ruoli, la verifica del geofence e le schermate di accesso, misurazione, commesse, pianificazione, report e amministrazione. La modalità offline per i cantieri senza segnale non c'è ancora, e l'app non è ancora in uso presso nessuna azienda. Per accedere ti serve un account fornito dal tuo datore di lavoro.
 
 ### Per i beta tester
 
@@ -40,8 +40,14 @@ Per ora la versione di prova è solo per **Android**. Funziona con un'azienda di
 
 **Cosa non aspettarti ancora**
 
-- Senza internet l'app non funziona; la modalità offline arriverà più avanti.
+- Senza internet non si può avviare né fermare una misurazione. Quando non c'è segnale, annota l'ora e riprova più tardi.
 - Una misurazione dimenticata non si ferma da sola; fermala a mano.
 - Non c'è ancora una versione per iPhone per i tester.
+- Il foglio ore non si può scaricare dall'app come file.
+- Una commessa con il luogo e l'assegnazione delle persone non si possono creare nell'app; le crea un amministratore da un file. Una commessa creata nell'app non ha un luogo e per essa la posizione non viene verificata.
+- La posizione viene verificata solo all'avvio della misurazione, non quando la fermi.
+- Una registrazione non si può correggere nell'app.
+- Non c'è il recupero della password; una nuova password la fornisce un amministratore.
+- I messaggi di errore sono a tratti tecnici e in inglese.
 
 Manda errori o idee a chi ti ha invitato: cosa stavi facendo, cosa è successo e con quale account. Uno screenshot aiuta molto.

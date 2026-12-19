@@ -13,7 +13,7 @@ Een teamlid registreert tijd op de opdrachten waaraan het is toegewezen. Een lei
 
 ### Status
 
-Het is een MVP: het datamodel, de rollen, de geofencecontrole en de schermen voor inloggen, meten, opdrachten, planning, rapporten en beheer staan. Een offlinemodus voor bouwplaatsen zonder bereik is voorbereid, maar nog niet ingeschakeld, en de app draait nog bij geen enkel bedrijf. Om in te loggen heb je een account van je werkgever nodig.
+Het is een MVP: het datamodel, de rollen, de geofencecontrole en de schermen voor inloggen, meten, opdrachten, planning, rapporten en beheer staan. Een offlinemodus voor bouwplaatsen zonder bereik is er nog niet, en de app draait nog bij geen enkel bedrijf. Om in te loggen heb je een account van je werkgever nodig.
 
 ### Voor bètatesters
 
@@ -40,8 +40,14 @@ De testversie is voorlopig alleen voor **Android**. Hij draait tegen een testbed
 
 **Wat je nog niet moet verwachten**
 
-- Zonder internet werkt de app niet; de offlinemodus komt later.
+- Zonder internet kun je een meting niet starten of stoppen. Heb je geen bereik, noteer dan de tijd en probeer het later opnieuw.
 - Een vergeten meting stopt niet vanzelf; stop hem met de hand.
 - Een iPhone-versie voor testers is er nog niet.
+- De urenstaat kun je niet als bestand uit de app downloaden.
+- Een opdracht met locatie en de toewijzing van mensen kun je niet in de app aanmaken; een beheerder maakt ze aan vanuit een bestand. Een opdracht die in de app is aangemaakt heeft geen locatie en daarbij wordt de locatie niet gecontroleerd.
+- De locatie wordt alleen bij het starten van de meting gecontroleerd, niet bij het stoppen.
+- Een registratie kun je in de app niet corrigeren.
+- Je wachtwoord herstellen kan niet; een beheerder geeft een nieuw wachtwoord.
+- Foutmeldingen zijn hier en daar technisch en in het Engels.
 
 Stuur bugs of ideeën naar degene die je heeft uitgenodigd: wat je deed, wat er gebeurde en met welk account. Een screenshot helpt enorm.

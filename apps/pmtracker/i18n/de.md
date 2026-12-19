@@ -13,7 +13,7 @@ Ein Teammitglied erfasst Zeit auf den Aufträgen, denen es zugeordnet ist. Ein M
 
 ### Stand
 
-Es ist ein MVP: Datenmodell, Rollen, Geofence-Prüfung und die Bildschirme für Anmeldung, Zeitmessung, Aufträge, Personaleinsatz, Berichte und Verwaltung stehen. Ein Offline-Modus für Baustellen ohne Empfang ist vorbereitet, aber noch nicht eingeschaltet, und die App läuft noch bei keiner Firma. Zum Anmelden brauchst du ein Konto von deinem Arbeitgeber.
+Es ist ein MVP: Datenmodell, Rollen, Geofence-Prüfung und die Bildschirme für Anmeldung, Zeitmessung, Aufträge, Personaleinsatz, Berichte und Verwaltung stehen. Einen Offline-Modus für Baustellen ohne Empfang gibt es noch nicht, und die App läuft noch bei keiner Firma. Zum Anmelden brauchst du ein Konto von deinem Arbeitgeber.
 
 ### Für Betatester
 
@@ -40,8 +40,14 @@ Die Testversion gibt es vorerst nur für **Android**. Sie läuft gegen die Testf
 
 **Was du noch nicht erwarten solltest**
 
-- Ohne Internet funktioniert die App nicht, der Offline-Modus kommt später.
+- Ohne Internet lässt sich eine Messung weder starten noch stoppen. Wenn du kein Netz hast, notiere dir die Zeit und versuche es später noch einmal.
 - Eine vergessene Messung stoppt nicht von selbst, stoppe sie manuell.
 - Eine iPhone-Version für Tester gibt es noch nicht.
+- Der Zeitnachweis lässt sich nicht als Datei aus der App herunterladen.
+- Ein Auftrag mit Ort und die Zuordnung von Personen lassen sich nicht in der App anlegen; beides legt ein Administrator aus einer Datei an. Ein in der App angelegter Auftrag hat keinen Ort, der Standort wird bei ihm nicht geprüft.
+- Der Standort wird nur beim Start der Messung geprüft, beim Stoppen nicht.
+- Ein Eintrag lässt sich in der App nicht korrigieren.
+- Eine Passwort-Zurücksetzung gibt es nicht; ein neues Passwort vergibt ein Administrator.
+- Fehlermeldungen sind stellenweise technisch und auf Englisch.
 
 Fehler oder Ideen schickst du der Person, die dich eingeladen hat: was du gemacht hast, was passiert ist und mit welchem Konto. Ein Screenshot hilft sehr.

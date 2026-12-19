@@ -13,7 +13,7 @@ Anggota tim mencatat waktu di proyek yang ditugaskan kepadanya. Manajer juga men
 
 ### Status
 
-Ini MVP: model data, peran, verifikasi geofence, dan layar untuk login, pengukuran, proyek, jadwal, laporan, serta administrasi sudah ada. Mode offline untuk lokasi proyek tanpa sinyal sudah disiapkan tetapi belum diaktifkan, dan aplikasinya belum dipakai di perusahaan mana pun. Untuk login, kamu perlu akun dari pemberi kerjamu.
+Ini MVP: model data, peran, verifikasi geofence, dan layar untuk login, pengukuran, proyek, jadwal, laporan, serta administrasi sudah ada. Mode offline untuk lokasi proyek tanpa sinyal belum ada, dan aplikasinya belum dipakai di perusahaan mana pun. Untuk login, kamu perlu akun dari pemberi kerjamu.
 
 ### Untuk penguji beta
 
@@ -40,8 +40,14 @@ Versi uji untuk sementara hanya tersedia untuk **Android**. Versi ini berjalan d
 
 **Yang belum perlu diharapkan**
 
-- Tanpa internet aplikasi tidak berfungsi; mode offline menyusul nanti.
+- Tanpa internet, pengukuran tidak bisa dimulai maupun dihentikan. Saat tidak ada sinyal, catat waktunya dan coba lagi nanti.
 - Pengukuran yang terlupa tidak berhenti sendiri; hentikan secara manual.
 - Versi iPhone untuk penguji belum ada.
+- Lembar waktu tidak bisa diunduh dari aplikasi sebagai file.
+- Proyek dengan lokasi dan penugasan orang tidak bisa dibuat di aplikasi; administrator membuatnya dari file. Proyek yang dibuat di aplikasi tidak punya lokasi, sehingga lokasinya tidak diverifikasi.
+- Lokasi hanya diverifikasi saat pengukuran dimulai, tidak saat dihentikan.
+- Catatan tidak bisa dikoreksi di aplikasi.
+- Tidak ada pemulihan kata sandi; kata sandi baru diberikan oleh administrator.
+- Pesan kesalahan di beberapa tempat bersifat teknis dan berbahasa Inggris.
 
 Kirim bug atau ide ke orang yang mengundangmu: apa yang sedang kamu lakukan, apa yang terjadi, dan pakai akun apa. Tangkapan layar sangat membantu.

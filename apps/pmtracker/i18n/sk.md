@@ -13,7 +13,7 @@ Súradnice sa odošlú **len pri štarte a zastavení** merania. Server overí, 
 
 ### Stav
 
-Je to MVP: stojí dátový model, roly, overenie geofence a obrazovky pre prihlásenie, meranie, zákazky, rozpis, reporty a správu. Offline režim pre stavby bez signálu je pripravený, ale ešte nie je zapnutý, a aplikácia zatiaľ nebeží v žiadnej firme. Na prihlásenie potrebuješ účet od svojho zamestnávateľa.
+Je to MVP: stojí dátový model, roly, overenie geofence a obrazovky pre prihlásenie, meranie, zákazky, rozpis, reporty a správu. Offline režim pre stavby bez signálu zatiaľ nie je, a aplikácia zatiaľ nebeží v žiadnej firme. Na prihlásenie potrebuješ účet od svojho zamestnávateľa.
 
 ### Pre beta testerov
 
@@ -40,8 +40,14 @@ Testovacia verzia je zatiaľ len pre **Android**. Beží proti skúšobnej firme
 
 **Čo zatiaľ nečakať**
 
-- Bez internetu aplikácia nefunguje, offline režim príde neskôr.
+- Bez internetu sa meranie nedá začať ani zastaviť. Keď nie je signál, zapíš si čas a skús to neskôr.
 - Zabudnuté meranie sa samo nezastaví, zastav ho ručne.
 - Verzia pre iPhone zatiaľ pre testerov nie je.
+- Výkaz sa z aplikácie nedá stiahnuť ako súbor.
+- Zákazku s miestom a priradenie ľudí sa v aplikácii nedá urobiť; zakladá ich správca zo súboru. Zákazka založená v aplikácii miesto nemá a poloha sa pri nej neoveruje.
+- Poloha sa overuje len pri začatí merania, pri zastavení nie.
+- Záznam sa v aplikácii nedá opraviť.
+- Obnova hesla nie je; nové heslo vydá správca.
+- Chybové hlášky sú miestami technické a po anglicky.
 
 Chybu alebo nápad pošli tomu, kto ťa pozval: čo si robil, čo sa stalo a pod akým účtom. Snímka obrazovky veľmi pomôže.

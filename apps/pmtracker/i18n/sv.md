@@ -13,7 +13,7 @@ En teammedlem registrerar tid på de uppdrag hen är tilldelad. En chef hanterar
 
 ### Status
 
-Det är en MVP: datamodellen, rollerna, geofence-kontrollen och skärmarna för inloggning, mätning, uppdrag, schema, rapporter och administration är på plats. Offlineläge för byggen utan täckning är förberett men ännu inte påslaget, och appen används ännu inte på något företag. För att logga in behöver du ett konto från din arbetsgivare.
+Det är en MVP: datamodellen, rollerna, geofence-kontrollen och skärmarna för inloggning, mätning, uppdrag, schema, rapporter och administration är på plats. Offlineläge för byggen utan täckning finns inte ännu, och appen används ännu inte på något företag. För att logga in behöver du ett konto från din arbetsgivare.
 
 ### För betatestare
 
@@ -40,8 +40,14 @@ Testversionen finns tills vidare bara för **Android**. Den körs mot ett testf�
 
 **Det här ska du inte vänta dig än**
 
-- Utan internet fungerar inte appen; offlineläget kommer senare.
+- Utan internet går det varken att starta eller stoppa en mätning. När det saknas täckning, skriv upp tiden och försök igen senare.
 - En bortglömd mätning stoppar inte av sig själv; stoppa den manuellt.
 - Det finns ännu ingen iPhone-version för testare.
+- Tidrapporten går inte att ladda ner från appen som en fil.
+- Ett uppdrag med plats och tilldelning av personer går inte att skapa i appen; en administratör skapar dem från en fil. Ett uppdrag som skapats i appen har ingen plats, och positionen kontrolleras inte för det.
+- Positionen kontrolleras bara när mätningen startas, inte när den stoppas.
+- En registrering går inte att rätta i appen.
+- Det finns ingen lösenordsåterställning; en administratör lämnar ut ett nytt lösenord.
+- Felmeddelanden är på sina ställen tekniska och på engelska.
 
 Skicka buggar eller idéer till den som bjöd in dig: vad du gjorde, vad som hände och vilket konto du använde. En skärmbild hjälper mycket.

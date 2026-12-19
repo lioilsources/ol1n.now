@@ -13,7 +13,7 @@ Członek zespołu rejestruje czas na zleceniach, do których jest przypisany. Ki
 
 ### Stan
 
-To MVP: gotowe są model danych, role, weryfikacja geofence i ekrany logowania, pomiaru, zleceń, grafiku, raportów i administracji. Tryb offline dla budów bez zasięgu jest przygotowany, ale jeszcze niewłączony, a aplikacja nie działa jeszcze w żadnej firmie. Do zalogowania potrzebujesz konta od swojego pracodawcy.
+To MVP: gotowe są model danych, role, weryfikacja geofence i ekrany logowania, pomiaru, zleceń, grafiku, raportów i administracji. Trybu offline dla budów bez zasięgu jeszcze nie ma, a aplikacja nie działa jeszcze w żadnej firmie. Do zalogowania potrzebujesz konta od swojego pracodawcy.
 
 ### Dla beta testerów
 
@@ -40,8 +40,14 @@ Wersja testowa jest na razie tylko na **Androida**. Działa na testowej firmie �
 
 **Czego jeszcze nie oczekiwać**
 
-- Bez internetu aplikacja nie działa, tryb offline pojawi się później.
+- Bez internetu nie da się rozpocząć ani zatrzymać pomiaru. Gdy nie ma zasięgu, zapisz godzinę i spróbuj później.
 - Zapomniany pomiar sam się nie zatrzyma, zatrzymaj go ręcznie.
 - Wersji na iPhone'a dla testerów jeszcze nie ma.
+- Ewidencji nie da się pobrać z aplikacji jako pliku.
+- Zlecenia z miejscem i przypisania ludzi nie da się utworzyć w aplikacji; tworzy je administrator z pliku. Zlecenie utworzone w aplikacji nie ma miejsca i lokalizacja nie jest przy nim sprawdzana.
+- Lokalizacja jest sprawdzana tylko przy rozpoczęciu pomiaru, przy zatrzymaniu nie.
+- Wpisu nie da się poprawić w aplikacji.
+- Nie ma odzyskiwania hasła; nowe hasło wydaje administrator.
+- Komunikaty o błędach są miejscami techniczne i po angielsku.
 
 Błąd lub pomysł wyślij osobie, która cię zaprosiła: co robiłeś, co się stało i na jakim koncie. Zrzut ekranu bardzo pomoże.

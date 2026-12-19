@@ -13,7 +13,7 @@ Un miembro del equipo registra tiempo en las obras a las que está asignado. Un 
 
 ### Estado
 
-Es un MVP: están listos el modelo de datos, los roles, la verificación de la geovalla y las pantallas de inicio de sesión, medición, obras, asignación de personal, informes y administración. El modo sin conexión para obras sin cobertura está preparado pero aún no activado, y la app todavía no funciona en ninguna empresa. Para iniciar sesión necesitas una cuenta de tu empresa.
+Es un MVP: están listos el modelo de datos, los roles, la verificación de la geovalla y las pantallas de inicio de sesión, medición, obras, asignación de personal, informes y administración. El modo sin conexión para obras sin cobertura todavía no existe, y la app todavía no funciona en ninguna empresa. Para iniciar sesión necesitas una cuenta de tu empresa.
 
 ### Para beta testers
 
@@ -40,8 +40,14 @@ Por ahora la versión de prueba es solo para **Android**. Funciona con una empre
 
 **Qué no esperar todavía**
 
-- Sin internet la app no funciona; el modo sin conexión llegará más adelante.
+- Sin internet no se puede iniciar ni detener una medición. Cuando no haya señal, apunta la hora e inténtalo más tarde.
 - Una medición olvidada no se detiene sola; detenla a mano.
 - Todavía no hay versión de iPhone para testers.
+- El parte de horas no se puede descargar de la app como archivo.
+- Una obra con lugar y la asignación de personas no se pueden crear en la app; las crea un administrador a partir de un archivo. Una obra creada en la app no tiene lugar y en ella no se verifica la ubicación.
+- La ubicación solo se verifica al iniciar la medición, no al detenerla.
+- Un registro no se puede corregir en la app.
+- No hay recuperación de contraseña; la nueva contraseña la da un administrador.
+- Los mensajes de error son a veces técnicos y están en inglés.
 
 Envía errores o ideas a quien te invitó: qué estabas haciendo, qué pasó y con qué cuenta. Una captura de pantalla ayuda mucho.

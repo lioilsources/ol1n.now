@@ -13,7 +13,7 @@ Un membru al echipei pontează timp pe lucrările la care e repartizat. Un manag
 
 ### Stadiu
 
-E un MVP: sunt gata modelul de date, rolurile, verificarea geofence-ului și ecranele de autentificare, măsurare, lucrări, repartizare, rapoarte și administrare. Modul offline pentru șantierele fără semnal e pregătit, dar încă nu e activat, iar aplicația încă nu rulează la nicio firmă. Ca să te autentifici, ai nevoie de un cont de la angajatorul tău.
+E un MVP: sunt gata modelul de date, rolurile, verificarea geofence-ului și ecranele de autentificare, măsurare, lucrări, repartizare, rapoarte și administrare. Modul offline pentru șantierele fără semnal încă nu există, iar aplicația încă nu rulează la nicio firmă. Ca să te autentifici, ai nevoie de un cont de la angajatorul tău.
 
 ### Pentru beta testeri
 
@@ -40,8 +40,14 @@ Deocamdată versiunea de test e doar pentru **Android**. Rulează pe o firmă de
 
 **La ce să nu te aștepți încă**
 
-- Fără internet aplicația nu funcționează; modul offline vine mai târziu.
+- Fără internet, o măsurătoare nu poate fi nici pornită, nici oprită. Când nu ai semnal, notează ora și încearcă mai târziu.
 - O măsurătoare uitată nu se oprește singură; oprește-o manual.
 - Încă nu există versiune de iPhone pentru testeri.
+- Foaia de pontaj nu poate fi descărcată din aplicație ca fișier.
+- O lucrare cu loc și repartizarea oamenilor nu pot fi create în aplicație; le creează un administrator dintr-un fișier. O lucrare creată în aplicație nu are loc, iar locația nu se verifică pentru ea.
+- Locația se verifică doar la pornirea măsurătorii, nu și la oprire.
+- O înregistrare nu poate fi corectată în aplicație.
+- Nu există recuperare a parolei; o parolă nouă o dă un administrator.
+- Mesajele de eroare sunt pe alocuri tehnice și în engleză.
 
 Trimite erorile sau ideile celui care te-a invitat: ce făceai, ce s-a întâmplat și cu ce cont. O captură de ecran ajută mult.

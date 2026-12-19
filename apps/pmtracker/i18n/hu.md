@@ -13,7 +13,7 @@ A csapattag azokon a munkákon méri az idejét, amelyekhez be van osztva. A vez
 
 ### Állapot
 
-Ez egy MVP: kész az adatmodell, a szerepkörök, a geokerítés-ellenőrzés, valamint a bejelentkezés, mérés, munkák, beosztás, riportok és adminisztráció képernyői. A térerő nélküli építkezésekhez szánt offline mód elő van készítve, de még nincs bekapcsolva, és az app még egyetlen cégnél sem fut. A bejelentkezéshez a munkáltatódtól kapott fiók kell.
+Ez egy MVP: kész az adatmodell, a szerepkörök, a geokerítés-ellenőrzés, valamint a bejelentkezés, mérés, munkák, beosztás, riportok és adminisztráció képernyői. A térerő nélküli építkezésekhez szánt offline mód még nincs, és az app még egyetlen cégnél sem fut. A bejelentkezéshez a munkáltatódtól kapott fiók kell.
 
 ### Bétatesztelőknek
 
@@ -40,8 +40,14 @@ A tesztverzió egyelőre csak **Androidra** érhető el. Egy tesztcéggel, a „
 
 **Mire még ne számíts**
 
-- Internet nélkül az app nem működik, az offline mód később jön.
+- Internet nélkül a mérést nem lehet sem elindítani, sem leállítani. Ha nincs térerő, írd fel az időt, és próbáld újra később.
 - Az elfelejtett mérés nem áll le magától, állítsd le kézzel.
 - iPhone-verzió a tesztelőknek még nincs.
+- A munkaidőlapot nem lehet fájlként letölteni az appból.
+- Helyszínnel rendelkező munkát és az emberek beosztását nem lehet az appban létrehozni; ezeket az adminisztrátor hozza létre fájlból. Az appban létrehozott munkának nincs helyszíne, ezért nála a rendszer nem ellenőrzi a helyet.
+- A helyet a rendszer csak a mérés indításakor ellenőrzi, a leállításkor nem.
+- A bejegyzést nem lehet az appban javítani.
+- Jelszó-visszaállítás nincs; új jelszót az adminisztrátor ad.
+- A hibaüzenetek helyenként technikai jellegűek és angol nyelvűek.
 
 A hibát vagy ötletet küldd el annak, aki meghívott: mit csináltál, mi történt és melyik fiókkal. Egy képernyőkép sokat segít.

@@ -13,7 +13,7 @@ Ahli pasukan merekod masa pada projek yang ditugaskan kepadanya. Pengurus turut 
 
 ### Status
 
-Ini MVP: model data, peranan, pengesahan geopagar dan skrin untuk log masuk, pengukuran, projek, jadual, laporan dan pentadbiran sudah tersedia. Mod luar talian untuk tapak binaan tanpa isyarat sudah disediakan tetapi belum diaktifkan, dan aplikasi ini belum digunakan di mana-mana syarikat. Untuk log masuk, anda memerlukan akaun daripada majikan anda.
+Ini MVP: model data, peranan, pengesahan geopagar dan skrin untuk log masuk, pengukuran, projek, jadual, laporan dan pentadbiran sudah tersedia. Mod luar talian untuk tapak binaan tanpa isyarat belum ada, dan aplikasi ini belum digunakan di mana-mana syarikat. Untuk log masuk, anda memerlukan akaun daripada majikan anda.
 
 ### Untuk penguji beta
 
@@ -40,8 +40,14 @@ Versi ujian buat masa ini hanya untuk **Android**. Ia berjalan dengan syarikat u
 
 **Apa yang belum boleh dijangka**
 
-- Tanpa internet aplikasi tidak berfungsi; mod luar talian akan datang kemudian.
+- Tanpa internet, pengukuran tidak boleh dimulakan atau dihentikan. Apabila tiada isyarat, catat masanya dan cuba lagi kemudian.
 - Pengukuran yang terlupa tidak berhenti sendiri; hentikannya secara manual.
 - Versi iPhone untuk penguji belum ada.
+- Lembaran masa tidak boleh dimuat turun daripada aplikasi sebagai fail.
+- Projek yang mempunyai lokasi dan penugasan orang tidak boleh dibuat dalam aplikasi; pentadbir membuatnya daripada fail. Projek yang dibuat dalam aplikasi tidak mempunyai lokasi, jadi lokasinya tidak disahkan.
+- Lokasi hanya disahkan semasa pengukuran dimulakan, bukan semasa dihentikan.
+- Rekod tidak boleh dibetulkan dalam aplikasi.
+- Tiada pemulihan kata laluan; kata laluan baharu diberikan oleh pentadbir.
+- Mesej ralat di sesetengah tempat bersifat teknikal dan dalam bahasa Inggeris.
 
 Hantar pepijat atau idea kepada orang yang menjemput anda: apa yang anda lakukan, apa yang berlaku dan akaun mana yang digunakan. Tangkapan skrin sangat membantu.

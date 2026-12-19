@@ -13,7 +13,7 @@ Un membre de l'equip registra temps a les obres a què està assignat. Un respon
 
 ### Estat
 
-És un MVP: hi ha el model de dades, els rols, la verificació de la geotanca i les pantalles d'inici de sessió, mesura, obres, assignació, informes i administració. El mode sense connexió per a obres sense cobertura està preparat però encara no activat, i l'app encara no funciona a cap empresa. Per iniciar sessió necessites un compte de la teva empresa.
+És un MVP: hi ha el model de dades, els rols, la verificació de la geotanca i les pantalles d'inici de sessió, mesura, obres, assignació, informes i administració. El mode sense connexió per a obres sense cobertura encara no existeix, i l'app encara no funciona a cap empresa. Per iniciar sessió necessites un compte de la teva empresa.
 
 ### Per als beta testers
 
@@ -40,8 +40,14 @@ De moment la versió de prova és només per a **Android**. Funciona amb una emp
 
 **Què no cal esperar encara**
 
-- Sense internet l'app no funciona; el mode sense connexió arribarà més endavant.
+- Sense internet no es pot iniciar ni aturar una mesura. Quan no hi hagi cobertura, apunta't l'hora i torna-ho a provar més tard.
 - Una mesura oblidada no s'atura sola; atura-la a mà.
 - Encara no hi ha versió d'iPhone per als testers.
+- El full d'hores no es pot baixar de l'app com a fitxer.
+- Una obra amb lloc i l'assignació de persones no es poden crear a l'app; les crea un administrador a partir d'un fitxer. Una obra creada a l'app no té lloc i no s'hi verifica la ubicació.
+- La ubicació només es verifica en iniciar la mesura, no en aturar-la.
+- Un registre no es pot corregir a l'app.
+- No hi ha recuperació de contrasenya; la nova contrasenya la dona un administrador.
+- Els missatges d'error són en alguns punts tècnics i en anglès.
 
 Envia errors o idees a qui t'ha convidat: què feies, què ha passat i amb quin compte. Una captura de pantalla ajuda molt.

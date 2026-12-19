@@ -13,7 +13,7 @@ Et teammedlem registrerer tid på de opgaver, det er tilknyttet. En leder admini
 
 ### Status
 
-Det er en MVP: datamodellen, rollerne, geofence-tjekket og skærmene til login, måling, opgaver, vagtplan, rapporter og administration er på plads. Offlinetilstand til byggepladser uden dækning er klar, men endnu ikke slået til, og appen kører endnu ikke i nogen virksomhed. For at logge ind skal du have en konto fra din arbejdsgiver.
+Det er en MVP: datamodellen, rollerne, geofence-tjekket og skærmene til login, måling, opgaver, vagtplan, rapporter og administration er på plads. Offlinetilstand til byggepladser uden dækning findes endnu ikke, og appen kører endnu ikke i nogen virksomhed. For at logge ind skal du have en konto fra din arbejdsgiver.
 
 ### Til betatestere
 
@@ -40,8 +40,14 @@ Testversionen findes indtil videre kun til **Android**. Den kører mod et testfi
 
 **Det skal du ikke forvente endnu**
 
-- Uden internet virker appen ikke; offlinetilstanden kommer senere.
+- Uden internet kan en måling hverken startes eller stoppes. Når der ikke er signal, så skriv tidspunktet ned og prøv igen senere.
 - En glemt måling stopper ikke af sig selv; stop den manuelt.
 - Der er endnu ingen iPhone-version til testere.
+- Timesedlen kan ikke downloades fra appen som en fil.
+- En opgave med sted og tilknytning af personer kan ikke oprettes i appen; en administrator opretter dem fra en fil. En opgave, der er oprettet i appen, har intet sted, og placeringen kontrolleres ikke for den.
+- Placeringen kontrolleres kun, når målingen startes, ikke når den stoppes.
+- En registrering kan ikke rettes i appen.
+- Der er ingen nulstilling af adgangskode; en administrator udleverer en ny adgangskode.
+- Fejlmeddelelser er nogle steder tekniske og på engelsk.
 
 Send fejl eller idéer til den, der inviterede dig: hvad du lavede, hvad der skete, og hvilken konto du brugte. Et skærmbillede hjælper meget.

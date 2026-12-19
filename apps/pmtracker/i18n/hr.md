@@ -13,7 +13,7 @@ Koordinate se šalju **samo pri pokretanju i zaustavljanju** mjerenja. Poslužit
 
 ### Stanje
 
-Ovo je MVP: gotovi su podatkovni model, uloge, provjera geoograde i zasloni za prijavu, mjerenje, naloge, raspored, izvještaje i administraciju. Izvanmrežni način za gradilišta bez signala pripremljen je, ali još nije uključen, a aplikacija još ne radi ni u jednoj tvrtki. Za prijavu ti treba račun od tvog poslodavca.
+Ovo je MVP: gotovi su podatkovni model, uloge, provjera geoograde i zasloni za prijavu, mjerenje, naloge, raspored, izvještaje i administraciju. Izvanmrežni način za gradilišta bez signala još ne postoji, a aplikacija još ne radi ni u jednoj tvrtki. Za prijavu ti treba račun od tvog poslodavca.
 
 ### Za beta testere
 
@@ -40,8 +40,14 @@ Probna verzija zasad je samo za **Android**. Radi s probnom tvrtkom „Stavby s.
 
 **Što još ne očekivati**
 
-- Bez interneta aplikacija ne radi, izvanmrežni način stiže kasnije.
+- Bez interneta mjerenje se ne može ni pokrenuti ni zaustaviti. Kad nema signala, zapiši vrijeme i pokušaj kasnije.
 - Zaboravljeno mjerenje neće se samo zaustaviti, zaustavi ga ručno.
 - Verzije za iPhone za testere još nema.
+- Evidencija se ne može preuzeti iz aplikacije kao datoteka.
+- Nalog s mjestom i raspoređivanje ljudi ne mogu se napraviti u aplikaciji; izrađuje ih administrator iz datoteke. Nalog izrađen u aplikaciji nema mjesto i lokacija se kod njega ne provjerava.
+- Lokacija se provjerava samo pri pokretanju mjerenja, pri zaustavljanju ne.
+- Zapis se u aplikaciji ne može ispraviti.
+- Nema obnove lozinke; novu lozinku izdaje administrator.
+- Poruke o pogreškama mjestimice su tehničke i na engleskom.
 
 Grešku ili ideju pošalji osobi koja te pozvala: što si radio, što se dogodilo i s kojim računom. Snimka zaslona puno pomaže.

@@ -13,7 +13,7 @@ Um membro da equipa regista tempo nas obras a que está atribuído. Um gestor ge
 
 ### Estado
 
-É um MVP: estão prontos o modelo de dados, os perfis, a verificação da geovedação e os ecrãs de início de sessão, medição, obras, escala, relatórios e administração. O modo offline para obras sem rede está preparado, mas ainda não está ativado, e a app ainda não funciona em nenhuma empresa. Para iniciar sessão, precisas de uma conta dada pelo teu empregador.
+É um MVP: estão prontos o modelo de dados, os perfis, a verificação da geovedação e os ecrãs de início de sessão, medição, obras, escala, relatórios e administração. O modo offline para obras sem rede ainda não existe, e a app ainda não funciona em nenhuma empresa. Para iniciar sessão, precisas de uma conta dada pelo teu empregador.
 
 ### Para beta testers
 
@@ -40,8 +40,14 @@ Por agora, a versão de teste é só para **Android**. Funciona com uma empresa 
 
 **O que ainda não esperar**
 
-- Sem internet a app não funciona; o modo offline chega mais tarde.
+- Sem internet não é possível iniciar nem parar uma medição. Quando não houver rede, aponta a hora e tenta mais tarde.
 - Uma medição esquecida não para sozinha; para-a manualmente.
 - Ainda não há versão para iPhone para testers.
+- A folha de horas não pode ser descarregada da app como ficheiro.
+- Uma obra com local e a atribuição de pessoas não podem ser criadas na app; quem as cria é um administrador, a partir de um ficheiro. Uma obra criada na app não tem local, e a localização não é verificada nela.
+- A localização só é verificada ao iniciar a medição, não ao parar.
+- Um registo não pode ser corrigido na app.
+- Não há recuperação de palavra-passe; um administrador fornece uma nova palavra-passe.
+- As mensagens de erro são, por vezes, técnicas e em inglês.
 
 Envia erros ou ideias a quem te convidou: o que estavas a fazer, o que aconteceu e com que conta. Uma captura de ecrã ajuda muito.
