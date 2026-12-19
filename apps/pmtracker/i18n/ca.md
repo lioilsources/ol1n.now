@@ -41,7 +41,6 @@ De moment la versió de prova és només per a **Android**. Funciona amb una emp
 **Què no cal esperar encara**
 
 - Sense internet no es pot iniciar ni aturar una mesura. Quan no hi hagi cobertura, apunta't l'hora i torna-ho a provar més tard.
-- Una mesura oblidada no s'atura sola; atura-la a mà.
 - Encara no hi ha versió d'iPhone per als testers.
 - El full d'hores no es pot baixar de l'app com a fitxer.
 - Una obra amb lloc i l'assignació de persones no es poden crear a l'app; les crea un administrador a partir d'un fitxer. Una obra creada a l'app no té lloc i no s'hi verifica la ubicació.

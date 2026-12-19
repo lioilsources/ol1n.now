@@ -41,7 +41,6 @@ De testversie is voorlopig alleen voor **Android**. Hij draait tegen een testbed
 **Wat je nog niet moet verwachten**
 
 - Zonder internet kun je een meting niet starten of stoppen. Heb je geen bereik, noteer dan de tijd en probeer het later opnieuw.
-- Een vergeten meting stopt niet vanzelf; stop hem met de hand.
 - Een iPhone-versie voor testers is er nog niet.
 - De urenstaat kun je niet als bestand uit de app downloaden.
 - Een opdracht met locatie en de toewijzing van mensen kun je niet in de app aanmaken; een beheerder maakt ze aan vanuit een bestand. Een opdracht die in de app is aangemaakt heeft geen locatie en daarbij wordt de locatie niet gecontroleerd.

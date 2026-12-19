@@ -41,7 +41,6 @@ Versi ujian buat masa ini hanya untuk **Android**. Ia berjalan dengan syarikat u
 **Apa yang belum boleh dijangka**
 
 - Tanpa internet, pengukuran tidak boleh dimulakan atau dihentikan. Apabila tiada isyarat, catat masanya dan cuba lagi kemudian.
-- Pengukuran yang terlupa tidak berhenti sendiri; hentikannya secara manual.
 - Versi iPhone untuk penguji belum ada.
 - Lembaran masa tidak boleh dimuat turun daripada aplikasi sebagai fail.
 - Projek yang mempunyai lokasi dan penugasan orang tidak boleh dibuat dalam aplikasi; pentadbir membuatnya daripada fail. Projek yang dibuat dalam aplikasi tidak mempunyai lokasi, jadi lokasinya tidak disahkan.

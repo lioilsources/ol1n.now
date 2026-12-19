@@ -41,7 +41,6 @@ A tesztverzió egyelőre csak **Androidra** érhető el. Egy tesztcéggel, a „
 **Mire még ne számíts**
 
 - Internet nélkül a mérést nem lehet sem elindítani, sem leállítani. Ha nincs térerő, írd fel az időt, és próbáld újra később.
-- Az elfelejtett mérés nem áll le magától, állítsd le kézzel.
 - iPhone-verzió a tesztelőknek még nincs.
 - A munkaidőlapot nem lehet fájlként letölteni az appból.
 - Helyszínnel rendelkező munkát és az emberek beosztását nem lehet az appban létrehozni; ezeket az adminisztrátor hozza létre fájlból. Az appban létrehozott munkának nincs helyszíne, ezért nála a rendszer nem ellenőrzi a helyet.

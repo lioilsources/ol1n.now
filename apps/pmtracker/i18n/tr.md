@@ -41,7 +41,6 @@ Test sürümü şimdilik yalnızca **Android** için. Uydurma kişiler ve iki i�
 **Henüz neler beklememeli**
 
 - İnternet olmadan ölçüm ne başlatılabilir ne de durdurulabilir. Sinyal yoksa saati not et ve daha sonra yeniden dene.
-- Unutulan ölçüm kendiliğinden durmaz, elle durdur.
 - Test kullanıcıları için iPhone sürümü henüz yok.
 - Puantaj uygulamadan dosya olarak indirilemez.
 - Yeri olan bir iş ve kişilerin atanması uygulamada yapılamaz; bunları bir sistem yöneticisi dosyadan oluşturur. Uygulamada oluşturulan işin yeri yoktur ve o işte konum doğrulanmaz.

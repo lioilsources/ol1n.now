@@ -164,9 +164,9 @@ No MegaJob prices on the page — only „základ zdarma, placené doplňky“.
 **pmtracker** (PMTracker): the list „Co zatím nečekat“ in `meta.md` and in all 44
 `i18n/<lang>.md` states what the tester build really lacks (checked against the app repo on
 2026-12-18). Every limitation is one bullet so it can be dropped on its own, in all 45 files at
-once. Two of them are expected to go first: „Zapomenuté měření se samo nezastaví“ once the
-auto-stop migration runs on the backend the tester build uses (then the session ends by itself
-after 12 hours and the entry is flagged), and „Verze pro iPhone zatím pro testery není“ once an
+once. „Zapomenuté měření se samo nezastaví“ was dropped on 2026-12-19, when the auto-stop
+started running on the backend the tester build uses (the session ends by itself after 12 hours
+and the entry is flagged). The next one expected to go is „Verze pro iPhone zatím pro testery není“ once an
 iOS build reaches testers. The page makes no promise about an offline mode in that list.
 
 **commander** (Commander, added 2026-12-01) is a product that does not exist yet: a two-panel

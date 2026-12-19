@@ -41,7 +41,6 @@ Versi uji untuk sementara hanya tersedia untuk **Android**. Versi ini berjalan d
 **Yang belum perlu diharapkan**
 
 - Tanpa internet, pengukuran tidak bisa dimulai maupun dihentikan. Saat tidak ada sinyal, catat waktunya dan coba lagi nanti.
-- Pengukuran yang terlupa tidak berhenti sendiri; hentikan secara manual.
 - Versi iPhone untuk penguji belum ada.
 - Lembar waktu tidak bisa diunduh dari aplikasi sebagai file.
 - Proyek dengan lokasi dan penugasan orang tidak bisa dibuat di aplikasi; administrator membuatnya dari file. Proyek yang dibuat di aplikasi tidak punya lokasi, sehingga lokasinya tidak diverifikasi.

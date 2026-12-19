@@ -41,7 +41,6 @@ Testversionen findes indtil videre kun til **Android**. Den kører mod et testfi
 **Det skal du ikke forvente endnu**
 
 - Uden internet kan en måling hverken startes eller stoppes. Når der ikke er signal, så skriv tidspunktet ned og prøv igen senere.
-- En glemt måling stopper ikke af sig selv; stop den manuelt.
 - Der er endnu ingen iPhone-version til testere.
 - Timesedlen kan ikke downloades fra appen som en fil.
 - En opgave med sted og tilknytning af personer kan ikke oprettes i appen; en administrator opretter dem fra en fil. En opgave, der er oprettet i appen, har intet sted, og placeringen kontrolleres ikke for den.

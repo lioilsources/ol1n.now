@@ -41,7 +41,6 @@ Bản thử nghiệm hiện chỉ có cho **Android**. Nó chạy với một c�
 **Những gì chưa nên mong đợi**
 
 - Không có internet thì không thể bắt đầu hay dừng lần đo. Khi không có sóng, hãy ghi lại giờ và thử lại sau.
-- Lần đo bị quên không tự dừng; hãy dừng thủ công.
 - Chưa có bản iPhone cho người thử nghiệm.
 - Không thể tải bảng chấm công từ ứng dụng về dưới dạng tệp.
 - Không thể tạo công trình có địa điểm và phân công người trong ứng dụng; quản trị viên tạo chúng từ tệp. Công trình tạo trong ứng dụng không có địa điểm nên vị trí không được kiểm tra.
