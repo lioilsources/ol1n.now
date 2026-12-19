@@ -69,9 +69,7 @@ the web console and offers shifts. In the app, a tradesperson has shifts,
 arrival and departure, photos, the diary and voice notes. A customer sees
 days, photos and times; a coordinator sees the board of the day.
 
-Sign-in is by phone number; for now only numbers entered on the server in
-advance can sign in. A person's name cannot be entered yet, so the console
-shows phone numbers.
+Sign-in is for invited testers only for now.
 
 Sharing spare capacity between coordinators, payments in plain sight and jobs
 without a coordinator come later.

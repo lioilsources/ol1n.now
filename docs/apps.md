@@ -148,8 +148,8 @@ when the pilot happens.
 project's `Prompts/`). Since 2026-12-18 the page no longer says that the app does not exist: the
 app is in closed testing (TestFlight), with no tag, no GitHub Release and no store listing, so
 `artifacts:` and the store keys stay empty and the page shows „Buildy brzy k dispozici“ and no
-store badge. The status text must not promise sign-in by SMS code: there is no SMS gateway yet
-and only phone numbers entered on the server can sign in. Real screenshots are not on the page
+store badge. The status text says only „přihlášení“ with no method (no SMS code, no phone
+number): the sign-in method is changing to e-mail (owner's decision of 2026-12-19). Real screenshots are not on the page
 yet; they will be shot from the demo job described in the MegaJob repo's `docs/demo.md`.
 Everything pictured is still a wireframe:
 the visuals gallery and `pages/features.html` are rendered from `apps/megajob/wireframes/`

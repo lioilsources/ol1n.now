@@ -76,8 +76,7 @@ zakázku a nabídne šichty. Řemeslník má v appce šichty, příchod a odchod
 deník a hlasové poznámky. Zákazník v ní vidí dny, fotky a časy, koordinátor
 nástěnku dne.
 
-Přihlašuje se telefonním číslem; zatím jen čísly, která jsou předem zapsaná na
-serveru. Jméno člověka zatím zadat nejde, konzole ukazuje telefonní čísla.
+Přihlášení je zatím jen pro pozvané testery.
 
 Sdílení volných kapacit mezi koordinátory, platby na očích a zadání bez
 koordinátora přijdou později.
