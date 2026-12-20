@@ -6,6 +6,60 @@
     "name": "Ol1n Pass",
     "lifetime_usd": 49.99,
     "yearly_usd": 14.99,
+    "intro": {
+      "price_usd": 19.99,
+      "regional": [
+        {
+          "territory": "CZE",
+          "region": "CZ",
+          "currency": "CZK",
+          "amount": 499
+        },
+        {
+          "territory": "GBR",
+          "region": "GB",
+          "currency": "GBP",
+          "amount": 14.99
+        },
+        {
+          "territory": "DEU",
+          "region": "DE",
+          "currency": "EUR",
+          "amount": 19.99
+        },
+        {
+          "territory": "ESP",
+          "region": "ES",
+          "currency": "EUR",
+          "amount": 19.99
+        },
+        {
+          "territory": "VNM",
+          "region": "VN",
+          "currency": "VND",
+          "amount": 499000
+        },
+        {
+          "territory": "UKR",
+          "region": "UA",
+          "currency": "UAH",
+          "amount": 899
+        },
+        {
+          "territory": "BRA",
+          "region": "BR",
+          "currency": "BRL",
+          "amount": 99.99
+        },
+        {
+          "territory": "JPN",
+          "region": "JP",
+          "currency": "JPY",
+          "amount": 2990
+        }
+      ],
+      "ends": "2027-01-31"
+    },
     "landing_url": "https://olin.now/pass",
     "catalog_url": "https://olin.now/pass.json",
     "api_url": "https://pass.ol1n.com",
