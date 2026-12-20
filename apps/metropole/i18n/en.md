@@ -1,33 +1,59 @@
 ---
-tagline: Free driving through real cities in portrait — Prague, New York, Tokyo and Moscow — with 36 minigames from a feed on your phone in between
-visuals: {n} postcards from the Passport — one per landmark, in its city's illustrated style.
+tagline: Free driving through 22 real cities in portrait — from Prague and New York to Tokyo and Cairo — with races and 62 minigames from a feed on your phone
+visuals: A sample of {n} Passport postcards from four cities — in the game every landmark has its own, in its city's illustrated style.
 ---
-Metropole is a portrait game for one thumb. You drive around real cities —
-**Prague, New York, Tokyo and Moscow** — built from real map data: streets,
+Metropole is a portrait game for one thumb. You drive around real cities
+built from real map data: streets,
 bridges, embankments, hills and tram tracks are where they belong. Every city
 has its own flat illustrated style. In between drives you play minigames that
-the feed on your phone offers you, and earn money for more cars.
+the feed on your phone offers you, enter races, and earn money for more cars.
 
 The web version plays right away in the browser (button above, best on a
-phone); iOS and Android versions are on the way.
+phone), and the Android version is on Google Play. An iOS version is on the way.
+
+### 22 cities
+
+Prague, New York, Tokyo, Moscow, Istanbul, Rio de Janeiro, Hong Kong, Havana,
+Paris, London, Berlin, Rome, Tehran, Jakarta, Buenos Aires, Mexico City,
+Bangkok, Mumbai, Sydney, Miami, Cairo and Seoul.
+
+On the web every city is free. In the app New York and Prague are included and
+every other city is a one-time purchase. The seven newest cities (Mexico City
+onwards) and races are only on the web for now; they come to Google Play with
+the next version.
 
 ### Driving
 
 Move your thumb left and right to steer, drag down to brake, up to boost, and
 put a second finger down for the handbrake. The car can hop, too. The camera
-is either top-down or an oblique chase view. Prague has hills (the altitude is
+is top-down, higher up, an oblique chase view, or the cockpit. A game controller
+works too. Prague has hills (the altitude is
 in the corner), and there are bridges, trams, pedestrians and traffic, day and
 night, and weather — clear, rain and fog; the car grips less in the rain.
 
+### Races
+
+Every city has **three tracks**: a short circuit, a figure eight and a grand
+circuit past the landmarks. There are always eight cars on the grid — the people
+who accepted the invitation, with clearly marked computer drivers filling the
+rest, so you can race entirely on your own. The track has no traffic during
+a race, and a line on the road shows where to go. Collisions are optional: turn
+them on for a demolition derby where a wrecked car is out.
+
+Your place earns licence points, money and cups. Win gold on every track of
+a city and you are its master.
+
 ### Minigames from the feed
 
-There are **36 minigames**: cards (Prší, Twenty-one, Hearts, Durak), board
+There are **62 minigames**: cards (Prší, Twenty-one, Hearts), board
 games (draughts, five in a row, four in a row, mill, reversi, battleships),
 dice, pool, minigolf, darts, bowling, a shooting gallery, air hockey, arcade
 games and driving challenges — a drift zone, an A-to-B sprint and a taxi
-shift. Some games belong to one city only: stickball and double dutch in New
-York, marbles, coin line and footnet in Prague, gorodki, durak and boulevard
-chess in Moscow.
+shift. More than half are
+local games that belong to their city: marbles, coin line and footnet in Prague,
+stickball and double dutch in New York, gorodki and durak in Moscow, kendama and
+shōgi in Tokyo, okey in Istanbul, dragon boats and mahjong in Hong Kong, pétanque
+in Paris, snooker in London, carrom in Mumbai, yut nori in Seoul.
 
 You find games the way you would in real life:
 
@@ -48,7 +74,7 @@ the drive, again scaled by stars — at three stars exactly what the card
 promised. A high score adds +10 / +25 / +50, and finishing a game for the
 first time +100.
 
-You spend it in the **Garage**: over forty fictional cars, tuning (engine,
+You spend it in the **Garage**: eighty fictional cars, tuning (engine,
 tyres, brakes, weight, drift) and looks (paint, decals, wheels, underglow,
 smoke), and every car can be test-driven first. Fares, towing a wrecked car
 (75) and police fines cost money too. Your cash never drops below zero.
@@ -74,6 +100,13 @@ people around town who have a word with you, and some give you their number.
 Crashes, driving on the pavement or leaving the scene of an accident bring
 the **police**: there are three wanted levels, and at the third they set up
 roadblocks. If they catch you, the fine is 100, 250 or 500.
+
+### Spolu (together)
+
+When you are online, you meet other players in the city. You can greet them,
+start a crew, play some of the minigames together or race. There is no chat and
+no free text, and names are drawn from a word list. You can turn it off any time
+in Settings.
 
 ### No real brands
 
