@@ -53,6 +53,13 @@ built pages with `scripts/shoot.mjs`; commit the PNGs. Re-run it when a headline
 The build also writes `dist/sitemap.xml` (store pages by file name, standalone pages by
 canonical URL) and `dist/robots.txt` pointing at it.
 
+**IndexNow** (Bing, Yandex, Seznam): the deploy workflow runs `scripts/indexnow.py`. Before
+upload, `prepare` hashes every sitemap page into `dist/indexnow-manifest.tsv` (shipped with
+the site) and compares it with the live one; after the deploy, `submit` sends only the new
+or changed URLs to `api.indexnow.org` and Seznam (all URLs when no live manifest can be
+read). The key is public by design: `static/<32 hex>.txt` served from the site root. Both
+steps are `continue-on-error`; the counts and HTTP codes are in the run summary.
+
 `business.olin.now` cannot be a second GitHub Pages domain (one `CNAME` per site); it
 is a Cloudflare redirect rule to `olin.now/business`.
 
