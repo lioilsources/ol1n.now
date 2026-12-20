@@ -248,13 +248,15 @@ ASIO/WASAPI output has never played on a real DAC — the page says that too; dr
 once it has.
 
 **metropole** (added 2026-11-24) is a portrait driving game whose web client (Babylon.js) is
-live on GitHub Pages, so `play:` links it and iOS/Android are not out yet. `artifacts: none`:
-the GTT repo's releases are city map packs (`pack-<city>-…`), not app builds. The phone shots
+live on GitHub Pages, so `play:` links it; Android is on Google Play (`playstore:`), iOS is not out
+yet. `artifacts: none`: the page links the web client and the store, not the builds in GitHub
+Releases. As of 2026-12-20 Google Play has 0.8.0, so the page says the seven newest cities and races
+are web only; drop that sentence (cs and en) once 0.9 is in production there. The phone shots
 (`raw/mobile/web/`) are the live web build shot headless at 430×860 @2x with the perf overlay
 and the boost hint hidden; the UI in them is English (the headless browser's locale).
-Every number on the page (rewards, fares, fines, 36 minigames, 25+ landmarks per city) is
+Every number on the page (rewards, fares, fines, 22 cities, 62 minigames, 80 cars, 25+ landmarks per city) is
 hand-copied from that repo's `content/tuning.yaml`, `content/minigames/catalog.yaml` and
-`specs/economy.md` / `specs/travel.md` as of 2026-11-24 and drifts with them. Languages: cs, en.
+`specs/economy.md` / `specs/travel.md` as of 2026-12-20 and drifts with them. Languages: cs, en.
 
 
 **commander** sets `artifacts: windows,linux`: its macOS DMG stays off the page until it is
