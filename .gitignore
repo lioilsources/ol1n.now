@@ -22,3 +22,6 @@ dist/
 .astro/
 .svelte-kit/
 # devconv:end
+
+# Runtime data of scripts (IndexNow URL list on CI).
+/run/
