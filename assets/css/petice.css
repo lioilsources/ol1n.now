@@ -1,0 +1,14 @@
+/* olin.now/petice: only what store.css does not have. Variables and logical
+   properties only, so the page follows the store's palette and RTL rules. */
+.petice-cta { margin: 20px 0 8px; }
+.petice-note { font-size: 13px; color: var(--text-dim); }
+.petice-text {
+  background: var(--card); border: 1px solid var(--border);
+  border-inline-start: 3px solid var(--accent);
+  border-radius: var(--radius); padding: 18px 22px; margin: 0 0 16px; max-width: 748px;
+}
+.petice-text h3 { margin: 16px 0 8px; text-transform: uppercase; letter-spacing: .04em; font-size: 13px; color: var(--text-dim); }
+.petice-text > p:last-child { margin-bottom: 0; font-weight: 600; }
+.petice h2 + h3 { margin-top: 0; }
+.petice h3 { margin-top: 22px; }
+.petice .rule-card h3 { margin-top: 0; }
