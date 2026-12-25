@@ -102,5 +102,6 @@ special-category data. `static/petice-arch.html` is the print sheet for paper si
 `static/petice-arch.pdf` its headless-Chrome print (one A4 page, 12 rows); reprint the PDF
 after every edit of the sheet:
 `"$CHROME" --headless=new --no-pdf-header-footer --print-to-pdf=static/petice-arch.pdf "file://$PWD/static/petice-arch.html"`.
-There must never be a `petice/` directory in `static/`: it would shadow `/petice`. The index links it from the tab row above the A-Z jump (`iconPetice` in
+There must never be a `petice/` directory in `static/`: it would shadow `/petice`. The page has its own contact alias (`email-user: petice`, a Cloudflare Email Routing
+rule added 2026-12-25), so petition mail stays apart from business mail. The index links it from the tab row above the A-Z jump (`iconPetice` in
 `socialHTML`); in other languages the tab points at the Czech page.
