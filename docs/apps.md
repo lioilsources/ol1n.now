@@ -10,7 +10,7 @@ lexify, mangaprompts, memeshorts, mirrorbooth, mutants, ol1nllm, orbitrontactics
 poetrystream, puff, storyteller, swypekids, terrareality, ugcfactory, ugcmarket (Ol1n Market), webtoon,
 chess4princesses (Šachové království), rattleramp (repo `ChrestysSkatepark`),
 fotballsimulator (Fotball Simulator), kaceny (Kačeny; default branch `master`), smpl16 (SMPL16, repo `Sample16`),
-metropole (Metropole, repo `GTT`).
+metropole (Metropole, repo `GTT`), sjezd (Sjezd; web only, `play:` → GitHub Pages, icon from `public/icon.svg` via `npm run icons`).
 
 Five were added on 2026-10-04 for their artwork rather than for a build, and their pages
 lean on the visuals gallery. None has a real app screenshot: what sits in
