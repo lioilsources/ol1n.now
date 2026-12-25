@@ -51,6 +51,8 @@ Per-app quirks (store links, `artifacts:`, empty `repo:`, `master` branches): `d
 - New chrome key goes into all 45 `templates/i18n/*.tsv` catalogs.
 - No moving or fixed layer behind prose (the old parallax footer logo).
 - Pages that borrow screenshots by path break silently on a raw-file rename: grep after renaming.
+- The petition text in `pages/petice.html` and `static/petice-arch.html` is frozen (registered
+  in ePetice); never reword it, see `docs/pages.md`.
 
 ## More
 - `docs/structure.md` — full tree, gallery manifests, tooling per `make` target

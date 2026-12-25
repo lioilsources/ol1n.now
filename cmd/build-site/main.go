@@ -832,7 +832,7 @@ func must(err error) {
 }
 
 // socialHTML is the row above the A-Z jump: tabs to the site's own pages
-// (business, the book, pulse, Ol1n Pass), then the channels as QR codes. A tab links to
+// (business, the book, pulse, Ol1n Pass, the petition), then the channels as QR codes. A tab links to
 // the page in the index's language when there is one, else English, else Czech.
 func (b *builder) socialHTML(lang string, pageOuts map[string]bool) string {
 	page := func(name string) string {
@@ -854,6 +854,7 @@ func (b *builder) socialHTML(lang string, pageOuts map[string]bool) string {
 		tab("kniha/", iconBook, b.cat.t("nav.book")) +
 		tab(page("pulse"), iconPulse, "Pulse") +
 		tab(page("pass"), iconPass, "Ol1n Pass") +
+		tab(page("petice"), iconPetice, "Petice") +
 		`<a href="https://www.youtube.com/@Ol%C3%ADVo%C5%99echovsk%C3%BD" rel="me noopener"><img src="assets/img/qr-youtube.svg" width="88" height="88" alt=""><span>YouTube</span></a>` +
 		`<a href="https://www.tiktok.com/@lioilsocial" rel="me noopener"><img src="assets/img/qr-tiktok.svg" width="88" height="88" alt=""><span>TikTok</span></a>` +
 		"</div>\n"
@@ -866,6 +867,7 @@ const (
 	iconBook     = tabSVG + `<path d="M4 5a1 1 0 0 1 1-1h5a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 5a1 1 0 0 0-1-1h-5a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg>`
 	iconPulse    = tabSVG + `<path d="M3 12h4l2-5 4 10 2-5h6"/></svg>`
 	iconPass     = tabSVG + `<path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v8a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2z"/><path d="M12 9l.9 1.9 2.1.3-1.5 1.5.4 2.1-1.9-1-1.9 1 .4-2.1-1.5-1.5 2.1-.3z"/></svg>`
+	iconPetice   = tabSVG + `<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 13h6M9 17h4"/></svg>`
 )
 
 // azNav: every letter is shown so the row never shifts; a letter no app

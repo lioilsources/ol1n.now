@@ -91,3 +91,17 @@ one address, so one printed QR code, for both stores. It reads `appstore:` / `pl
 back to the app's page on a computer or when that store does not have the app. `?src=cafe` becomes
 the App Analytics campaign (`ct`) and the Play `utm_source`; without it both say `qr`. The pages are
 `noindex` and not in the sitemap. `olin.now/mirror` stays as it is: it is burned into shared photos.
+
+**`petice`** (added 2026-12) is a Czech-only civic petition page and has no translations. The
+petition text inside `.petice-text` is frozen: it is registered word for word in the state's
+ePetice tool (portal.gov.cz) and printed on `static/petice-arch.html`, and a registered
+petition cannot be edited, only closed and started again. Change it in all three places or in
+none. The page collects no signatures and no personal data on purpose: the only electronic
+signature the petition act recognises is the state tool, and a list of signatories would be
+special-category data. `static/petice-arch.html` is the print sheet for paper signatures and
+`static/petice-arch.pdf` its headless-Chrome print (one A4 page, 12 rows); reprint the PDF
+after every edit of the sheet:
+`"$CHROME" --headless=new --no-pdf-header-footer --print-to-pdf=static/petice-arch.pdf "file://$PWD/static/petice-arch.html"`.
+There must never be a `petice/` directory in `static/`: it would shadow `/petice`. The page has its own contact alias (`email-user: petice`, a Cloudflare Email Routing
+rule added 2026-12-25), so petition mail stays apart from business mail. The index links it from the tab row above the A-Z jump (`iconPetice` in
+`socialHTML`); in other languages the tab points at the Czech page.
