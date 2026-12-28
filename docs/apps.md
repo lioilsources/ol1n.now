@@ -276,3 +276,9 @@ so 2868×1320), the other three by throwaway `screenshots_test.dart` harnesses a
 Naproti's shots use the app's placeholder art (no art pack released yet) and pravdomer's article
 and scores are invented fixtures. In the test, text without an explicit `fontFamily` (chemomat
 atoms, naproti dice) renders as boxes, so those copies set Roboto by hand.
+
+**bestiarena** (Bestiarena, added 2026-12-28) is a 1v1 3D fighting game in Unreal Engine 5.9 for Apple
+silicon Macs. Its GitHub Release v1.0.0 is still a draft (ad-hoc signed, not notarized) and `make fetch`
+skips drafts, so the page shows „Buildy brzy k dispozici“ with `artifacts:` empty; the macOS ZIP appears
+by itself on the first deploy after the release is published. No licence on the page until the owner
+decides one. The icon is a crop of a gameplay still and the clip is 15 s of the trailer (48–63 s).
