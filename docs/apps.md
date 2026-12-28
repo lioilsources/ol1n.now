@@ -282,3 +282,8 @@ silicon Macs. Its GitHub Release v1.0.0 is still a draft (ad-hoc signed, not not
 skips drafts, so the page shows „Buildy brzy k dispozici“ with `artifacts:` empty; the macOS ZIP appears
 by itself on the first deploy after the release is published. No licence on the page until the owner
 decides one. The icon is a crop of a gameplay still and the clip is 15 s of the trailer (48–63 s).
+
+**kosmomat** (KosmoMat, repo `lioilsources/Kosmomat`) is in development and not in the stores:
+`artifacts: android` offers the alpha APK from the GitHub pre-release. The app still carries the
+default Flutter icon, so `icon.png` is a placeholder drawn for the page (planet with an orbit);
+replace it once the app has its own icon. Screenshots are from the iOS simulator (cs).
