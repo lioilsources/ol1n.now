@@ -24,6 +24,8 @@ sleep 1
 for f in "$ROOT"/pages/*.html; do
   b="$(basename "$f" .html)"                 # business or business.en
   name="${b%%.*}"; lang="${b#*.}"; [ "$lang" = "$b" ] && lang=cs
+  # Hand-made artwork (assets/img/og/<name>[.<lang>].jpg) replaces the render.
+  if [ -f "$ROOT/assets/img/og/$name.$lang.jpg" ] || [ -f "$ROOT/assets/img/og/$name.jpg" ]; then echo "  og $b: hand-made jpg, skipped"; continue; fi
   plan="$(mktemp)"
   cat > "$plan" <<JSON
 {"device":{"width":1200,"height":630,"scale":1,"mobile":false},"steps":[
