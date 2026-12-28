@@ -49,6 +49,8 @@ JSON-LD).
 
 `make og` (authoring, needs Chrome) renders `assets/img/og/<name>.<lang>.png` from the
 built pages with `scripts/shoot.mjs`; commit the PNGs. Re-run it when a headline changes.
+A hand-made 1200×630 `assets/img/og/<name>[.<lang>].jpg` wins over the render and `make og`
+skips that page (the Ol1n Pass artwork `pass.jpg`, Czech tagline, serves every language).
 
 The build also writes `dist/sitemap.xml` (store pages by file name, standalone pages by
 canonical URL) and `dist/robots.txt` pointing at it.

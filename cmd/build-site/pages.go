@@ -142,7 +142,9 @@ func (b *builder) standalonePages() (map[string]bool, []string) {
 			pdesc := b.pageMeta(src, "description")
 			pmail := b.pageMeta(src, "email-user") + "@" + b.pageMeta(src, "email-domain")
 			ogimg := ""
-			for _, o := range []string{"assets/img/og/" + pname + "." + l + ".png", "assets/img/og/" + pname + ".png"} {
+			// A hand-made JPG (artwork) wins over the PNG that `make og` renders.
+			for _, o := range []string{"assets/img/og/" + pname + "." + l + ".jpg", "assets/img/og/" + pname + ".jpg",
+				"assets/img/og/" + pname + "." + l + ".png", "assets/img/og/" + pname + ".png"} {
 				if isFile(b.root + "/" + o) {
 					ogimg = b.site + "/" + o
 					break
