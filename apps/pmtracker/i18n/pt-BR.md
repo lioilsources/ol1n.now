@@ -41,7 +41,6 @@ Por enquanto a versão de teste é só para **Android**. Ela roda com uma empres
 **O que ainda não esperar**
 
 - Sem internet não dá para iniciar nem parar uma medição. Quando não houver sinal, anote o horário e tente de novo mais tarde.
-- Uma medição esquecida não para sozinha; pare manualmente.
 - Ainda não há versão de iPhone para testers.
 - A folha de ponto não pode ser baixada do app como arquivo.
 - Uma obra com local e a atribuição de pessoas não podem ser criadas no app; quem as cria é um administrador, a partir de um arquivo. Uma obra criada no app não tem local, e a localização não é verificada nela.

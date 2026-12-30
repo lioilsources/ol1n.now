@@ -78,7 +78,6 @@ k testování pozval.
 
 - Bez internetu nejde měření zahájit ani ukončit. Když není signál, zapiš si
   čas a zkus to později.
-- Zapomenuté měření se samo nezastaví, zastav ho ručně.
 - Verze pro iPhone zatím pro testery není.
 - Výkaz nejde z aplikace stáhnout jako soubor.
 - Zakázku s místem a přiřazení lidí nejde udělat v aplikaci; zakládá je správce

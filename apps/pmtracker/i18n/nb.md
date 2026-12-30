@@ -41,7 +41,6 @@ Testversjonen finnes foreløpig bare for **Android**. Den kjører mot et testfir
 **Dette skal du ikke vente deg ennå**
 
 - Uten internett kan en måling verken startes eller stoppes. Når det ikke er dekning, skriv ned klokkeslettet og prøv igjen senere.
-- En glemt måling stopper ikke av seg selv; stopp den manuelt.
 - Det finnes ennå ingen iPhone-versjon for testere.
 - Timelisten kan ikke lastes ned fra appen som en fil.
 - Et oppdrag med sted og tildeling av personer kan ikke opprettes i appen; en administrator oppretter dem fra en fil. Et oppdrag som er opprettet i appen, har ikke noe sted, og posisjonen kontrolleres ikke for det.

@@ -41,7 +41,6 @@ Testovacia verzia je zatiaľ len pre **Android**. Beží proti skúšobnej firme
 **Čo zatiaľ nečakať**
 
 - Bez internetu sa meranie nedá začať ani zastaviť. Keď nie je signál, zapíš si čas a skús to neskôr.
-- Zabudnuté meranie sa samo nezastaví, zastav ho ručne.
 - Verzia pre iPhone zatiaľ pre testerov nie je.
 - Výkaz sa z aplikácie nedá stiahnuť ako súbor.
 - Zákazku s miestom a priradenie ľudí sa v aplikácii nedá urobiť; zakladá ich správca zo súboru. Zákazka založená v aplikácii miesto nemá a poloha sa pri nej neoveruje.

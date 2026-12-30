@@ -41,7 +41,6 @@ Preizkusna različica je zaenkrat samo za **Android**. Teče na preizkusnem podj
 **Česa še ne pričakovati**
 
 - Brez interneta merjenja ni mogoče ne začeti ne ustaviti. Ko ni signala, si zapiši čas in poskusi pozneje.
-- Pozabljeno merjenje se ne ustavi samo, ustavi ga ročno.
 - Različice za iPhone za preizkuševalce še ni.
 - Evidence ni mogoče prenesti iz aplikacije kot datoteko.
 - Naročila z mestom in razporeditve ljudi ni mogoče ustvariti v aplikaciji; ustvari ju skrbnik iz datoteke. Naročilo, ustvarjeno v aplikaciji, nima mesta, zato se lokacija pri njem ne preverja.

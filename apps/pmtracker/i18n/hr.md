@@ -41,7 +41,6 @@ Probna verzija zasad je samo za **Android**. Radi s probnom tvrtkom „Stavby s.
 **Što još ne očekivati**
 
 - Bez interneta mjerenje se ne može ni pokrenuti ni zaustaviti. Kad nema signala, zapiši vrijeme i pokušaj kasnije.
-- Zaboravljeno mjerenje neće se samo zaustaviti, zaustavi ga ručno.
 - Verzije za iPhone za testere još nema.
 - Evidencija se ne može preuzeti iz aplikacije kao datoteka.
 - Nalog s mjestom i raspoređivanje ljudi ne mogu se napraviti u aplikaciji; izrađuje ih administrator iz datoteke. Nalog izrađen u aplikaciji nema mjesto i lokacija se kod njega ne provjerava.

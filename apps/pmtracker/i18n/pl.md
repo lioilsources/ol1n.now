@@ -41,7 +41,6 @@ Wersja testowa jest na razie tylko na **Androida**. Działa na testowej firmie �
 **Czego jeszcze nie oczekiwać**
 
 - Bez internetu nie da się rozpocząć ani zatrzymać pomiaru. Gdy nie ma zasięgu, zapisz godzinę i spróbuj później.
-- Zapomniany pomiar sam się nie zatrzyma, zatrzymaj go ręcznie.
 - Wersji na iPhone'a dla testerów jeszcze nie ma.
 - Ewidencji nie da się pobrać z aplikacji jako pliku.
 - Zlecenia z miejscem i przypisania ludzi nie da się utworzyć w aplikacji; tworzy je administrator z pliku. Zlecenie utworzone w aplikacji nie ma miejsca i lokalizacja nie jest przy nim sprawdzana.

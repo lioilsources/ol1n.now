@@ -41,7 +41,6 @@ Testversionen finns tills vidare bara för **Android**. Den körs mot ett testf�
 **Det här ska du inte vänta dig än**
 
 - Utan internet går det varken att starta eller stoppa en mätning. När det saknas täckning, skriv upp tiden och försök igen senare.
-- En bortglömd mätning stoppar inte av sig själv; stoppa den manuellt.
 - Det finns ännu ingen iPhone-version för testare.
 - Tidrapporten går inte att ladda ner från appen som en fil.
 - Ett uppdrag med plats och tilldelning av personer går inte att skapa i appen; en administratör skapar dem från en fil. Ett uppdrag som skapats i appen har ingen plats, och positionen kontrolleras inte för det.

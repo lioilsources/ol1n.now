@@ -41,7 +41,6 @@ Deocamdată versiunea de test e doar pentru **Android**. Rulează pe o firmă de
 **La ce să nu te aștepți încă**
 
 - Fără internet, o măsurătoare nu poate fi nici pornită, nici oprită. Când nu ai semnal, notează ora și încearcă mai târziu.
-- O măsurătoare uitată nu se oprește singură; oprește-o manual.
 - Încă nu există versiune de iPhone pentru testeri.
 - Foaia de pontaj nu poate fi descărcată din aplicație ca fișier.
 - O lucrare cu loc și repartizarea oamenilor nu pot fi create în aplicație; le creează un administrator dintr-un fișier. O lucrare creată în aplicație nu are loc, iar locația nu se verifică pentru ea.

@@ -41,7 +41,6 @@ Por agora, a versão de teste é só para **Android**. Funciona com uma empresa 
 **O que ainda não esperar**
 
 - Sem internet não é possível iniciar nem parar uma medição. Quando não houver rede, aponta a hora e tenta mais tarde.
-- Uma medição esquecida não para sozinha; para-a manualmente.
 - Ainda não há versão para iPhone para testers.
 - A folha de horas não pode ser descarregada da app como ficheiro.
 - Uma obra com local e a atribuição de pessoas não podem ser criadas na app; quem as cria é um administrador, a partir de um ficheiro. Uma obra criada na app não tem local, e a localização não é verificada nela.

@@ -41,7 +41,6 @@ Per ora la versione di prova è solo per **Android**. Funziona con un'azienda di
 **Cosa non aspettarti ancora**
 
 - Senza internet non si può avviare né fermare una misurazione. Quando non c'è segnale, annota l'ora e riprova più tardi.
-- Una misurazione dimenticata non si ferma da sola; fermala a mano.
 - Non c'è ancora una versione per iPhone per i tester.
 - Il foglio ore non si può scaricare dall'app come file.
 - Una commessa con il luogo e l'assegnazione delle persone non si possono creare nell'app; le crea un amministratore da un file. Una commessa creata nell'app non ha un luogo e per essa la posizione non viene verificata.

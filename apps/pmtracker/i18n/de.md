@@ -41,7 +41,6 @@ Die Testversion gibt es vorerst nur für **Android**. Sie läuft gegen die Testf
 **Was du noch nicht erwarten solltest**
 
 - Ohne Internet lässt sich eine Messung weder starten noch stoppen. Wenn du kein Netz hast, notiere dir die Zeit und versuche es später noch einmal.
-- Eine vergessene Messung stoppt nicht von selbst, stoppe sie manuell.
 - Eine iPhone-Version für Tester gibt es noch nicht.
 - Der Zeitnachweis lässt sich nicht als Datei aus der App herunterladen.
 - Ein Auftrag mit Ort und die Zuordnung von Personen lassen sich nicht in der App anlegen; beides legt ein Administrator aus einer Datei an. Ein in der App angelegter Auftrag hat keinen Ort, der Standort wird bei ihm nicht geprüft.
