@@ -107,3 +107,13 @@ after every edit of the sheet:
 There must never be a `petice/` directory in `static/`: it would shadow `/petice`. The page has its own contact alias (`email-user: petice`, a Cloudflare Email Routing
 rule added 2026-12-25), so petition mail stays apart from business mail. The index links it from the tab row above the A-Z jump (`iconPetice` in
 `socialHTML`); in other languages the tab points at the Czech page.
+
+## Spolu (olin.now/spolu)
+
+`pages/spolu.html` (cs) and `spolu.en.html` list the games that more people can play
+together and how: same Wi-Fi, internet, direct (Bluetooth / Wi-Fi Direct) or one screen.
+It is a tab on the index next to Ol1n Pass (`socialHTML` in `cmd/build-site/main.go`).
+App links stay `<slug>.html` in every translation (the checker wants identical links);
+a small script at the end rewrites them to `<slug>.<lang>.html` for non-Czech pages.
+Facts come from each app's `meta.md` / README: update the table and the card when a game
+gains or loses a mode (Rajón network play and Mutants/Kittens phone-to-phone are "coming").
