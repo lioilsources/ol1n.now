@@ -49,6 +49,10 @@ všichni potřebují internet a stejnou verzi hry. Zakázky i hledanost máte
 společné. Ve dvou jde hrát i na jednom zařízení, druhý hráč se přidá herním
 ovladačem.
 
+V režimu **Na špiona** hrajete proti sobě: všichni vypadáte jako náhodní chodci
+v malém kousku čtvrti a potichu se hledáte. Kdo složí obyčejného chodce, ztratí
+bod a na chvíli ho všichni vidí.
+
 ### Stav
 
 Alfa verze ke stažení níže: Android, macOS, Windows a Linux (AppImage),

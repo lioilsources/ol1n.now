@@ -39,6 +39,10 @@ everyone needs the internet and the same version of the game. Jobs and the
 wanted level are shared. Two can also play on one device, the second player
 joins with a game controller.
 
+In the **Spies** mode you play against each other: everybody looks like a random
+walker in a small part of a district, quietly hunting the rest. Take down an
+ordinary walker and you lose a point and everyone sees you for a while.
+
 ### Status
 
 Alpha builds to download below: Android, macOS, Windows and Linux (AppImage);
