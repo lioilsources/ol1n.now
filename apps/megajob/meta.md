@@ -70,9 +70,9 @@ a placené bude vždy označené.
 
 ### Stav
 
-Appka je v uzavřeném testování (TestFlight). V obchodech zatím není a verze pro
-Android se k testerům ještě nedostala. Koordinátor ve webové konzoli založí
-zakázku a nabídne šichty. Řemeslník má v appce šichty, příchod a odchod, fotky,
+Appka je v uzavřeném testování (TestFlight). V obchodech zatím není. Testovací
+verze pro Android je ke stažení na této stránce. Koordinátor ve webové konzoli
+založí zakázku a nabídne šichty. Řemeslník má v appce šichty, příchod a odchod, fotky,
 deník a hlasové poznámky. Zákazník v ní vidí dny, fotky a časy, koordinátor
 nástěnku dne.
 

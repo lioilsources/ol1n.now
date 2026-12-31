@@ -150,9 +150,12 @@ lives in the offer only.
 
 **megajob** (MegaJob, added 2026-11-27) is a renovation coordination tool (plan in the MegaJob
 project's `Prompts/`). Since 2026-12-18 the page no longer says that the app does not exist: the
-app is in closed testing (TestFlight), with no tag, no GitHub Release and no store listing, so
-`artifacts:` and the store keys stay empty and the page shows „Buildy brzy k dispozici“ and no
-store badge. The status text says only „přihlášení“ with no method (no SMS code, no phone
+app is in closed testing (TestFlight). Since 2026-12-31 the app repo has a tester prerelease
+(`v0.1.0-alpha.1`) with an APK: `artifacts:` stays empty, so `make fetch` takes the APK through
+the default buckets and the page shows an „Android (APK)“ download button, and the status text
+says the Android test version can be downloaded on the page. The IPA and AAB assets are not
+linked. There is still no store listing, so the store keys stay empty and there is no store
+badge. The status text says only „přihlášení“ with no method (no SMS code, no phone
 number): the sign-in method is changing to e-mail (owner's decision of 2026-12-19). Real screenshots are not on the page
 yet; they will be shot from the demo job described in the MegaJob repo's `docs/demo.md`.
 Everything pictured is still a wireframe:
