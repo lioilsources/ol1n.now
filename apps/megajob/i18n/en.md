@@ -63,9 +63,9 @@ and anything paid will always be marked.
 
 ### Status
 
-The app is in closed testing (TestFlight). It is not in the stores yet, and
-the Android version has not reached testers. A coordinator sets up a job in
-the web console and offers shifts. In the app, a tradesperson has shifts,
+The app is in closed testing (TestFlight). It is not in the stores yet. The
+Android test version can be downloaded on this page. A coordinator sets up a
+job in the web console and offers shifts. In the app, a tradesperson has shifts,
 arrival and departure, photos, the diary and voice notes. A customer sees
 days, photos and times; a coordinator sees the board of the day.
 
