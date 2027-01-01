@@ -8,7 +8,7 @@ langs: cs,en
 desktop:
 mobile: android,ios,web
 artifacts: none
-visuals: Ukázka {n} pohlednic z Pasu ze čtyř měst — ve hře má svou každá památka, v ilustrovaném stylu svého města.
+visuals: Mapy všech 22 měst v rozsahu, v jakém je projedeš, a ukázka pohlednic z Pasu ze čtyř měst.
 appstore:
 playstore: https://play.google.com/store/apps/details?id=com.ol1n.metropole
 testflight:
@@ -25,9 +25,34 @@ telefonu), verze pro Android je na Google Play. Verze pro iOS se chystá.
 
 ### 22 měst
 
-Praha, New York, Tokio, Moskva, Istanbul, Rio de Janeiro, Hongkong, Havana,
-Paříž, Londýn, Berlín, Řím, Teherán, Jakarta, Buenos Aires, Mexico City,
-Bangkok, Bombaj, Sydney, Miami, Káhira a Soul.
+Dohromady **6 700 km²**. Podrobné ulice má centrum a pás podél okruhů a dálnic, mezi nimi je
+jen hrubá krajina. Rozloha map v km²:
+
+- **Jakarta** 619 km²
+- **New York** 594 km²
+- **Káhira** 559 km²
+- **Bombaj** 511 km²
+- **Istanbul** 399 km²
+- **Hongkong** 391 km²
+- **Miami** 354 km²
+- **Buenos Aires** 323 km²
+- **Mexico City** 309 km²
+- **Rio de Janeiro** 298 km²
+- **Havana** 290 km²
+- **Bangkok** 287 km²
+- **Praha** 285 km²
+- **Tokio** 283 km²
+- **Soul** 262 km²
+- **Londýn** 212 km²
+- **Paříž** 168 km²
+- **Berlín** 166 km²
+- **Moskva** 159 km²
+- **Řím** 139 km²
+- **Teherán** 110 km²
+- **Sydney** 28 km²
+
+Po okruzích a dálnicích jede auto samo stovkou, s plynem až 220 km/h. Sydney má
+zatím jen centrum.
 
 Na webu jsou všechna města zdarma. V aplikaci jsou v ceně New York a Praha,
 každé další město je jednorázový nákup. Sedm nejnovějších měst (od Mexico City

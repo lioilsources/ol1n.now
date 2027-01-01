@@ -81,6 +81,10 @@ What deliberately stays out of a gallery, per app:
   local GTT checkout can lag `origin/main` (Moscow came later): import from an export,
   `git -C ../GTT archive origin/main assets/postcards i18n/cs.json | tar -x -C <dir>`, then
   `scripts/import-visuals.sh metropole <dir>`.
+  The first category `maps` (one map per city, caption with its area in km²) is not imported:
+  `web/scripts/cityMaps.ts` in the GTT repo draws it from the released packs. Redraw it and update the
+  areas in `meta.md` and `i18n/en.md` when a city grows. An import rewrites the manifests: keep the
+  `maps` rows.
 - **handwrittenstickers** — the stickers are composed by the import script from the
   app's glyph PNGs, in capitals only: without the app's baseline metrics, capitals are
   what bottom-aligns correctly.
