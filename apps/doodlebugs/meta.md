@@ -22,10 +22,12 @@ Hra je postavená v Unity 6 a běží na Windows, macOS, Linuxu, Androidu i iOS.
 
 ### Hra pro partu
 
-Zařízení v jedné WiFi se najdou sama, bez účtu, serveru a nastavování.
-Telefony bez společné WiFi se spojí napřímo přes Bluetooth a Wi-Fi Direct
-(iOS Multipeer, Android Nearby), až osm hráčů. Na jednom počítači můžou
-hrát čtyři najednou na klávesnici a gamepadech.
+Hraje se i bez WiFi: telefony se spojí napřímo přes Bluetooth a Wi-Fi Direct,
+iPhone s iPhonem nebo iPadem, Android s Androidem (ten k tomu zatím potřebuje
+zapnutá mobilní data). Androidy a počítače v jedné WiFi se najdou samy, bez
+účtu, serveru a nastavování. Hrát může až osm hráčů. iPhone a iPad hrají zatím
+jen mezi sebou. Na jednom počítači můžou hrát čtyři najednou na klávesnici
+a gamepadech.
 
 Dokud se nepřipojí druhý hráč, krouží v aréně robot, který předvádí smyčky,
 přetažení a krátké dávky. Sám bitvu nezačne; hra je postavená na tom, že
