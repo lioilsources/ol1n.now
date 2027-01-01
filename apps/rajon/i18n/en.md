@@ -34,8 +34,10 @@ and shoot the street below.
 ### With friends
 
 Over the network 2–8 people play in one Hanspaulka, each on their own device.
-One opens a room, the others enter its code. Sit side by side or be anywhere;
-everyone needs the internet and the same version of the game. Jobs and the
+One opens a room, the others enter its code. Over the internet everyone can be
+somewhere else. Without it, the same Wi-Fi or a hotspot from one of you is
+enough. Phones and computers play together; everyone just needs the same
+version of the game. Jobs and the
 wanted level are shared. Two can also play on one device, the second player
 joins with a game controller.
 
@@ -50,6 +52,6 @@ iOS for testers only so far. On a computer the game runs fullscreen with
 keyboard and mouse (F11 toggles the window). On a phone it also plays with a
 game controller, then in landscape. The game has sound and vibration and saves
 itself. Not in the stores yet. No ads, no
-tracking. The internet is needed only for network play.
+tracking. The internet is needed only to play at a distance.
 
 Map data © OpenStreetMap contributors.

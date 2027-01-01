@@ -44,8 +44,9 @@ ploché střechy vedou schody a shora je vidět i střílet na ulici.
 ### S kamarády
 
 Po síti hraje 2–8 lidí v jedné Hanspaulce, každý na svém zařízení. Jeden založí
-místnost, ostatní zadají její kód. Můžete sedět vedle sebe i být každý jinde;
-všichni potřebují internet a stejnou verzi hry. Zakázky i hledanost máte
+místnost, ostatní zadají její kód. Přes internet může být každý jinde. Bez
+internetu stačí stejná Wi-Fi nebo hotspot jednoho z vás. Telefon a počítač
+hrají spolu, jen musí mít všichni stejnou verzi hry. Zakázky i hledanost máte
 společné. Ve dvou jde hrát i na jednom zařízení, druhý hráč se přidá herním
 ovladačem.
 
@@ -59,6 +60,6 @@ Alfa verze ke stažení níže: Android, macOS, Windows a Linux (AppImage),
 iOS zatím jen pro testery. Na počítači hra běží na celou obrazovku
 s klávesnicí a myší (F11 přepíná okno). Na telefonu jde hrát i s herním
 ovladačem, pak na šířku. Hra má zvuk a vibrace a ukládá se sama. V obchodech zatím není. Bez reklam
-a bez sledování. Internet je potřeba jen pro hru po síti.
+a bez sledování. Internet je potřeba jen pro hru na dálku.
 
 Mapová data © přispěvatelé OpenStreetMap.
