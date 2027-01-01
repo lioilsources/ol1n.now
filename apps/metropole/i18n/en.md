@@ -13,7 +13,7 @@ phone), and the Android version is on Google Play. An iOS version is on the way.
 
 ### 22 cities
 
-**6,700 km²** in total. Streets are detailed in the centre and along the ring roads and
+**6,800 km²** in total. Streets are detailed in the centre and along the ring roads and
 motorways; the land between them is drawn roughly. Map size in km²:
 
 - **Jakarta** 619 km²
@@ -32,15 +32,15 @@ motorways; the land between them is drawn roughly. Map size in km²:
 - **Tokyo** 283 km²
 - **Seoul** 262 km²
 - **London** 212 km²
+- **Sydney** 180 km²
 - **Paris** 168 km²
 - **Berlin** 166 km²
 - **Moscow** 159 km²
 - **Rome** 139 km²
 - **Tehran** 110 km²
-- **Sydney** 28 km²
 
 On ring roads and motorways the car cruises at 100 km/h by itself, up to 220 with
-boost. Sydney covers only its centre for now.
+boost.
 
 On the web every city is free. In the app New York and Prague are included and
 every other city is a one-time purchase. The seven newest cities (Mexico City

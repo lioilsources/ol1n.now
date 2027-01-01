@@ -25,7 +25,7 @@ telefonu), verze pro Android je na Google Play. Verze pro iOS se chystá.
 
 ### 22 měst
 
-Dohromady **6 700 km²**. Podrobné ulice má centrum a pás podél okruhů a dálnic, mezi nimi je
+Dohromady **6 800 km²**. Podrobné ulice má centrum a pás podél okruhů a dálnic, mezi nimi je
 jen hrubá krajina. Rozloha map v km²:
 
 - **Jakarta** 619 km²
@@ -44,15 +44,14 @@ jen hrubá krajina. Rozloha map v km²:
 - **Tokio** 283 km²
 - **Soul** 262 km²
 - **Londýn** 212 km²
+- **Sydney** 180 km²
 - **Paříž** 168 km²
 - **Berlín** 166 km²
 - **Moskva** 159 km²
 - **Řím** 139 km²
 - **Teherán** 110 km²
-- **Sydney** 28 km²
 
-Po okruzích a dálnicích jede auto samo stovkou, s plynem až 220 km/h. Sydney má
-zatím jen centrum.
+Po okruzích a dálnicích jede auto samo stovkou, s plynem až 220 km/h.
 
 Na webu jsou všechna města zdarma. V aplikaci jsou v ceně New York a Praha,
 každé další město je jednorázový nákup. Sedm nejnovějších měst (od Mexico City
