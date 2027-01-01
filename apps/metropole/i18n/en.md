@@ -1,6 +1,6 @@
 ---
 tagline: Free driving through 22 real cities in portrait — from Prague and New York to Tokyo and Cairo — with races and 62 minigames from a feed on your phone
-visuals: A sample of {n} Passport postcards from four cities — in the game every landmark has its own, in its city's illustrated style.
+visuals: Maps of all 22 cities, exactly as far as you can drive, and a sample of Passport postcards from four of them.
 ---
 Metropole is a portrait game for one thumb. You drive around real cities
 built from real map data: streets,
@@ -13,9 +13,34 @@ phone), and the Android version is on Google Play. An iOS version is on the way.
 
 ### 22 cities
 
-Prague, New York, Tokyo, Moscow, Istanbul, Rio de Janeiro, Hong Kong, Havana,
-Paris, London, Berlin, Rome, Tehran, Jakarta, Buenos Aires, Mexico City,
-Bangkok, Mumbai, Sydney, Miami, Cairo and Seoul.
+**6,800 km²** in total. Streets are detailed in the centre and along the ring roads and
+motorways; the land between them is drawn roughly. Map size in km²:
+
+- **Jakarta** 619 km²
+- **New York** 594 km²
+- **Cairo** 559 km²
+- **Mumbai** 511 km²
+- **Istanbul** 399 km²
+- **Hong Kong** 391 km²
+- **Miami** 354 km²
+- **Buenos Aires** 323 km²
+- **Mexico City** 309 km²
+- **Rio de Janeiro** 298 km²
+- **Havana** 290 km²
+- **Bangkok** 287 km²
+- **Prague** 285 km²
+- **Tokyo** 283 km²
+- **Seoul** 262 km²
+- **London** 212 km²
+- **Sydney** 180 km²
+- **Paris** 168 km²
+- **Berlin** 166 km²
+- **Moscow** 159 km²
+- **Rome** 139 km²
+- **Tehran** 110 km²
+
+On ring roads and motorways the car cruises at 100 km/h by itself, up to 220 with
+boost.
 
 On the web every city is free. In the app New York and Prague are included and
 every other city is a one-time purchase. The seven newest cities (Mexico City
