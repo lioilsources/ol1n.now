@@ -7,7 +7,7 @@ The game is built in Unity 6 and runs on Windows, macOS, Linux, Android and iOS.
 
 ### A party game
 
-Devices on the same WiFi find each other on their own, with no account, server or setup. Phones without shared WiFi connect directly over Bluetooth and Wi-Fi Direct (iOS Multipeer, Android Nearby), up to eight players. On one computer, four can play at once on keyboard and gamepads.
+You can play without WiFi: phones connect directly over Bluetooth and Wi-Fi Direct, iPhone with iPhone or iPad, Android with Android (which needs mobile data switched on for that for now). Android phones and computers on the same WiFi find each other on their own, with no account, server or setup. Up to eight can play. iPhone and iPad play only with each other for now. On one computer, four can play at once on keyboard and gamepads.
 
 Until a second player joins, a bot circles the arena showing off loops, stall turns and short bursts. It won't start a battle on its own; the game is built for at least two players.
 
