@@ -1,6 +1,6 @@
 ---
 tagline: Free driving through 22 real cities in portrait — from Prague and New York to Tokyo and Cairo — with races and 62 minigames from a feed on your phone
-visuals: Maps of all 22 cities, exactly as far as you can drive, and a sample of Passport postcards from four of them.
+visuals: The mood of all 22 cities shot right in the game, night and weather, 3D landmark models, maps exactly as far as you can drive, and Passport postcards.
 ---
 Metropole is a portrait game for one thumb. You drive around real cities
 built from real map data: streets,
@@ -46,6 +46,19 @@ On the web every city is free. In the app New York and Prague are included and
 every other city is a one-time purchase. The seven newest cities (Mexico City
 onwards) and races are only on the web for now; they come to Google Play with
 the next version.
+
+### Every city its own
+
+You can tell a city without reading a sign. Each has its own palette, light and haze,
+painted facades and roofs by district, kinds of trees, night colours and weather.
+Prague has arcades and tiled roofs, Havana faded pastels, Hong Kong narrow towers and the most
+neon. Cairo gets dust, London drizzle, and in Moscow it snows instead of raining.
+
+### 3D landmarks
+
+**189 landmarks** stand in the cities as 3D models: Prague 17, New York 14, Rio de Janeiro 12,
+Hong Kong 10, Seoul and Bangkok 9, Moscow 6, Cairo 3, and 7 to 8 in each of the others. Prague,
+New York and Tokyo come from the cities' open 3D data, the rest are built by hand.
 
 ### Driving
 

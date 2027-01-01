@@ -84,7 +84,10 @@ What deliberately stays out of a gallery, per app:
   The first category `maps` (one map per city, caption with its area in km²) is not imported:
   `web/scripts/cityMaps.ts` in the GTT repo draws it from the released packs. Redraw it and update the
   areas in `meta.md` and `i18n/en.md` when a city grows. An import rewrites the manifests: keep the
-  `maps` rows.
+  `maps` rows, and those of `feel`, `night` and `models`.
+  `feel` and `night` (a street of each city) are shot in the live game by `web/scripts/feelShots.ts`,
+  `models` (landmarks) by `web/scripts/modelShots.ts` in the GTT repo. Left out on purpose: the Sydney
+  Opera House (its image is a registered trade mark, Ol1n decides).
 - **handwrittenstickers** — the stickers are composed by the import script from the
   app's glyph PNGs, in capitals only: without the app's baseline metrics, capitals are
   what bottom-aligns correctly.

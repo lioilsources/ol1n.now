@@ -1,3 +1,6 @@
+feel	Atmosféra měst	Jedna ulice z každého z 22 měst, vyfocená přímo ve hře. Každé město má vlastní barvy, světlo, opar, fasády, střechy i stromy.	portrait
+night	Noc a počasí	Stejná místa v noci a v počasí, které k městu patří. Ve hře se střídá samo.	portrait
+models	3D modely památek	183 památek vyfocených ve hře, jak stojí ve svém městě. Praha, New York a Tokio vycházejí z otevřených 3D dat měst, ostatní jsou postavené ručně.	art
 maps	Mapy měst	Celá oblast, kterou ve hře projedeš. Oranžově okruhy a dálnice, šedě ulice centra; v levém dolním rohu je měřítko.	art
 prague	Praha	Pohlednice z Pasu: dostaneš ji, když k památce dojedeš. Každé město má vlastní plochý ilustrovaný styl.	art
 nyc	New York	Pohlednice z Pasu: dostaneš ji, když k památce dojedeš. Každé město má vlastní plochý ilustrovaný styl.	art
