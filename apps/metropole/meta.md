@@ -8,7 +8,7 @@ langs: cs,en
 desktop:
 mobile: android,ios,web
 artifacts: none
-visuals: Mapy všech 22 měst v rozsahu, v jakém je projedeš, a ukázka pohlednic z Pasu ze čtyř měst.
+visuals: Atmosféra všech 22 měst vyfocená přímo ve hře, noc a počasí, 3D modely památek, mapy v rozsahu, v jakém je projedeš, a pohlednice z Pasu.
 appstore:
 playstore: https://play.google.com/store/apps/details?id=com.ol1n.metropole
 testflight:
@@ -56,6 +56,19 @@ Po okruzích a dálnicích jede auto samo stovkou, s plynem až 220 km/h.
 Na webu jsou všechna města zdarma. V aplikaci jsou v ceně New York a Praha,
 každé další město je jednorázový nákup. Sedm nejnovějších měst (od Mexico City
 dál) a závody jsou zatím jen na webu, na Google Play přijdou s další verzí.
+
+### Každé město jiné
+
+Město poznáš i bez cedulí. Každé má vlastní paletu, světlo a opar, malované fasády
+a střechy podle čtvrtí, druhy stromů, barvu noci i počasí. V Praze je podloubí
+a tašky, v Havaně vybledlé pastely, v Hongkongu úzké věže a nejvíc neonu. V Káhiře
+chodí prach, v Londýně mrholí a v Moskvě místo deště sněží.
+
+### 3D památky
+
+**189 památek** stojí ve městech jako 3D model: Praha 17, New York 14, Rio de Janeiro 12,
+Hongkong 10, Soul a Bangkok po 9, Moskva 6, Káhira 3 a v ostatních městech po 7 až 8. Praha, New York
+a Tokio vycházejí z otevřených 3D dat měst, ostatní jsou postavené ručně.
 
 ### Řízení
 

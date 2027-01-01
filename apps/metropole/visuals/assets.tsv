@@ -1,3 +1,225 @@
+feel	1	prague.webp	Praha: sítotisk, baroko a podloubí	864	1080
+feel	2	cairo.webp	Káhira: písek, mašrabíja a hustý opar	864	1080
+feel	3	havana.webp	Havana: vybledlé pastely a ostré slunce	864	1080
+feel	4	bangkok.webp	Bangkok: zlato, glazované tašky a palmy	864	1080
+feel	5	buenosaires.webp	Buenos Aires: barevné plechy La Boca	864	1080
+feel	6	paris.webp	Paříž: Haussmann a zinkové střechy	864	1080
+feel	7	hongkong.webp	Hongkong: úzké věže a vlhký vzduch	864	1080
+feel	8	sydney.webp	Sydney: pískovec, sklo a modré nebe	864	1080
+feel	9	istanbul.webp	Istanbul: terakota, hany a Galata	864	1080
+feel	10	rome.webp	Řím: travertin, pinie a zlaté slunce	864	1080
+feel	11	nyc.webp	New York: cihla, sklo a střechy plné klimatizací	864	1080
+feel	12	seoul.webp	Soul: staré brány mezi paneláky	864	1080
+feel	13	mexicocity.webp	Mexico City: rudý tezontle a Centro	864	1080
+feel	14	rio.webp	Rio de Janeiro: pastely, palmy a oblouky Lapa	864	1080
+feel	15	tokyo.webp	Tokio: chladné sklo a sakury	864	1080
+feel	16	mumbai.webp	Bombaj: čedič, art deco a moře	864	1080
+feel	17	london.webp	Londýn: cihla, portlandský kámen, zataženo	864	1080
+feel	18	jakarta.webp	Jakarta: koloniální Kota Tua a dusno	864	1080
+feel	19	moscow.webp	Moskva: plakátové barvy a plechové střechy	864	1080
+feel	20	berlin.webp	Berlín: Altbau, paneláky a Bauhaus	864	1080
+feel	21	tehran.webp	Teherán: hliněné tóny, tyrkys a platany	864	1080
+feel	22	miami.webp	Miami: pastelové art deco	864	1080
+night	1	hongkong_night.webp	Hongkong v noci: nejvíc neonu ze všech měst	864	1080
+night	2	miami_night.webp	Miami v noci: růžový a fialový neon	864	1080
+night	3	tokyo_night.webp	Tokio v noci: svítící okna a věž	864	1080
+night	4	sydney_night.webp	Sydney v noci: skleněné věže	864	1080
+night	5	nyc_night.webp	New York v noci: okna a neonové obruby střech	864	1080
+night	6	prague_night.webp	Praha v noci: teplé lampy, žádný neon	864	1080
+night	7	berlin_night.webp	Berlín v noci: modrá linka neonu	864	1080
+night	8	bangkok_night.webp	Bangkok v noci: teplá noc pod palmami	864	1080
+night	9	havana_night.webp	Havana v noci: málo světel, oranžové lampy	864	1080
+night	10	mumbai_night.webp	Bombaj v noci: oranžové lampy u moře	864	1080
+night	11	cairo_fog.webp	Káhira: prach z pouště	864	1080
+night	12	tehran_fog.webp	Teherán: smog	864	1080
+night	13	hongkong_fog.webp	Hongkong: vlhký opar	864	1080
+night	14	istanbul_fog.webp	Istanbul: mlha od moře	864	1080
+night	15	moscow_rain.webp	Moskva: místo deště sníh	864	1080
+night	16	london_rain.webp	Londýn: mrholení	864	1080
+night	17	mumbai_rain.webp	Bombaj: monzunový liják	864	1080
+models	1	prague_dancing_house.webp	Praha: Tančící dům	720	720
+models	2	prague_klementinum.webp	Praha: Klementinum	720	720
+models	3	prague_main_station.webp	Praha: Hlavní nádraží	720	720
+models	4	prague_municipal_house.webp	Praha: Obecní dům	720	720
+models	5	prague_national_museum.webp	Praha: Národní muzeum	720	720
+models	6	prague_national_theatre.webp	Praha: Národní divadlo	720	720
+models	7	prague_old_new_synagogue.webp	Praha: Staronová synagoga	720	720
+models	8	prague_old_town_hall.webp	Praha: Staroměstská radnice	720	720
+models	9	prague_petrin_tower.webp	Praha: Petřínská rozhledna	720	720
+models	10	prague_prague_castle.webp	Praha: Pražský hrad	720	720
+models	11	prague_rudolfinum.webp	Praha: Rudolfinum	720	720
+models	12	prague_st_nicholas.webp	Praha: Chrám svatého Mikuláše	720	720
+models	13	prague_tyn_church.webp	Praha: Týnský chrám	720	720
+models	14	prague_vitkov.webp	Praha: Národní památník na Vítkově	720	720
+models	15	prague_vysehrad.webp	Praha: Bazilika svatého Petra a Pavla	720	720
+models	16	prague_zizkov_tower.webp	Praha: Žižkovský vysílač	720	720
+models	17	nyc_chrysler.webp	New York: Chrysler Building	720	720
+models	18	nyc_city_hall.webp	New York: New York City Hall	720	720
+models	19	nyc_empire_state.webp	New York: Empire State Building	720	720
+models	20	nyc_flatiron.webp	New York: 175 Fifth Avenue	720	720
+models	21	nyc_grand_central.webp	New York: Grand Central Terminal	720	720
+models	22	nyc_nypl.webp	New York: New York Public Library	720	720
+models	23	nyc_one57.webp	New York: One57	720	720
+models	24	nyc_one_bryant_park.webp	New York: One Bryant Park	720	720
+models	25	nyc_one_wtc.webp	New York: One World Trade Center	720	720
+models	26	nyc_rockefeller.webp	New York: 30 Rockefeller Plaza	720	720
+models	27	nyc_st_patricks.webp	New York: St. Patrick's Cathedral	720	720
+models	28	nyc_trinity_church.webp	New York: Trinity Church	720	720
+models	29	nyc_un_hq.webp	New York: United Nations Headquarters	720	720
+models	30	nyc_woolworth.webp	New York: 233 Broadway	720	720
+models	31	tokyo_ginza_clock.webp	Tokio: Ginza clock tower	720	720
+models	32	tokyo_kabukiza.webp	Tokio: Kabuki-za	720	720
+models	33	tokyo_skytree.webp	Tokio: Tokyo Skytree	720	720
+models	34	tokyo_tokyo_national_museum.webp	Tokio: Tokyo National Museum	720	720
+models	35	tokyo_tokyo_station.webp	Tokio: Tokyo Station	720	720
+models	36	tokyo_tokyo_tower.webp	Tokio: Tokyo Tower	720	720
+models	37	tokyo_zojoji.webp	Tokio: Zōjō-ji	720	720
+models	38	paris_arc_de_triomphe.webp	Paříž: Arc de Triomphe	720	720
+models	39	paris_invalides.webp	Paříž: Hôtel des Invalides	720	720
+models	40	paris_louvre.webp	Paříž: Pyramide du Louvre	720	720
+models	41	paris_notre_dame.webp	Paříž: Notre-Dame de Paris	720	720
+models	42	paris_opera_garnier.webp	Paříž: Opéra Garnier	720	720
+models	43	paris_pantheon_paris.webp	Paříž: Panthéon	720	720
+models	44	paris_sacre_coeur.webp	Paříž: Sacré-Cœur	720	720
+models	45	paris_tour_eiffel.webp	Paříž: Tour Eiffel	720	720
+models	46	london_big_ben.webp	Londýn: Big Ben	720	720
+models	47	london_london_eye.webp	Londýn: London Eye	720	720
+models	48	london_st_mary_axe.webp	Londýn: 30 St Mary Axe	720	720
+models	49	london_st_pauls_cathedral.webp	Londýn: St Paul's Cathedral	720	720
+models	50	london_the_shard.webp	Londýn: The Shard	720	720
+models	51	london_tower_bridge.webp	Londýn: Tower Bridge	720	720
+models	52	london_tower_of_london.webp	Londýn: Tower of London	720	720
+models	53	berlin_berliner_dom.webp	Berlín: Berliner Dom	720	720
+models	54	berlin_brandenburger_tor.webp	Berlín: Brandenburger Tor	720	720
+models	55	berlin_fernsehturm.webp	Berlín: Fernsehturm	720	720
+models	56	berlin_humboldt_forum.webp	Berlín: Humboldt Forum	720	720
+models	57	berlin_neue_synagoge.webp	Berlín: Neue Synagoge	720	720
+models	58	berlin_reichstag.webp	Berlín: Reichstag	720	720
+models	59	berlin_rotes_rathaus.webp	Berlín: Rotes Rathaus	720	720
+models	60	berlin_siegessaeule.webp	Berlín: Siegessäule	720	720
+models	61	rome_arco_di_costantino.webp	Řím: Arco di Costantino	720	720
+models	62	rome_castel_sant_angelo.webp	Řím: Castel Sant'Angelo	720	720
+models	63	rome_colosseo.webp	Řím: Colosseo	720	720
+models	64	rome_pantheon.webp	Řím: Pantheon	720	720
+models	65	rome_piramide_cestia.webp	Řím: Piramide Cestia	720	720
+models	66	rome_santa_maria_maggiore.webp	Řím: Santa Maria Maggiore	720	720
+models	67	rome_vittoriano.webp	Řím: Vittoriano	720	720
+models	68	moscow_bolshoi.webp	Moskva: Bolshoi Theatre	720	720
+models	69	moscow_christ_saviour.webp	Moskva: Cathedral of Christ the Saviour	720	720
+models	70	moscow_historical_museum.webp	Moskva: State Historical Museum	720	720
+models	71	moscow_spasskaya_tower.webp	Moskva: Spasskaya Tower	720	720
+models	72	moscow_st_basils.webp	Moskva: Saint Basil's Cathedral	720	720
+models	73	moscow_upper_trading_rows.webp	Moskva: Upper Trading Rows	720	720
+models	74	istanbul_blue_mosque.webp	Istanbul: Sultan Ahmed Mosque	720	720
+models	75	istanbul_dolmabahce_palace.webp	Istanbul: Dolmabahçe Palace	720	720
+models	76	istanbul_galata_tower.webp	Istanbul: Galata Tower	720	720
+models	77	istanbul_hagia_sophia.webp	Istanbul: Hagia Sophia	720	720
+models	78	istanbul_maidens_tower.webp	Istanbul: Maiden's Tower	720	720
+models	79	istanbul_new_mosque.webp	Istanbul: New Mosque	720	720
+models	80	istanbul_ortakoy_mosque.webp	Istanbul: Ortaköy Mosque	720	720
+models	81	istanbul_suleymaniye.webp	Istanbul: Süleymaniye Mosque	720	720
+models	82	miami_arsht_center.webp	Miami: Adrienne Arsht Center	720	720
+models	83	miami_freedom_tower.webp	Miami: Freedom Tower	720	720
+models	84	miami_frost_science.webp	Miami: Frost Museum of Science	720	720
+models	85	miami_gesu_church.webp	Miami: Gesu Church	720	720
+models	86	miami_miami_tower.webp	Miami: Miami Tower	720	720
+models	87	miami_ocean_drive_deco.webp	Miami: Ocean Drive Art Deco Row	720	720
+models	88	miami_perez_art_museum.webp	Miami: Pérez Art Museum Miami	720	720
+models	89	miami_tower_theater_miami.webp	Miami: Tower Theater	720	720
+models	90	havana_capitolio.webp	Havana: El Capitolio	720	720
+models	91	havana_catedral.webp	Havana: Catedral de La Habana	720	720
+models	92	havana_el_morro.webp	Havana: Castillo del Morro	720	720
+models	93	havana_gran_teatro.webp	Havana: Gran Teatro de La Habana	720	720
+models	94	havana_hotel_nacional.webp	Havana: Hotel Nacional	720	720
+models	95	havana_lonja.webp	Havana: Lonja del Comercio	720	720
+models	96	havana_real_fuerza.webp	Havana: Castillo de la Real Fuerza	720	720
+models	97	havana_torre_art_deco.webp	Havana: Torre Art Déco	720	720
+models	98	mexicocity_angel_independencia.webp	Mexico City: Ángel de la Independencia	720	720
+models	99	mexicocity_bellas_artes_mx.webp	Mexico City: Palacio de Bellas Artes	720	720
+models	100	mexicocity_castillo_chapultepec.webp	Mexico City: Castillo de Chapultepec	720	720
+models	101	mexicocity_catedral_metropolitana_mx.webp	Mexico City: Catedral Metropolitana	720	720
+models	102	mexicocity_monumento_revolucion.webp	Mexico City: Monumento a la Revolución	720	720
+models	103	mexicocity_museo_antropologia.webp	Mexico City: Museo Nacional de Antropología	720	720
+models	104	mexicocity_palacio_postal.webp	Mexico City: Palacio Postal	720	720
+models	105	mexicocity_torre_latinoamericana.webp	Mexico City: Torre Latinoamericana	720	720
+models	106	rio_candelaria_church.webp	Rio de Janeiro: Candelária Church	720	720
+models	107	rio_catete_palace.webp	Rio de Janeiro: Catete Palace	720	720
+models	108	rio_copacabana_fort.webp	Rio de Janeiro: Copacabana Fort	720	720
+models	109	rio_gloria_church.webp	Rio de Janeiro: Glória Church	720	720
+models	110	rio_lapa_arches.webp	Rio de Janeiro: Lapa Arches	720	720
+models	111	rio_metropolitan_cathedral.webp	Rio de Janeiro: Metropolitan Cathedral	720	720
+models	112	rio_municipal_theatre.webp	Rio de Janeiro: Municipal Theatre	720	720
+models	113	rio_museum_of_tomorrow.webp	Rio de Janeiro: Museum of Tomorrow	720	720
+models	114	rio_national_library.webp	Rio de Janeiro: National Library	720	720
+models	115	rio_paco_imperial.webp	Rio de Janeiro: Paço Imperial	720	720
+models	116	buenosaires_cabildo_ba.webp	Buenos Aires: Cabildo	720	720
+models	117	buenosaires_edificio_kavanagh.webp	Buenos Aires: Edificio Kavanagh	720	720
+models	118	buenosaires_floralis_generica.webp	Buenos Aires: Floralis Genérica	720	720
+models	119	buenosaires_la_bombonera.webp	Buenos Aires: La Bombonera	720	720
+models	120	buenosaires_obelisco_ba.webp	Buenos Aires: Obelisco	720	720
+models	121	buenosaires_palacio_barolo.webp	Buenos Aires: Palacio Barolo	720	720
+models	122	buenosaires_teatro_colon.webp	Buenos Aires: Teatro Colón	720	720
+models	123	buenosaires_torre_monumental.webp	Buenos Aires: Torre Monumental	720	720
+models	124	cairo_great_pyramid.webp	Káhira: Great Pyramid of Giza	720	720
+models	125	cairo_pyramid_of_khafre.webp	Káhira: Pyramid of Khafre	720	720
+models	126	cairo_pyramid_of_menkaure.webp	Káhira: Pyramid of Menkaure	720	720
+models	127	tehran_azadi_tower.webp	Teherán: Azadi Tower	720	720
+models	128	tehran_bagh_e_melli_gate.webp	Teherán: Bagh-e Melli Gate	720	720
+models	129	tehran_carpet_museum.webp	Teherán: Carpet Museum of Iran	720	720
+models	130	tehran_city_theater_tehran.webp	Teherán: City Theater	720	720
+models	131	tehran_contemporary_art_museum.webp	Teherán: Museum of Contemporary Art	720	720
+models	132	tehran_national_museum_iran.webp	Teherán: National Museum of Iran	720	720
+models	133	tehran_saint_sarkis.webp	Teherán: Saint Sarkis Cathedral	720	720
+models	134	tehran_shams_ol_emareh.webp	Teherán: Shams-ol-Emareh	720	720
+models	135	hongkong_central_ferry_pier.webp	Hongkong: Central Ferry Pier	720	720
+models	136	hongkong_central_plaza.webp	Hongkong: Central Plaza	720	720
+models	137	hongkong_clock_tower.webp	Hongkong: Clock Tower	720	720
+models	138	hongkong_convention_centre.webp	Hongkong: Convention and Exhibition Centre	720	720
+models	139	hongkong_cultural_centre.webp	Hongkong: Cultural Centre	720	720
+models	140	hongkong_old_supreme_court.webp	Hongkong: Old Supreme Court Building	720	720
+models	141	hongkong_space_museum.webp	Hongkong: Space Museum	720	720
+models	142	hongkong_st_johns_cathedral.webp	Hongkong: St John's Cathedral	720	720
+models	143	hongkong_triangle_tower.webp	Hongkong: Triangle Tower	720	720
+models	144	hongkong_victoria_peak.webp	Hongkong: Victoria Peak	720	720
+models	145	seoul_ddp.webp	Soul: Dongdaemun Design Plaza	720	720
+models	146	seoul_gwanghwamun_gate.webp	Soul: Gwanghwamun	720	720
+models	147	seoul_gyeongbokgung.webp	Soul: Gyeongbokgung	720	720
+models	148	seoul_heunginjimun.webp	Soul: Heunginjimun	720	720
+models	149	seoul_jongmyo.webp	Soul: Jongmyo Shrine	720	720
+models	150	seoul_myeongdong_cathedral.webp	Soul: Myeongdong Cathedral	720	720
+models	151	seoul_namsan_tower.webp	Soul: Namsan Tower	720	720
+models	152	seoul_old_seoul_station.webp	Soul: Old Seoul Station	720	720
+models	153	seoul_sungnyemun.webp	Soul: Sungnyemun	720	720
+models	154	bangkok_golden_mount.webp	Bangkok: Wat Saket and the Golden Mount	720	720
+models	155	bangkok_hua_lamphong.webp	Bangkok: Hua Lamphong Station	720	720
+models	156	bangkok_loha_prasat.webp	Bangkok: Loha Prasat	720	720
+models	157	bangkok_mahanakhon.webp	Bangkok: Mahanakhon	720	720
+models	158	bangkok_phra_sumen_fort.webp	Bangkok: Phra Sumen Fort	720	720
+models	159	bangkok_wat_arun.webp	Bangkok: Wat Arun	720	720
+models	160	bangkok_wat_pho.webp	Bangkok: Wat Pho	720	720
+models	161	bangkok_wat_traimit.webp	Bangkok: Wat Traimit	720	720
+models	162	jakarta_gelora_bung_karno.webp	Jakarta: Stadion Utama Gelora Bung Karno	720	720
+models	163	jakarta_istiqlal.webp	Jakarta: Masjid Istiqlal	720	720
+models	164	jakarta_jakarta_cathedral.webp	Jakarta: Gereja Katedral Jakarta	720	720
+models	165	jakarta_jakarta_history_museum.webp	Jakarta: Museum Sejarah Jakarta	720	720
+models	166	jakarta_jakarta_kota_station.webp	Jakarta: Stasiun Jakarta Kota	720	720
+models	167	jakarta_monas.webp	Jakarta: Monumen Nasional	720	720
+models	168	jakarta_national_museum_jakarta.webp	Jakarta: Museum Nasional	720	720
+models	169	jakarta_selamat_datang.webp	Jakarta: Monumen Selamat Datang	720	720
+models	170	mumbai_afghan_church.webp	Bombaj: Afghan Church	720	720
+models	171	mumbai_csmt_mumbai.webp	Bombaj: Chhatrapati Shivaji Maharaj Terminus	720	720
+models	172	mumbai_csmvs_museum.webp	Bombaj: Chhatrapati Shivaji Maharaj Vastu Sangrahalaya	720	720
+models	173	mumbai_gateway_of_india.webp	Bombaj: Gateway of India	720	720
+models	174	mumbai_haji_ali_dargah.webp	Bombaj: Haji Ali Dargah	720	720
+models	175	mumbai_rajabai_clock_tower.webp	Bombaj: Rajabai Clock Tower	720	720
+models	176	mumbai_st_thomas_cathedral_mumbai.webp	Bombaj: St. Thomas Cathedral	720	720
+models	177	mumbai_wankhede_stadium.webp	Bombaj: Wankhede Stadium	720	720
+models	178	sydney_central_station.webp	Sydney: Central Station	720	720
+models	179	sydney_queen_victoria_building.webp	Sydney: Queen Victoria Building	720	720
+models	180	sydney_st_marys_cathedral.webp	Sydney: St Mary's Cathedral	720	720
+models	181	sydney_sydney_harbour_bridge.webp	Sydney: Sydney Harbour Bridge	720	720
+models	182	sydney_sydney_tower.webp	Sydney: Sydney Tower	720	720
+models	183	sydney_sydney_town_hall.webp	Sydney: Sydney Town Hall	720	720
 maps	1	prague.webp	Praha · 285 km²	1080	1080
 maps	2	nyc.webp	New York · 594 km²	1080	1080
 maps	3	tokyo.webp	Tokio · 283 km²	1080	1080
